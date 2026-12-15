@@ -1,6 +1,6 @@
 # Moedex
 
-Moedex is a fast, curated directory of useful websites. We list and rank real sites for anime streaming, movie streaming, TV shows streaming, manga and manhwa reading, novels, music, games, software, AI tools, learning, news, reference, design, shopping and online communities.
+Moedex is a fast, curated directory of useful websites. We list and rank real sites for anime streaming, movie streaming, TV shows streaming, manga and manhwa reading, novels, music, games, software and AI tools.
 
 Visit the directory: [moedex.moe](https://moedex.moe)
 
@@ -11,10 +11,6 @@ Visit the directory: [moedex.moe](https://moedex.moe)
 - **Music and audio** — streaming, radio, discovery and artist platforms.
 - **Games** — game stores, libraries, wikis, trackers, gacha tools and visual novels.
 - **Software and AI** — open-source projects, app stores and AI chat, image and model tools.
-- **Learning and reference** — free courses, encyclopedias, archives and dictionaries.
-- **News** — world news, analysis and fact-checked reporting.
-- **Design and art** — portfolios, inspiration, free photos and illustrations.
-- **Shopping and communities** — marketplaces, forums, chat platforms and social networks.
 
 ## How sites are checked
 
@@ -32,9 +28,6 @@ Every entry is reviewed before it appears. We check the catalogue, update speed,
 - [Games](https://moedex.moe/en/category/games/)
 - [Software](https://moedex.moe/en/category/software/)
 - [AI tools](https://moedex.moe/en/category/ai/)
-- [Learning](https://moedex.moe/en/category/learning/)
-- [News](https://moedex.moe/en/category/news/)
-- [Design and art](https://moedex.moe/en/category/design/)
 - [Tags](https://moedex.moe/en/tags/)
 - [Languages](https://moedex.moe/en/languages/)
 - [Rankings](https://moedex.moe/en/rankings/)
