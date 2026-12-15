@@ -1,6 +1,6 @@
 # Moedex
 
-Moedex is a fast, curated directory of useful websites. We list and rank real sites for anime streaming, movie streaming, TV shows streaming, manga and manhwa reading, novels, music, games, software and AI tools.
+Moedex is a fast, curated directory of useful websites. We list and rank real sites for anime streaming, movie streaming, TV shows streaming, manga and manhwa reading, novels, music, games and AI tools.
 
 Visit the directory: [moedex.moe](https://moedex.moe)
 
@@ -10,7 +10,7 @@ Visit the directory: [moedex.moe](https://moedex.moe)
 - **Reading** — manga, manhwa, novels, comics and public-domain books.
 - **Music and audio** — streaming, radio, discovery and artist platforms.
 - **Games** — game stores, libraries, wikis, trackers, gacha tools and visual novels.
-- **Software and AI** — open-source projects, app stores and AI chat, image and model tools.
+- **AI tools** — AI chat, image and model tools.
 
 ## How sites are checked
 
@@ -26,7 +26,6 @@ Every entry is reviewed before it appears. We check the catalogue, update speed,
 - [Manhwa reading](https://moedex.moe/en/category/manhwa/)
 - [Music](https://moedex.moe/en/category/music/)
 - [Games](https://moedex.moe/en/category/games/)
-- [Software](https://moedex.moe/en/category/software/)
 - [AI tools](https://moedex.moe/en/category/ai/)
 - [Tags](https://moedex.moe/en/tags/)
 - [Languages](https://moedex.moe/en/languages/)

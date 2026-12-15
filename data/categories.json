@@ -244,19 +244,6 @@
     ]
   },
   {
-    "slug": "software",
-    "title": "Software",
-    "blurb": "Open-source projects, app stores and software alternatives for every platform.",
-    "filters": [
-      "Open source",
-      "Windows",
-      "macOS",
-      "Linux",
-      "Android",
-      "iOS"
-    ]
-  },
-  {
     "slug": "learning",
     "title": "Learning",
     "blurb": "Free courses, encyclopedias and study resources for every subject.",
@@ -309,16 +296,6 @@
       "Images",
       "Models",
       "Coding"
-    ]
-  },
-  {
-    "slug": "shopping",
-    "title": "Shopping",
-    "blurb": "Marketplaces for new, used, handmade and imported goods.",
-    "filters": [
-      "Marketplace",
-      "Handmade",
-      "Electronics"
     ]
   },
   {
