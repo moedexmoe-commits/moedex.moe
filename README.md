@@ -1,41 +1,55 @@
 # Moedex
 
-Moedex is a fast directory of useful websites — streaming, reading, music, games, software,
-learning, news, reference, design, AI tools, shopping and communities. Every entry is checked and
-ranked by the Moedex team.
+Moedex is a fast, curated directory of useful websites. We list and rank real sites for anime streaming, movie streaming, TV shows streaming, manga and manhwa reading, novels, music, games, software, AI tools, learning, news, reference, design, shopping and online communities.
 
-This repository holds the directory data and the GitHub Actions that keep it fresh.
+Visit the directory: [moedex.moe](https://moedex.moe)
 
-## Layout
+## What you can find
 
-```
-data/sites/<slug>.json     one file per listed site
-data/categories.json       categories
-data/votes.json            vote counts (POST /api/vote commits here)
-data/link-state.json       consecutive link-check failures per site
-data/link-skip.json        slugs or hosts the link checker must skip
-icons/<slug>.webp          site icons (auto-fetched from favicons)
-.github/workflows/         link check, icon fetch, issue drafts, validation
-scripts/                   dependency-free Node 22 scripts
-```
+- **Anime and streaming** — anime, donghua, Asian drama, movies, TV shows, live TV and release schedules.
+- **Reading** — manga, manhwa, novels, comics and public-domain books.
+- **Music and audio** — streaming, radio, discovery and artist platforms.
+- **Games** — game stores, libraries, wikis, trackers, gacha tools and visual novels.
+- **Software and AI** — open-source projects, app stores and AI chat, image and model tools.
+- **Learning and reference** — free courses, encyclopedias, archives and dictionaries.
+- **News** — world news, analysis and fact-checked reporting.
+- **Design and art** — portfolios, inspiration, free photos and illustrations.
+- **Shopping and communities** — marketplaces, forums, chat platforms and social networks.
 
-## Automation
+## How sites are checked
 
-| Workflow | Trigger | What it does |
-|---|---|---|
-| `validate.yml` | PR / push | Validates every site, category and vote entry |
-| `link-check.yml` | Daily + manual | Checks all URLs, marks dead after 7 daily failures, commits status |
-| `fetch-icons.yml` | Push to sites / manual | Fetches favicons into `icons/` |
-| `issue-to-site.yml` | `approved` label on an `add` issue | Creates a draft site JSON + pull request |
+Every entry is reviewed before it appears. We check the catalogue, update speed, interface and safety, then rank sites by usefulness. We re-check links regularly and mark dead sites. We do not host any content and we are not affiliated with listed sites.
 
-Optional: enable **Settings → Actions → General → Allow GitHub Actions to create and approve pull requests**
-for `issue-to-site.yml`. Add a `DISCORD_WEBHOOK_URL` secret for failure alerts.
+## Browse by topic
 
-## Contributing
+- [All categories](https://moedex.moe/en/categories/)
+- [Anime streaming](https://moedex.moe/en/category/anime/)
+- [Movie streaming](https://moedex.moe/en/category/movies/)
+- [TV shows streaming](https://moedex.moe/en/category/tv/)
+- [Manga reading](https://moedex.moe/en/category/manga/)
+- [Manhwa reading](https://moedex.moe/en/category/manhwa/)
+- [Music](https://moedex.moe/en/category/music/)
+- [Games](https://moedex.moe/en/category/games/)
+- [Software](https://moedex.moe/en/category/software/)
+- [AI tools](https://moedex.moe/en/category/ai/)
+- [Learning](https://moedex.moe/en/category/learning/)
+- [News](https://moedex.moe/en/category/news/)
+- [Design and art](https://moedex.moe/en/category/design/)
+- [Tags](https://moedex.moe/en/tags/)
+- [Languages](https://moedex.moe/en/languages/)
+- [Rankings](https://moedex.moe/en/rankings/)
+- [New additions](https://moedex.moe/en/new/)
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Add or edit one file in `data/sites/` and open a PR.
-The validation workflow must pass before merge.
+## Languages
 
-## Website
+The directory is available in English, Spanish, Portuguese, German, French, Turkish, Indonesian, Kurdish and Arabic.
 
-The directory is published at [moedex.moe](https://moedex.moe).
+## Suggest a site
+
+Know a useful site that is missing? [Submit it here](https://moedex.moe/en/submit/). Tell us the name, link, category and why it belongs. We review every suggestion before it appears.
+
+## About Moedex
+
+Learn [how we rank websites](https://moedex.moe/en/about/) and read our [disclaimer](https://moedex.moe/en/disclaimer/).
+
+Website: [moedex.moe](https://moedex.moe)
