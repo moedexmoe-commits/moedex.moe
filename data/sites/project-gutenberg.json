@@ -1,0 +1,22 @@
+{
+  "slug": "project-gutenberg",
+  "name": "Project Gutenberg",
+  "url": "https://www.gutenberg.org/",
+  "category": "reference",
+  "rank": 2,
+  "tags": [
+    "books",
+    "archive"
+  ],
+  "blurb": "Over 70,000 free public-domain ebooks in many languages, readable online or as downloads.",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

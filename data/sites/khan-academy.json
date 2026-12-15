@@ -1,0 +1,21 @@
+{
+  "slug": "khan-academy",
+  "name": "Khan Academy",
+  "url": "https://www.khanacademy.org/",
+  "category": "learning",
+  "rank": 1,
+  "tags": [
+    "courses",
+    "science"
+  ],
+  "blurb": "Free lessons in maths, science, economics and more, with practice exercises and progress tracking for every level.",
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "mit-ocw",
+  "name": "MIT OpenCourseWare",
+  "url": "https://ocw.mit.edu/",
+  "category": "learning",
+  "rank": 4,
+  "tags": [
+    "courses",
+    "science"
+  ],
+  "blurb": "Free lecture notes, exams and videos from thousands of MIT courses, open to anyone with no registration.",
+  "languages": [
+    "en"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "github",
+  "name": "GitHub",
+  "url": "https://github.com/",
+  "category": "software",
+  "rank": 1,
+  "tags": [
+    "open-source",
+    "coding"
+  ],
+  "blurb": "The main home for open-source code. Host repositories, review pull requests, track issues and publish releases.",
+  "languages": [
+    "en"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

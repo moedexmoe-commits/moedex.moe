@@ -1,0 +1,24 @@
+{
+  "slug": "comix",
+  "featured": true,
+  "name": "Comix",
+  "url": "https://comix.to/",
+  "category": "manga",
+  "rank": 1,
+  "tags": [
+    "scanlator-hub",
+    "multi-language"
+  ],
+  "badges": [
+    "HUB"
+  ],
+  "blurb": "Multi-language manga and manhwa hub aggregating many scanlator groups in one place. Fast updates and a clean reader make it the default starting point for manga.",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-11-27",
+  "languages": [
+    "en",
+    "ja",
+    "ko",
+    "zh"
+  ]
+}

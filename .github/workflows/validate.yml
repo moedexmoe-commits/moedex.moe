@@ -1,0 +1,30 @@
+name: Validate data
+
+on:
+  pull_request:
+    paths:
+      - 'data/**'
+      - 'scripts/**'
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'scripts/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate JSON data
+        run: node scripts/validate-data.mjs
+        env:
+          DATA_DIR: data

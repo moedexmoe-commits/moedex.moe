@@ -1,0 +1,334 @@
+[
+  {
+    "slug": "anime",
+    "title": "Anime Streaming",
+    "blurb": "Best anime streaming sites ranked — self-hosted, scrapers, dub & sub friendly.",
+    "filters": [
+      "Self-host",
+      "Scraper",
+      "Hard-sub",
+      "Soft-sub",
+      "Dub friendly",
+      "Easy download",
+      "Modern interface"
+    ]
+  },
+  {
+    "slug": "donghua",
+    "title": "Donghua Streaming",
+    "blurb": "Chinese animation (donghua) streaming sites, ranked and checked.",
+    "filters": []
+  },
+  {
+    "slug": "manga",
+    "title": "Manga Reading",
+    "blurb": "Best manga reader sites — scanlator hubs, official rips, multi-language. See also Manhwa.",
+    "filters": [
+      "Modern interface",
+      "Scanlator Hub",
+      "Multi Language",
+      "Licensed",
+      "Official Rips",
+      "Mostly Scans",
+      "Raws"
+    ],
+    "seeAlso": "manhwa"
+  },
+  {
+    "slug": "manhwa",
+    "title": "Manhwa Reading",
+    "blurb": "Best manhwa / webtoon reading sites — official and scanlated. See also Manga.",
+    "filters": [
+      "Official Rips",
+      "Licensed",
+      "Scanlator Hub",
+      "Mostly Scans",
+      "Raws",
+      "MTL"
+    ],
+    "seeAlso": "manga"
+  },
+  {
+    "slug": "novel",
+    "title": "Novel Reading",
+    "blurb": "Light novel & web novel reading sites — MTL, fan translations and official releases.",
+    "filters": []
+  },
+  {
+    "slug": "drama",
+    "title": "Asian Drama",
+    "blurb": "K-drama, C-drama and Asian drama streaming and download sites.",
+    "filters": []
+  },
+  {
+    "slug": "games",
+    "title": "Games",
+    "blurb": "Visual novels, doujin games, ROMs and gacha-adjacent game stores & databases.",
+    "filters": [],
+    "nsfw": true
+  },
+  {
+    "slug": "apps",
+    "title": "Apps",
+    "blurb": "Anime/manga/novel reader apps for Android, iOS, Windows, macOS and Linux.",
+    "filters": [
+      "Android",
+      "iOS",
+      "Windows",
+      "MacOS",
+      "Linux",
+      "Anime",
+      "Manga",
+      "Light Novel"
+    ]
+  },
+  {
+    "slug": "download",
+    "title": "Download",
+    "blurb": "Torrent, DDL, XDCC and raw download indexes for anime, manga, drama and music.",
+    "filters": [
+      "Anime",
+      "Manga",
+      "Novel",
+      "Raws",
+      "Drama",
+      "Music",
+      "Idol",
+      "Torrent",
+      "DDL",
+      "XDCC"
+    ]
+  },
+  {
+    "slug": "music",
+    "title": "Music",
+    "blurb": "Music streaming, radio, stores and discovery for every genre.",
+    "filters": []
+  },
+  {
+    "slug": "schedule",
+    "title": "Release Schedule",
+    "blurb": "Anime release schedules, calendars and simulcast trackers.",
+    "filters": []
+  },
+  {
+    "slug": "database",
+    "title": "Database / Tracker",
+    "blurb": "MyAnimeList-style trackers and databases for anime, manga, novels and figures.",
+    "filters": [
+      "Anime",
+      "Manga",
+      "LN",
+      "VN",
+      "Doujinshi",
+      "Music",
+      "Char",
+      "Other"
+    ]
+  },
+  {
+    "slug": "movies",
+    "title": "Movie Streaming",
+    "blurb": "Best movie streaming sites — free and paid films, classics, documentaries and new releases.",
+    "filters": [
+      "Free",
+      "Paid",
+      "Ad-supported",
+      "Library card",
+      "Subtitles",
+      "HD"
+    ]
+  },
+  {
+    "slug": "tv",
+    "title": "TV Shows Streaming",
+    "blurb": "Best TV show streaming sites — full series, live TV channels, and free and paid options.",
+    "filters": [
+      "Free",
+      "Paid",
+      "Live TV",
+      "Ad-supported",
+      "Subtitles",
+      "Full series"
+    ]
+  },
+  {
+    "slug": "tools",
+    "title": "Tools",
+    "blurb": "General and otaku tools — ad-blockers, VPNs, MAL-sync, trace.moe and more.",
+    "filters": []
+  },
+  {
+    "slug": "quiz",
+    "title": "Quiz",
+    "blurb": "Anime music quizzes, guess-the-opening and trivia games.",
+    "filters": []
+  },
+  {
+    "slug": "trends",
+    "title": "Rank / Trends",
+    "blurb": "Anime rankings, trending charts and popularity stats.",
+    "filters": []
+  },
+  {
+    "slug": "guides",
+    "title": "Wiki / Guides",
+    "blurb": "Guides, wikis, filler lists and learning resources.",
+    "filters": []
+  },
+  {
+    "slug": "imageboards",
+    "title": "Art / Imageboards",
+    "blurb": "Boorus, Pixiv viewers and art archives.",
+    "filters": [],
+    "nsfw": true
+  },
+  {
+    "slug": "vtuber",
+    "title": "VTuber",
+    "blurb": "VTuber aggregators, archives and trackers.",
+    "filters": []
+  },
+  {
+    "slug": "gacha",
+    "title": "Gacha Games",
+    "blurb": "Gacha tier lists, trackers, simulators and wikis.",
+    "filters": []
+  },
+  {
+    "slug": "cosplay",
+    "title": "Cosplay",
+    "blurb": "Cosplay shops for wigs, costumes and accessories.",
+    "filters": [
+      "Anime",
+      "Games",
+      "Wigs",
+      "Shoes",
+      "Accessories"
+    ]
+  },
+  {
+    "slug": "amv",
+    "title": "AMV",
+    "blurb": "AMV hosting, contests and clip databases.",
+    "filters": []
+  },
+  {
+    "slug": "forums",
+    "title": "Forums / Community",
+    "blurb": "Anime forums and communities.",
+    "filters": []
+  },
+  {
+    "slug": "movies-tv",
+    "title": "Movies & TV Databases",
+    "blurb": "Movie and TV databases, reviews, trackers and streaming finders — all genres.",
+    "filters": [
+      "Movies",
+      "TV",
+      "Database",
+      "Reviews",
+      "Discovery"
+    ]
+  },
+  {
+    "slug": "gaming",
+    "title": "Gaming",
+    "blurb": "Game stores, libraries, wikis and trackers for PC and console players.",
+    "filters": [
+      "PC",
+      "Console",
+      "Store",
+      "Wiki",
+      "Tracker"
+    ]
+  },
+  {
+    "slug": "software",
+    "title": "Software",
+    "blurb": "Open-source projects, app stores and software alternatives for every platform.",
+    "filters": [
+      "Open source",
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "iOS"
+    ]
+  },
+  {
+    "slug": "learning",
+    "title": "Learning",
+    "blurb": "Free courses, encyclopedias and study resources for every subject.",
+    "filters": [
+      "Courses",
+      "Reference",
+      "Languages",
+      "Science"
+    ]
+  },
+  {
+    "slug": "news",
+    "title": "News",
+    "blurb": "World news, analysis and fact-checked reporting from major outlets.",
+    "filters": [
+      "World",
+      "Business",
+      "Tech",
+      "Fact-check"
+    ]
+  },
+  {
+    "slug": "reference",
+    "title": "Reference",
+    "blurb": "Encyclopedias, archives and public-domain libraries for research.",
+    "filters": [
+      "Encyclopedia",
+      "Archive",
+      "Books",
+      "Research"
+    ]
+  },
+  {
+    "slug": "design",
+    "title": "Design & Art",
+    "blurb": "Portfolios, inspiration and free assets for designers and artists.",
+    "filters": [
+      "Portfolio",
+      "Inspiration",
+      "Photos",
+      "Illustration"
+    ]
+  },
+  {
+    "slug": "ai",
+    "title": "AI Tools",
+    "blurb": "AI chat, image and model platforms for work, study and creation.",
+    "filters": [
+      "Chat",
+      "Images",
+      "Models",
+      "Coding"
+    ]
+  },
+  {
+    "slug": "shopping",
+    "title": "Shopping",
+    "blurb": "Marketplaces for new, used, handmade and imported goods.",
+    "filters": [
+      "Marketplace",
+      "Handmade",
+      "Electronics"
+    ]
+  },
+  {
+    "slug": "social",
+    "title": "Social & Community",
+    "blurb": "Discussion platforms and communities for every interest.",
+    "filters": [
+      "Forum",
+      "Chat",
+      "Fediverse"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+name: Fetch site icons
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/sites/*.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch favicons
+        run: node scripts/fetch-icons.mjs
+        env:
+          DATA_DIR: data
+          ICONS_DIR: icons
+      - name: Commit new icons
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add icons
+          if git diff --cached --quiet; then
+            echo 'No new icons.'
+          else
+            git commit -m 'chore: fetch site icons'
+            git push
+          fi

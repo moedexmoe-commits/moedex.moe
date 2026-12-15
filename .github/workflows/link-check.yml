@@ -1,0 +1,45 @@
+name: Link check
+
+on:
+  schedule:
+    - cron: '23 3 * * *'   # daily 03:23 UTC (dead only after 7 consecutive failures)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: link-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check links
+        run: node scripts/check-links.mjs
+        env:
+          DATA_DIR: data
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+      - name: Commit link status changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/sites data/link-state.json
+          if git diff --cached --quiet; then
+            echo 'No link status changes.'
+          else
+            git commit -m 'chore: update link status'
+            git push
+          fi
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-report
+          path: link-report.md
+          retention-days: 30

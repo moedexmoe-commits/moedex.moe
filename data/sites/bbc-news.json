@@ -1,0 +1,19 @@
+{
+  "slug": "bbc-news",
+  "name": "BBC News",
+  "url": "https://www.bbc.com/news",
+  "category": "news",
+  "rank": 1,
+  "tags": [
+    "world",
+    "news"
+  ],
+  "blurb": "World news, analysis and live coverage from the BBC, with sections for business, technology and science.",
+  "languages": [
+    "en",
+    "ar"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

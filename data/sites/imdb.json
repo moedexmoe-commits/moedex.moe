@@ -1,0 +1,19 @@
+{
+  "slug": "imdb",
+  "name": "IMDb",
+  "url": "https://www.imdb.com/",
+  "category": "movies-tv",
+  "rank": 1,
+  "tags": [
+    "movies",
+    "tv",
+    "database"
+  ],
+  "blurb": "The largest movie and TV database: cast, crew, ratings, reviews and release dates for films and series from every country.",
+  "languages": [
+    "en"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

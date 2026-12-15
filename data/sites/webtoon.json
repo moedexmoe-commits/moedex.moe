@@ -1,0 +1,21 @@
+{
+  "slug": "webtoon",
+  "name": "Webtoons",
+  "url": "https://www.webtoons.com/",
+  "category": "manhwa",
+  "rank": 3,
+  "tags": [
+    "official-rips",
+    "licensed"
+  ],
+  "blurb": "Naver official webtoon platform with licensed English releases and creator-owned series. The legal home for many popular manhwa and vertical-scroll comics.",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-10-24",
+  "languages": [
+    "en",
+    "ko",
+    "ja",
+    "es",
+    "zh"
+  ]
+}

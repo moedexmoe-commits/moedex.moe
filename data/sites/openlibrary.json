@@ -1,0 +1,18 @@
+{
+  "slug": "openlibrary",
+  "name": "Open Library",
+  "url": "https://openlibrary.org/",
+  "category": "reference",
+  "rank": 3,
+  "tags": [
+    "books",
+    "database"
+  ],
+  "blurb": "Open catalogue of books with lending, reading lists and links to borrow or buy each title.",
+  "languages": [
+    "en"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

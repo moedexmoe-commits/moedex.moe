@@ -1,0 +1,18 @@
+{
+  "slug": "livechart",
+  "featured": true,
+  "name": "Livechart",
+  "url": "https://www.livechart.me/",
+  "category": "schedule",
+  "rank": 1,
+  "tags": [
+    "anime"
+  ],
+  "blurb": "Seasonal anime charts and release schedules with streaming-source links. The quickest way to see what is airing this season and when episodes drop.",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-06-20",
+  "languages": [
+    "en",
+    "ja"
+  ]
+}

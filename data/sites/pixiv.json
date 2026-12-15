@@ -1,0 +1,17 @@
+{
+  "slug": "pixiv",
+  "name": "Pixiv",
+  "url": "https://www.pixiv.net/",
+  "category": "imageboards",
+  "rank": 7,
+  "tags": [
+    "other"
+  ],
+  "blurb": "The main Japanese art community: millions of illustrations, manga and novels from professional and amateur artists. Follow artists and discover new series art.",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-03-06",
+  "languages": [
+    "ja",
+    "en"
+  ]
+}

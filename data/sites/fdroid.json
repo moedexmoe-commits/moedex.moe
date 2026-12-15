@@ -1,0 +1,18 @@
+{
+  "slug": "fdroid",
+  "name": "F-Droid",
+  "url": "https://f-droid.org/",
+  "category": "software",
+  "rank": 3,
+  "tags": [
+    "android",
+    "open-source"
+  ],
+  "blurb": "Free and open-source Android app store. No tracking, no ads, reproducible builds and a focus on privacy.",
+  "languages": [
+    "en"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "mangafire",
+  "name": "MangaFire",
+  "url": "https://mangafire.to/",
+  "category": "manga",
+  "rank": 3,
+  "tags": [
+    "modern-interface",
+    "multi-language"
+  ],
+  "blurb": "Fast manga reader with a modern interface, good filtering and quick chapter updates. Popular for its speed and relatively light page weight on slower connections.",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-11-19",
+  "languages": [
+    "en",
+    "ja"
+  ]
+}

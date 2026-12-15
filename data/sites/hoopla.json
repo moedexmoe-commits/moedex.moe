@@ -1,0 +1,21 @@
+{
+  "slug": "hoopla",
+  "name": "Hoopla",
+  "url": "https://www.hoopladigital.com/",
+  "category": "movies",
+  "rank": 3,
+  "tags": [
+    "movies",
+    "tv",
+    "streaming",
+    "free",
+    "library-card"
+  ],
+  "blurb": "Digital library service with movies, TV shows, music, comics and ebooks. Free with a valid public library card and no ads.",
+  "languages": [
+    "en"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

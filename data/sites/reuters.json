@@ -1,0 +1,18 @@
+{
+  "slug": "reuters",
+  "name": "Reuters",
+  "url": "https://www.reuters.com/",
+  "category": "news",
+  "rank": 2,
+  "tags": [
+    "world",
+    "business"
+  ],
+  "blurb": "International news agency with fast, factual reporting on world events, markets and business.",
+  "languages": [
+    "en"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

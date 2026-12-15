@@ -1,0 +1,64 @@
+/**
+ * Validate data files without Astro (for CI in the public data repo and local checks).
+ * Usage: node scripts/validate-data.mjs   (DATA_DIR defaults to ./data if present, else ./src/data)
+ */
+import { readFile, readdir, stat } from 'node:fs/promises';
+import path from 'node:path';
+
+const DATA_DIR = process.env.DATA_DIR || (await stat('data').then(() => 'data').catch(() => 'src/data'));
+const SITES_DIR = path.join(DATA_DIR, 'sites');
+const fail = (msg) => { console.error(`✗ ${msg}`); process.exitCode = 1; };
+
+const categories = JSON.parse(await readFile(path.join(DATA_DIR, 'categories.json'), 'utf8'));
+if (!Array.isArray(categories) || !categories.length) fail('categories.json must be a non-empty array');
+const catSlugs = new Set(categories.map((c) => c?.slug).filter(Boolean));
+if (catSlugs.size !== categories.length) fail('categories.json has missing or duplicate slugs');
+
+const files = (await readdir(SITES_DIR)).filter((f) => f.endsWith('.json')).sort();
+const slugRe = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+const dateRe = /^\d{4}-\d{2}-\d{2}$/;
+const seenSlug = new Set();
+const seenRank = new Set();
+const seenUrl = new Set();
+
+for (const f of files) {
+  const fileSlug = f.replace(/\.json$/, '');
+  let s;
+  try { s = JSON.parse(await readFile(path.join(SITES_DIR, f), 'utf8')); }
+  catch (e) { fail(`${f}: invalid JSON (${e.message})`); continue; }
+  const tag = s.slug || fileSlug;
+  if (s.slug !== fileSlug) fail(`${f}: slug "${s.slug}" does not match file name`);
+  if (!slugRe.test(String(s.slug ?? ''))) fail(`${tag}: slug must be kebab-case`);
+  if (seenSlug.has(s.slug)) fail(`${tag}: duplicate slug`); seenSlug.add(s.slug);
+  if (typeof s.name !== 'string' || s.name.length < 1 || s.name.length > 80) fail(`${tag}: bad name`);
+  if (!catSlugs.has(s.category)) fail(`${tag}: unknown category ${s.category}`);
+  if (!Number.isInteger(s.rank) || s.rank < 1) fail(`${tag}: rank must be a positive integer`);
+  const rankKey = `${s.category}:${s.rank}`;
+  if (seenRank.has(rankKey)) fail(`${tag}: duplicate rank ${s.rank} in ${s.category}`); seenRank.add(rankKey);
+  let urlOk = false;
+  try {
+    const u = new URL(s.url);
+    urlOk = u.protocol === 'https:' && !u.username && !u.password;
+  } catch {}
+  if (!urlOk || typeof s.url !== 'string' || !s.url.startsWith('https://')) fail(`${tag}: url must be a public https URL`);
+  if (seenUrl.has(s.url)) fail(`${tag}: duplicate url ${s.url}`); seenUrl.add(s.url);
+  if (typeof s.blurb !== 'string' || s.blurb.length < 80) fail(`${tag}: blurb needs >= 80 characters`);
+  if (typeof s.blurb === 'string' && s.blurb.includes('TODO')) fail(`${tag}: blurb still contains TODO`);
+  if (!Array.isArray(s.tags) || !s.tags.length) fail(`${tag}: needs >= 1 tag`);
+  if (!dateRe.test(String(s.checkedAt ?? ''))) fail(`${tag}: checkedAt must be YYYY-MM-DD`);
+  if (s.addedAt && !dateRe.test(String(s.addedAt))) fail(`${tag}: addedAt must be YYYY-MM-DD`);
+  for (const code of s.languages ?? []) {
+    if (!/^[a-z]{2}(-[A-Za-z]{2})?$/.test(code)) fail(`${tag}: bad language code ${code}`);
+  }
+}
+
+// votes.json: slug -> { up: int >= 0, down: int >= 0 }
+try {
+  const votes = JSON.parse(await readFile(path.join(DATA_DIR, 'votes.json'), 'utf8'));
+  if (!votes || typeof votes !== 'object' || Array.isArray(votes)) fail('votes.json must be an object');
+  else for (const [slug, v] of Object.entries(votes)) {
+    if (!v || !Number.isInteger(v.up) || !Number.isInteger(v.down) || v.up < 0 || v.down < 0) fail(`votes.json: bad counts for ${slug}`);
+  }
+} catch { fail('votes.json is missing or invalid'); }
+
+if (!process.exitCode) console.log(`✓ validate-data: ${files.length} sites OK (${DATA_DIR})`);

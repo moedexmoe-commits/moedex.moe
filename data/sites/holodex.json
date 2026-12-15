@@ -1,0 +1,18 @@
+{
+  "slug": "holodex",
+  "featured": true,
+  "name": "Holodex",
+  "url": "https://holodex.net/",
+  "category": "vtuber",
+  "rank": 1,
+  "tags": [
+    "other"
+  ],
+  "blurb": "The go-to VTuber aggregator for hololive channels: schedules, clips, stats and multi-perspective streams. Essential if you follow indie and agency VTubers.",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-05-24",
+  "languages": [
+    "en",
+    "ja"
+  ]
+}

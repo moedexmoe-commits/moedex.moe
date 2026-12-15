@@ -1,0 +1,21 @@
+{
+  "slug": "crackle",
+  "name": "Crackle",
+  "url": "https://www.crackle.com/",
+  "category": "movies",
+  "rank": 4,
+  "tags": [
+    "movies",
+    "tv",
+    "streaming",
+    "free",
+    "ad-supported"
+  ],
+  "blurb": "Free ad-supported streaming service with a rotating library of movies and TV shows. Watch in the browser without a subscription.",
+  "languages": [
+    "en"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

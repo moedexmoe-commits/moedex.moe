@@ -1,0 +1,35 @@
+name: Issue to site draft
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  draft:
+    if: github.event.label.name == 'approved' && contains(github.event.issue.labels.*.name, 'add')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/issue-to-site.mjs
+        env:
+          DATA_DIR: data
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: submission/issue-${{ github.event.issue.number }}
+          title: 'feat: add site from issue #${{ github.event.issue.number }}'
+          commit-message: 'feat: add site draft from issue #${{ github.event.issue.number }}'
+          body: |
+            Draft created from issue #${{ github.event.issue.number }}.
+            Fill in `blurb` and `tags`, check the URL, languages and rank, then merge.
+            The validation workflow fails until you do.
+          add-paths: |
+            data/sites/*.json

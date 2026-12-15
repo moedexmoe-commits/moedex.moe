@@ -1,0 +1,20 @@
+{
+  "slug": "anilist",
+  "name": "AniList",
+  "url": "https://anilist.co/",
+  "category": "database",
+  "rank": 2,
+  "tags": [
+    "anime",
+    "tracker",
+    "modern-interface"
+  ],
+  "blurb": "Modern anime/manga tracker with a clean UI, rich stats and a strong API used by many reader apps. Great alternative to MAL if you prefer a fresher interface.",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-08-13",
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "trusted": true
+}

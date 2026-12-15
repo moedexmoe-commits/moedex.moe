@@ -1,0 +1,22 @@
+{
+  "slug": "nyaa",
+  "featured": true,
+  "name": "Nyaa",
+  "url": "https://nyaa.si/",
+  "category": "download",
+  "rank": 1,
+  "tags": [
+    "torrent",
+    "anime"
+  ],
+  "badges": [
+    "TORRENT"
+  ],
+  "blurb": "The long-running anime torrent index: raw and fansub releases with comments, trusted uploaders and magnet links. Check uploader trust before downloading.",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-07-29",
+  "languages": [
+    "ja",
+    "en"
+  ]
+}

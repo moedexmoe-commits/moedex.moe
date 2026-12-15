@@ -1,0 +1,18 @@
+{
+  "slug": "portableapps",
+  "name": "PortableApps",
+  "url": "https://portableapps.com/",
+  "category": "software",
+  "rank": 4,
+  "tags": [
+    "windows",
+    "software"
+  ],
+  "blurb": "Portable Windows software that runs from a USB drive, with a menu, backups and no installation needed.",
+  "languages": [
+    "en"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

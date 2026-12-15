@@ -1,0 +1,17 @@
+{
+  "slug": "weeb-central",
+  "name": "Weeb Central",
+  "url": "https://weebcentral.com/",
+  "category": "manga",
+  "rank": 7,
+  "tags": [
+    "modern-interface"
+  ],
+  "blurb": "Clean, minimal manga reader that focuses on just reading: quick loading, few distractions and reliable chapter release speed across popular series.",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-11-12",
+  "languages": [
+    "en",
+    "ja"
+  ]
+}

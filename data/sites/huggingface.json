@@ -1,0 +1,18 @@
+{
+  "slug": "huggingface",
+  "name": "Hugging Face",
+  "url": "https://huggingface.co/",
+  "category": "ai",
+  "rank": 4,
+  "tags": [
+    "models",
+    "open-source"
+  ],
+  "blurb": "Hub for open AI models, datasets and demos, with hosted inference and community spaces.",
+  "languages": [
+    "en"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

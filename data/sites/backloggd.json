@@ -1,0 +1,18 @@
+{
+  "slug": "backloggd",
+  "name": "Backloggd",
+  "url": "https://backloggd.com/",
+  "category": "gaming",
+  "rank": 4,
+  "tags": [
+    "tracker",
+    "community"
+  ],
+  "blurb": "Game tracking and review site. Log what you play, rate titles, follow friends and build lists like a film diary.",
+  "languages": [
+    "en"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

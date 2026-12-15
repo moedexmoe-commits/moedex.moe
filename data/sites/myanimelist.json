@@ -1,0 +1,20 @@
+{
+  "slug": "myanimelist",
+  "featured": true,
+  "name": "MyAnimeList",
+  "url": "https://myanimelist.net/",
+  "category": "database",
+  "rank": 1,
+  "tags": [
+    "anime",
+    "tracker"
+  ],
+  "blurb": "The largest anime and manga database with community lists, scores and season charts. The default tracker most otaku keep up to date for years at a time.",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-08-27",
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "trusted": true
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "coursera",
+  "name": "Coursera",
+  "url": "https://www.coursera.org/",
+  "category": "learning",
+  "rank": 3,
+  "tags": [
+    "courses"
+  ],
+  "blurb": "Online courses and certificates from universities and companies, with free audit options for many classes.",
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

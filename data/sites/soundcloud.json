@@ -1,0 +1,21 @@
+{
+  "slug": "soundcloud",
+  "name": "SoundCloud",
+  "url": "https://soundcloud.com/",
+  "category": "music",
+  "rank": 3,
+  "tags": [
+    "music",
+    "community"
+  ],
+  "blurb": "Platform for independent music and audio uploads, with comments, playlists and discovery of new artists.",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "pt"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

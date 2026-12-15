@@ -1,0 +1,18 @@
+{
+  "slug": "behance",
+  "name": "Behance",
+  "url": "https://www.behance.net/",
+  "category": "design",
+  "rank": 1,
+  "tags": [
+    "portfolio",
+    "design"
+  ],
+  "blurb": "Adobe portfolio network for designers, illustrators and studios, with project galleries and job listings.",
+  "languages": [
+    "en"
+  ],
+  "status": "up",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-12-15"
+}

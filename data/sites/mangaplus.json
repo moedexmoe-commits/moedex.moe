@@ -1,0 +1,20 @@
+{
+  "slug": "mangaplus",
+  "name": "MANGA Plus",
+  "url": "https://mangaplus.shueisha.co.jp/",
+  "category": "manga",
+  "rank": 23,
+  "tags": [
+    "official-rips",
+    "licensed"
+  ],
+  "blurb": "Shueisha official free manga service: latest Shonen Jump chapters legally, same-day as Japan. Limited back-catalogue but unbeatable for current big titles.",
+  "checkedAt": "2026-12-15",
+  "addedAt": "2026-11-04",
+  "languages": [
+    "en",
+    "ja",
+    "es",
+    "pt"
+  ]
+}
