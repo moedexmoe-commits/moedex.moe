@@ -5,29 +5,43 @@ on:
     branches: [main]
     paths:
       - 'data/sites/*.json'
+  schedule:
+    - cron: '41 5 * * 1'   # weekly retry for sites that blocked earlier fetches
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: fetch-icons
+  cancel-in-progress: false
+
 jobs:
   icons:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+          cache-dependency-path: package.json
+      - name: Install sharp (icon conversion)
+        run: npm install --no-save --no-package-lock sharp@0.34.5
       - name: Fetch favicons
         run: node scripts/fetch-icons.mjs
         env:
           DATA_DIR: data
           ICONS_DIR: icons
+      - name: Delete icons for removed sites
+        run: |
+          node -e "const fs=require('fs');const keep=new Set(fs.readdirSync('data/sites').filter(f=>f.endsWith('.json')).map(f=>f.replace('.json','')));for(const f of fs.readdirSync('icons')){if(/.webp$/i.test(f)&&!keep.has(f.replace(/.webp$/i,'')))fs.rmSync('icons/'+f)}"
       - name: Commit new icons
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add icons
+          git add -A icons
           if git diff --cached --quiet; then
             echo 'No new icons.'
           else
