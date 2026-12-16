@@ -1,0 +1,22 @@
+{
+  "slug": "anime-sama",
+  "name": "Anime-sama",
+  "url": "https://anime-sama.tv/",
+  "category": "anime",
+  "rank": 2,
+  "tags": [
+    "free",
+    "streaming",
+    "anime"
+  ],
+  "blurb": "Anime-sama is a free anime streaming site with a large catalog of subbed and dubbed episodes, fast updates, and a clean, easy-to-use interface.",
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}
