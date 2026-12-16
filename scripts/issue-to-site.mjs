@@ -13,13 +13,20 @@ const body = process.env.ISSUE_BODY ?? '';
 
 const name = title.replace(/^\[[a-z]+\]\s*/i, '').trim();
 const slug = name.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-const url = body.match(/^URL:\s*(https:\/\/\S+)/m)?.[1];
-const category = body.match(/^Category:\s*([a-z0-9-]+)/m)?.[1];
-const tags = (body.match(/^Tags:\s*(.+)$/m)?.[1] ?? '')
+
+// Read a labeled line. Works for both the new Markdown list (`- **URL**: ...`)
+// and the old plain format (`URL: ...`), so older issues still convert.
+const field = (label) => {
+  const re = new RegExp(`^(?:[-*]\\s*)?(?:\\*\\*)?${label}(?:\\*\\*)?:\\s*(.+?)\\s*$`, 'im');
+  return body.match(re)?.[1]?.trim() ?? '';
+};
+const url = field('URL').match(/^<?(https:\/\/[^\s>]+)>?/)?.[1];
+const category = field('Category').match(/^([a-z0-9-]+)/i)?.[1]?.toLowerCase();
+const tags = field('Tags')
   .split(',').map((t) => t.trim().toLowerCase()).filter((t) => /^[a-z0-9-]+$/.test(t)).slice(0, 5);
-const languages = (body.match(/^Languages:\s*(.+)$/m)?.[1] ?? '')
+const languages = field('Languages')
   .split(',').map((l) => l.trim().toLowerCase()).filter((l) => /^[a-z]{2}(-[a-z]{2})?$/.test(l)).slice(0, 8);
-const region = (body.match(/^Region:\s*([a-z-]+)/m)?.[1] ?? '').trim();
+const region = field('Region').match(/^([a-z-]+)/i)?.[1]?.toLowerCase() ?? '';
 if (!slug || !url || !category) throw new Error('Could not read name, URL or category from the issue');
 
 const cats = JSON.parse(await readFile(`${DATA_DIR}/categories.json`, 'utf8'));
