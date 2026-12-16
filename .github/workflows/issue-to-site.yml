@@ -13,8 +13,8 @@ jobs:
     if: github.event.label.name == 'approved' && contains(github.event.issue.labels.*.name, 'add')
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - run: node scripts/issue-to-site.mjs
@@ -22,8 +22,12 @@ jobs:
           DATA_DIR: data
           ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_BODY: ${{ github.event.issue.body }}
-      - uses: peter-evans/create-pull-request@v7
+      - uses: peter-evans/create-pull-request@v8
         with:
+          # Uses SUBMISSION_TOKEN when set (fine-grained token with Contents + Pull requests write).
+          # Otherwise uses GITHUB_TOKEN, which needs the repo setting
+          # Settings > Actions > General > Workflow permissions > "Allow GitHub Actions to create and approve pull requests".
+          token: ${{ secrets.SUBMISSION_TOKEN || secrets.GITHUB_TOKEN }}
           branch: submission/issue-${{ github.event.issue.number }}
           title: 'feat: add site from issue #${{ github.event.issue.number }}'
           commit-message: 'feat: add site draft from issue #${{ github.event.issue.number }}'
@@ -31,5 +35,7 @@ jobs:
             Draft created from issue #${{ github.event.issue.number }}.
             Fill in `blurb` and `tags`, check the URL, languages and rank, then merge.
             The validation workflow fails until you do.
+
+            Closes #${{ github.event.issue.number }}
           add-paths: |
             data/sites/*.json
