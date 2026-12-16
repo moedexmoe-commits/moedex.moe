@@ -2,7 +2,7 @@
   {
     "slug": "anime",
     "title": "Anime Streaming",
-    "blurb": "Best anime streaming sites ranked — self-hosted, scrapers, dub & sub friendly.",
+    "blurb": "Best anime streaming sites ranked: self-hosted, scrapers, dub & sub friendly.",
     "filters": [
       "Self-host",
       "Scraper",
@@ -22,7 +22,7 @@
   {
     "slug": "manga",
     "title": "Manga Reading",
-    "blurb": "Best manga reader sites — scanlator hubs, official rips, multi-language. See also Manhwa.",
+    "blurb": "Best manga reader sites: scanlator hubs, official rips, and multi-language. See also Manhwa.",
     "filters": [
       "Modern interface",
       "Scanlator Hub",
@@ -37,7 +37,7 @@
   {
     "slug": "manhwa",
     "title": "Manhwa Reading",
-    "blurb": "Best manhwa / webtoon reading sites — official and scanlated. See also Manga.",
+    "blurb": "Best manhwa and webtoon reading sites, official and scanlated. See also Manga.",
     "filters": [
       "Official Rips",
       "Licensed",
@@ -51,7 +51,7 @@
   {
     "slug": "novel",
     "title": "Novel Reading",
-    "blurb": "Light novel & web novel reading sites — MTL, fan translations and official releases.",
+    "blurb": "Light novel and web novel reading sites: MTL, fan translations and official releases.",
     "filters": []
   },
   {
@@ -129,7 +129,7 @@
   {
     "slug": "tools",
     "title": "Tools",
-    "blurb": "General and otaku tools — ad-blockers, VPNs, MAL-sync, trace.moe and more.",
+    "blurb": "General and otaku tools: ad-blockers, VPNs, MAL-sync, trace.moe and more.",
     "filters": []
   },
   {
@@ -196,7 +196,7 @@
   {
     "slug": "movies-tv",
     "title": "Movies & TV Databases",
-    "blurb": "Movie and TV databases, reviews, trackers and streaming finders — all genres.",
+    "blurb": "Movie and TV databases, reviews, trackers and streaming finders across all genres.",
     "filters": [
       "Movies",
       "TV",
