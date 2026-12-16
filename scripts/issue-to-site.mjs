@@ -3,7 +3,7 @@
  * The draft is MEANT to fail the build (empty tags, TODO blurb) until a human fills it in —
  * nothing visitor-provided is published unreviewed, and the note is never copied into the blurb.
  */
-import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { readFile, readdir, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 
 const DATA_DIR = process.env.DATA_DIR || 'src/data';
@@ -32,6 +32,7 @@ if (!slug || !url || !category) throw new Error('Could not read name, URL or cat
 const cats = JSON.parse(await readFile(`${DATA_DIR}/categories.json`, 'utf8'));
 if (!cats.some((c) => c.slug === category)) throw new Error(`Unknown category: ${category}`);
 
+await mkdir(DIR, { recursive: true });
 const files = (await readdir(DIR)).filter((f) => f.endsWith('.json'));
 if (files.includes(`${slug}.json`)) {
   console.log(`Site ${slug} already exists — nothing to do.`);
