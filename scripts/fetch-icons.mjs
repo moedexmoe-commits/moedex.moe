@@ -79,7 +79,12 @@ for (const e of entries) {
   } catch (err) {
     console.log(`html    ${e.slug} (${err.message}) — trying /favicon.ico`);
   }
-  candidates.push(`${origin}/favicon.ico`, `${origin}/favicon.png`, `${origin}/apple-touch-icon.png`);
+  candidates.push(
+    `${origin}/favicon.png`,
+    `${origin}/apple-touch-icon.png`,
+    `${origin}/favicon.ico`,
+    `https://www.google.com/s2/favicons?domain=${encodeURIComponent(pageUrl.hostname)}&sz=128`,
+  );
 
   let done = false;
   for (const url of [...new Set(candidates)]) {

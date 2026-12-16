@@ -34,7 +34,7 @@ jobs:
           ICONS_DIR: icons
       - name: Delete icons for removed sites
         run: |
-          node -e "const fs=require('fs');const keep=new Set(fs.readdirSync('data/sites').filter(f=>f.endsWith('.json')).map(f=>f.replace('.json','')));for(const f of fs.readdirSync('icons')){if(/.webp$/i.test(f)&&!keep.has(f.replace(/.webp$/i,'')))fs.rmSync('icons/'+f)}"
+          node -e "const fs=require('fs');const keep=new Set(fs.readdirSync('data/sites').filter(f=>f.endsWith('.json')).map(f=>f.replace('.json','')));for(const f of fs.readdirSync('icons')){if(/\\.webp$/i.test(f)&&!keep.has(f.replace(/\\.webp$/i,'')))fs.rmSync('icons/'+f)}"
       - name: Commit new icons
         run: |
           git config user.name 'github-actions[bot]'
