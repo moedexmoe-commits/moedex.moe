@@ -17,6 +17,9 @@ const url = body.match(/^URL:\s*(https:\/\/\S+)/m)?.[1];
 const category = body.match(/^Category:\s*([a-z0-9-]+)/m)?.[1];
 const tags = (body.match(/^Tags:\s*(.+)$/m)?.[1] ?? '')
   .split(',').map((t) => t.trim().toLowerCase()).filter((t) => /^[a-z0-9-]+$/.test(t)).slice(0, 5);
+const languages = (body.match(/^Languages:\s*(.+)$/m)?.[1] ?? '')
+  .split(',').map((l) => l.trim().toLowerCase()).filter((l) => /^[a-z]{2}(-[a-z]{2})?$/.test(l)).slice(0, 8);
+const region = (body.match(/^Region:\s*([a-z-]+)/m)?.[1] ?? '').trim();
 if (!slug || !url || !category) throw new Error('Could not read name, URL or category from the issue');
 
 const cats = JSON.parse(await readFile(`${DATA_DIR}/categories.json`, 'utf8'));
@@ -40,7 +43,8 @@ const draft = {
   slug, name, url, category, rank,
   tags,                // visitor-selected tags (free, paid, nsfw, new…)
   blurb: 'TODO',       // too short on purpose: the build fails until you write the blurb yourself
-  languages: ['en'],
+  languages: languages.length ? languages : ['en'],
+  ...(region ? { region } : {}),
   nsfw: tags.includes('nsfw'),
   status: 'up',
   checkedAt: today,
