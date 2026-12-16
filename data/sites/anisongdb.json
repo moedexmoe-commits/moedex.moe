@@ -1,0 +1,27 @@
+{
+  "slug": "anisongdb",
+  "name": "AnisongDB",
+  "url": "https://anisongdb.com/",
+  "category": "music",
+  "rank": 3,
+  "tags": [
+    "free",
+    "database",
+    "anime"
+  ],
+  "blurb": "AnisongDB is a fast, searchable database of anime openings, endings, and insert songs. You can filter by artist, composer, season, or difficulty, making it a staple companion for AnimeMusicQuiz players.",
+  "blurbI18n": {
+    "fr": "AnisongDB est une base de données rapide dédiée aux génériques et chansons d’animes. Ses filtres par artiste, compositeur ou saison en font le compagnon idéal des joueurs d’AnimeMusicQuiz.",
+    "ar": "قاعدة بيانات سريعة للبحث في شارات الأنمي والأغاني الداخلية حسب الفنان أو الملحن أو الموسم. تُعد مرجعاً عملياً لعشاق موسيقى الأنمي ورفيقاً أساسياً للاعبي مسابقات أغاني الأنمي."
+  },
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

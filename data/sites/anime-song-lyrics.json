@@ -1,0 +1,27 @@
+{
+  "slug": "anime-song-lyrics",
+  "name": "Anime Song Lyrics",
+  "url": "https://www.animesonglyrics.com/",
+  "category": "music",
+  "rank": 4,
+  "tags": [
+    "free",
+    "database",
+    "anime"
+  ],
+  "blurb": "A long-standing lyrics archive offering romaji, original Japanese kanji, and English translations side by side for thousands of anime and visual novel songs.",
+  "blurbI18n": {
+    "fr": "Archive de paroles bien connue proposant côte à côte le romaji, le japonais original et la traduction anglaise pour des milliers de chansons tirées d’animes et de visual novels.",
+    "ar": "أرشيف عريق لكلمات أغاني الأنمي والروايات المرئية، يعرض النص الياباني الأصلي مع الروماجي والترجمة الإنجليزية جنباً إلى جنب لآلاف الأغاني."
+  },
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

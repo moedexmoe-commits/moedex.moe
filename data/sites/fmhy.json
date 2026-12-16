@@ -1,0 +1,29 @@
+{
+  "slug": "fmhy",
+  "name": "FMHY Video",
+  "url": "https://fmhy.net/video",
+  "category": "movies-tv",
+  "rank": 5,
+  "tags": [
+    "free",
+    "community",
+    "movies",
+    "tv",
+    "anime"
+  ],
+  "blurb": "FreeMediaHeckYeah (FMHY) maintains one of the web’s most actively updated community wikis for free streaming, anime, live TV, and media tools, with clear safety notes and starred top picks.",
+  "blurbI18n": {
+    "fr": "FreeMediaHeckYeah (FMHY) tient à jour l’un des wikis communautaires les plus complets du web pour le streaming, l’anime et les outils gratuits, avec des recommandations étoilées et des conseils de sécurité.",
+    "ar": "يدير مشروع FMHY أحد أكثر الأدلة المجتمعية تحديثاً على الإنترنت لمواقع البث المجاني والأفلام والأنمي والأدوات، مع توصيات مميزة وملاحظات أمان واضحة للمستخدمين."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

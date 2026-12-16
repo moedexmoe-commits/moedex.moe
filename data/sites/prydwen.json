@@ -1,0 +1,27 @@
+{
+  "slug": "prydwen",
+  "name": "Prydwen.gg",
+  "url": "https://www.prydwen.gg/",
+  "category": "gacha",
+  "rank": 1,
+  "tags": [
+    "free",
+    "database",
+    "modern-interface"
+  ],
+  "blurb": "Prydwen.gg publishes deeply researched tier lists, character builds, team synergies, and damage calculations for major gacha RPGs like Honkai: Star Rail, Wuthering Waves, and Zenless Zone Zero.",
+  "blurbI18n": {
+    "fr": "Prydwen.gg propose des tier lists fouillées, des guides de builds et des calculs d’équipe pour les grands gachas comme Honkai: Star Rail, Wuthering Waves ou Zenless Zone Zero.",
+    "ar": "يقدم Prydwen.gg قوائم تصنيف دقيقة وأدلة بناء شخصيات وتحليلات فرق لأشهر ألعاب الغاتشا مثل Honkai: Star Rail وWuthering Waves وZenless Zone Zero بأسلوب منظم ومحدّث."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

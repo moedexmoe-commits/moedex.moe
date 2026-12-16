@@ -1,0 +1,26 @@
+{
+  "slug": "animecorner",
+  "name": "Anime Corner",
+  "url": "https://animecorner.me/",
+  "category": "trends",
+  "rank": 2,
+  "tags": [
+    "free",
+    "anime",
+    "community"
+  ],
+  "blurb": "Anime Corner pairs fast seasonal anime news with widely shared weekly episode popularity polls, making it an easy way to see which shows are building buzz each week.",
+  "blurbI18n": {
+    "fr": "Anime Corner associe actualités anime réactives et sondages hebdomadaires très suivis pour prendre le pouls de la saison et repérer les épisodes qui font le plus parler d’eux.",
+    "ar": "يجمع Anime Corner بين تغطية أخبار الأنمي السريعة واستطلاعات الشعبية الأسبوعية للحلقات، مما يمنحك لمحة سريعة عن الأعمال التي تحظى بأكبر تفاعل في كل موسم."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

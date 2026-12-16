@@ -1,0 +1,28 @@
+{
+  "slug": "mangas-io",
+  "name": "Mangas.io",
+  "url": "https://www.mangas.io/",
+  "category": "manga",
+  "rank": 11,
+  "tags": [
+    "paid",
+    "licensed",
+    "official",
+    "modern-interface"
+  ],
+  "blurb": "Mangas.io is France’s leading legal manga subscription platform, partnering with major French publishers to deliver HD, ad-free reading across hundreds of shonen, seinen, and shojo volumes.",
+  "blurbI18n": {
+    "fr": "Première plateforme française d’abonnement manga légal, Mangas.io travaille avec de nombreux éditeurs pour offrir une lecture HD sans publicité sur des centaines de séries shonen, seinen et shojo.",
+    "ar": "منصة الاشتراك الرسمية الرائدة لقراءة المانجا باللغة الفرنسية، تتعاون Mangas.io مع أبرز دور النشر الفرنسية لتقديم مئات السلاسل بدقة عالية وبدون إعلانات."
+  },
+  "languages": [
+    "fr"
+  ],
+  "region": "europe",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

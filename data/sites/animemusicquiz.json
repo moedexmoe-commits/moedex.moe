@@ -1,0 +1,28 @@
+{
+  "slug": "animemusicquiz",
+  "name": "AnimeMusicQuiz",
+  "url": "https://animemusicquiz.com/",
+  "category": "quiz",
+  "rank": 1,
+  "tags": [
+    "free",
+    "anime",
+    "community",
+    "account-required"
+  ],
+  "blurb": "AnimeMusicQuiz turns your MyAnimeList or AniList into a multiplayer blind-test game where players race to identify anime openings, endings, and insert songs from short audio-video clips.",
+  "blurbI18n": {
+    "fr": "AnimeMusicQuiz transforme votre liste MAL ou AniList en blind-test multijoueur : affrontez vos amis pour reconnaître le plus vite possible des openings, endings et chansons d’animes.",
+    "ar": "يحوّل AnimeMusicQuiz قائمتك على MAL أو AniList إلى لعبة تحدٍ جماعية ممتعة، حيث تتسابق مع أصدقائك لتخمين شارات البداية والنهاية والأغاني من مقاطع قصيرة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

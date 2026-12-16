@@ -1,0 +1,28 @@
+{
+  "slug": "bingr",
+  "name": "Bingr",
+  "url": "https://bingr.st/",
+  "category": "movies-tv",
+  "rank": 4,
+  "tags": [
+    "free",
+    "streaming",
+    "movies",
+    "tv",
+    "modern-interface"
+  ],
+  "blurb": "Bingr keeps movie and show discovery effortless with a snappy card grid, auto-next episode support, and multiple stream providers so you can settle in without hunting for working links.",
+  "blurbI18n": {
+    "fr": "Bingr facilite la découverte de films et séries grâce à sa grille réactive, l’enchaînement automatique des épisodes et plusieurs sources vidéo intégrées pour éviter les liens morts.",
+    "ar": "يجعل Bingr اكتشاف الأفلام والمسلسلات ومشاهدتها أمراً سلساً بفضل تصميمه السريع وميزة التشغيل التلقائي للحلقة التالية وتعدد مصادر البث لتجنب الروابط المعطلة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

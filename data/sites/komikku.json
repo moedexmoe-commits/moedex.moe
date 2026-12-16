@@ -1,0 +1,29 @@
+{
+  "slug": "komikku",
+  "name": "Komikku",
+  "url": "https://github.com/komikku-app/komikku",
+  "category": "apps",
+  "rank": 5,
+  "tags": [
+    "free",
+    "community",
+    "modern-interface"
+  ],
+  "blurb": "An active Mihon fork for Android packed with extra quality-of-life features like automatic theme coloring from cover art, richer recommendation feeds, and flexible chapter filtering.",
+  "blurbI18n": {
+    "fr": "Fork actif de Mihon sur Android, Komikku ajoute de nombreuses options de confort comme les thèmes dynamiques tirés des couvertures, des recommandations enrichies et un filtrage avancé de la bibliothèque.",
+    "ar": "نسخة مطوّرة ونشطة من Mihon على أندرويد تضيف مزايا عملية إضافية، مثل تلوين الواجهة تلقائياً حسب غلاف العمل وتوصيات أذكى وخيارات متقدمة لترتيب الفصول والمكتبة."
+  },
+  "languages": [
+    "en",
+    "fr",
+    "ar",
+    "es"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

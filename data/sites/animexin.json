@@ -1,0 +1,29 @@
+{
+  "slug": "animexin",
+  "name": "AnimeXin",
+  "url": "https://animexin.dev/",
+  "category": "donghua",
+  "rank": 2,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "multi-language"
+  ],
+  "blurb": "AnimeXin focuses heavily on fast donghua releases with multiple mirror players and subtitle options spanning English, Indonesian, and other community languages. Its release calendar is easy to follow.",
+  "blurbI18n": {
+    "fr": "AnimeXin mise sur la rapidité de mise en ligne pour les donghua récents, avec plusieurs lecteurs miroirs et des sous-titres variés. Le suivi hebdomadaire des séries en cours y est très pratique.",
+    "ar": "يركز AnimeXin على نشر حلقات الدونغهوا بسرعة مع توفير عدة مشغلات بديلة وخيارات ترجمة متعددة. واجهته تجعل متابعة الإصدارات الأسبوعية المستمرة سهلة ومباشرة."
+  },
+  "languages": [
+    "en",
+    "id",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

@@ -1,22 +1,29 @@
 {
   "slug": "anime-sama",
-  "name": "Anime-sama",
+  "name": "Anime-Sama",
   "url": "https://anime-sama.tv/",
   "category": "anime",
   "rank": 2,
   "tags": [
     "free",
     "streaming",
-    "anime"
+    "anime",
+    "dub-friendly",
+    "modern-interface"
   ],
-  "blurb": "Anime-sama is a free anime streaming site with a large catalog of VF and VOSTFR episodes, fast updates, and a clean, easy-to-use interface.",
+  "blurb": "Built for French-speaking anime fans, Anime-Sama organizes seasonal series, classics, and films neatly by VF and VOSTFR tracks. Its no-nonsense catalog layout makes jumping straight into an episode effortless.",
+  "blurbI18n": {
+    "fr": "Référence incontournable pour le public francophone, Anime-Sama classe proprement les séries récentes, les classiques et les films en VF comme en VOSTFR. La navigation est directe et les sorties saisonnières suivent le rythme.",
+    "ar": "يُعد Anime-Sama وجهة مفضلة لمحبي الأنمي الناطقين بالفرنسية، حيث ينظم المسلسلات الموسمية والأفلام بوضوح بين الترجمة والدبلجة الفرنسية. تصميمه البسيط يتيح الوصول إلى الحلقات بسرعة دون تشتيت."
+  },
   "languages": [
     "fr"
   ],
-  "region": "world",
+  "region": "europe",
   "nsfw": false,
   "status": "up",
   "checkedAt": "2026-12-16",
   "addedAt": "2026-12-16",
-  "featured": false
+  "featured": false,
+  "trusted": true
 }

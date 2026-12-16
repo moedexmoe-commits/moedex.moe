@@ -1,0 +1,29 @@
+{
+  "slug": "trace-moe",
+  "name": "trace.moe",
+  "url": "https://trace.moe/",
+  "category": "tools",
+  "rank": 3,
+  "tags": [
+    "free",
+    "anime",
+    "modern-interface"
+  ],
+  "blurb": "Drop in any anime screenshot and trace.moe pinpoints the exact series, episode number, and timestamp within seconds, even playing back a short preview clip so you can verify the match.",
+  "blurbI18n": {
+    "fr": "Importez une simple capture d’écran d’anime et trace.moe retrouve en quelques secondes la série, le numéro d’épisode et le moment exact, avec un court extrait vidéo pour confirmer le résultat.",
+    "ar": "ارفع أي لقطة شاشة من أنمي وسيحدد لك trace.moe اسم العمل ورقم الحلقة والثانية الدقيقة خلال ثوانٍ، مع عرض مقطع معاينة قصير للتأكد من تطابق المشهد."
+  },
+  "languages": [
+    "en",
+    "ja",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

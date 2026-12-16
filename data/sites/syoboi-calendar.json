@@ -1,0 +1,27 @@
+{
+  "slug": "syoboi-calendar",
+  "name": "Syoboi Calendar",
+  "url": "https://cal.syoboi.jp/",
+  "category": "schedule",
+  "rank": 4,
+  "tags": [
+    "free",
+    "anime",
+    "database"
+  ],
+  "blurb": "Syoboi Calendar is the classic Japanese TV broadcast timetable for anime, tracking exact channel air times, special delays, and rebroadcasts across Japan down to the minute.",
+  "blurbI18n": {
+    "fr": "Syoboi Calendar est l’agenda japonais de référence pour la diffusion télévisée des animes : il recense à la minute près les horaires par chaîne, les décalages et les rediffusions au Japon.",
+    "ar": "يُعد Syoboi Calendar المرجع الياباني الأقدم والأدق لمواعيد بث الأنمي على القنوات التلفزيونية في اليابان، حيث يرصد أوقات العرض والتأجيلات والإعادات بدقة متناهية."
+  },
+  "languages": [
+    "ja"
+  ],
+  "region": "asia",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

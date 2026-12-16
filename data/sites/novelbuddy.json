@@ -1,0 +1,25 @@
+{
+  "slug": "novelbuddy",
+  "name": "NovelBuddy",
+  "url": "https://novelbuddy.me/home",
+  "category": "novel",
+  "rank": 2,
+  "tags": [
+    "free",
+    "modern-interface"
+  ],
+  "blurb": "NovelBuddy indexes thousands of translated web novels with active comment sections, genre rankings, and clean chapter navigation. It is a reliable starting point when exploring trending Asian fiction.",
+  "blurbI18n": {
+    "fr": "NovelBuddy recense des milliers de web novels traduits, accompagnés de classements par genre et d’une navigation fluide entre les chapitres. Un très bon point de départ pour découvrir les romans populaires.",
+    "ar": "يفهرس NovelBuddy آلاف روايات الويب المترجمة مع تصنيفات واضحة وتعليقات القراء وتنقل سلس بين الفصول. يُعد نقطة انطلاق ممتازة لاستكشاف الروايات الآسيوية الأكثر رواجاً."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

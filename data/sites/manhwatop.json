@@ -1,0 +1,24 @@
+{
+  "slug": "manhwatop",
+  "name": "ManhwaTop",
+  "url": "https://manhwatop.com/",
+  "category": "manhwa",
+  "rank": 4,
+  "tags": [
+    "free"
+  ],
+  "blurb": "A long-running manhwa and manhua aggregator with a broad backlist of completed and ongoing Korean webtoons. Handy when you are hunting down older chapters that smaller hubs no longer host.",
+  "blurbI18n": {
+    "fr": "Agrégateur installé de longue date, ManhwaTop dispose d’une vaste bibliothèque de manhwas et manhuas terminés ou en cours. Pratique pour retrouver des titres plus anciens absents des sites plus récents.",
+    "ar": "منصة قديمة ومعروفة تضم مكتبة واسعة من المانهوا الكورية والمانها الصينية المكتملة والمستمرة. تفيدك بشكل خاص عند البحث عن فصول أو أعمال قديمة يصعب إيجادها في المواقع الأحدث."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

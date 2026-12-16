@@ -1,0 +1,29 @@
+{
+  "slug": "seadex",
+  "name": "SeaDex",
+  "url": "https://releases.moe/",
+  "category": "download",
+  "rank": 4,
+  "tags": [
+    "free",
+    "download",
+    "anime",
+    "database",
+    "community"
+  ],
+  "blurb": "Curated by fansub and encoding enthusiasts, SeaDex compares available anime releases and highlights the best-looking video encode and subtitle track for every show so you never have to guess.",
+  "blurbI18n": {
+    "fr": "Maintenu par des passionnés d’encodage et de fansub, SeaDex compare les différentes sorties d’un anime pour recommander la meilleure version vidéo et la traduction la plus fidèle.",
+    "ar": "دليل مجتمعي دقيق يقارن بين إصدارات الأنمي المختلفة ليوصي بأفضل نسخة من حيث جودة الصورة والترجمة لكل عمل، مما يوفر عليك عناء البحث والمقارنة اليدوية."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

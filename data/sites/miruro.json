@@ -1,0 +1,30 @@
+{
+  "slug": "miruro",
+  "name": "Miruro",
+  "url": "https://www.miruro.cx/",
+  "category": "anime",
+  "rank": 5,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "soft-sub",
+    "dub-friendly",
+    "modern-interface"
+  ],
+  "blurb": "Miruro feels closer to a native media app than a typical streaming site, combining AniList sync, clean episode timelines, and multiple fallback mirrors so you rarely get stuck on a broken stream.",
+  "blurbI18n": {
+    "fr": "Miruro ressemble davantage à une application moderne qu’à un site classique, avec synchronisation AniList, fiches propres et plusieurs lecteurs de secours. Idéal pour enchaîner sa saison sans mauvaises surprises.",
+    "ar": "يمنحك Miruro تجربة أقرب لتطبيقات البث الحديثة بفضل مزامنة AniList وتصميمه العصري المرتب. كما يعتمد على عدة مصادر بديلة لتقليل انقطاع البث أثناء متابعة الحلقات الأسبوعية."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

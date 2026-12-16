@@ -1,0 +1,32 @@
+{
+  "slug": "lookmovie2",
+  "name": "LookMovie2",
+  "url": "https://www.lookmovie2.to/",
+  "category": "movies-tv",
+  "rank": 3,
+  "tags": [
+    "free",
+    "streaming",
+    "movies",
+    "tv",
+    "multi-language"
+  ],
+  "blurb": "A long-standing free movie and TV streaming portal known for its clean player, well-synced multilingual subtitles, and a deep archive stretching from classic cinema to current releases.",
+  "blurbI18n": {
+    "fr": "Portail bien connu pour regarder films et séries gratuitement, LookMovie2 se distingue par son lecteur propre, ses sous-titres multilingues bien calés et un catalogue allant des classiques aux nouveautés.",
+    "ar": "منصة معروفة لمشاهدة الأفلام والمسلسلات مجاناً، تتميز بمشغل نظيف وترجمات متزامنة بعدة لغات وأرشيف غني يمتد من الكلاسيكيات إلى أحدث الإصدارات."
+  },
+  "languages": [
+    "en",
+    "fr",
+    "ar",
+    "es"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "azora-manga",
+  "name": "Azora Manga",
+  "url": "https://azoramanga.net/",
+  "category": "manga",
+  "rank": 8,
+  "tags": [
+    "free",
+    "community",
+    "modern-interface"
+  ],
+  "blurb": "Azora Manga is a favorite Arabic reading hub with a clean vertical reader and a rich catalog of fantasy, romance, and action manhwa and manga updated daily by active translation teams.",
+  "blurbI18n": {
+    "fr": "Azora Manga est une adresse très appréciée des lecteurs arabophones, offrant un lecteur vertical fluide et un riche catalogue de manhwas et mangas mis à jour quotidiennement.",
+    "ar": "يُعد أزورا مانجا وجهة مفضلة للقراء العرب بفضل قارئه العمودي المريح ومكتبته الغنية بأعمال المانجا والمانهوا في تصنيفات الفانتازيا والأكشن والرومانسية مع تحديثات يومية مستمرة."
+  },
+  "languages": [
+    "ar"
+  ],
+  "region": "middle-east",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

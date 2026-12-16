@@ -1,0 +1,32 @@
+{
+  "slug": "comick",
+  "name": "ComicK",
+  "url": "https://comick.dev/",
+  "category": "database",
+  "rank": 3,
+  "tags": [
+    "free",
+    "database",
+    "tracker",
+    "community",
+    "modern-interface"
+  ],
+  "blurb": "ComicK serves as a fast, community-driven tracker and discovery database for manga, manhwa, and webtoons, with rich genre tags, user lists, and release tracking across multiple languages.",
+  "blurbI18n": {
+    "fr": "ComicK propose une base de découverte et de suivi très réactive pour les mangas, manhwas et webtoons, avec un système de tags précis, des listes perso et le suivi des sorties multilingues.",
+    "ar": "يوفر ComicK قاعدة بيانات سريعة ومجتمعاً نشطاً لتتبع واكتشاف المانجا والمانهوا والويبتون، مع وسوم دقيقة للتصنيفات وقوائم شخصية ومتابعة للإصدارات بعدة لغات."
+  },
+  "languages": [
+    "en",
+    "fr",
+    "ar",
+    "es"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

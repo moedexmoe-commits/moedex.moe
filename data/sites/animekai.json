@@ -7,9 +7,15 @@
   "tags": [
     "free",
     "streaming",
-    "anime"
+    "anime",
+    "soft-sub",
+    "dub-friendly"
   ],
-  "blurb": "AnimeKai is a free anime streaming site with a large catalog of subbed and dubbed episodes, fast updates, and a clean, easy-to-use interface.",
+  "blurb": "AnimeKai used to be a popular pick for subbed and dubbed anime streams with fast seasonal updates and a lightweight player. It is currently offline and kept here for archive and alternative lookup.",
+  "blurbI18n": {
+    "fr": "AnimeKai a longtemps été apprécié pour son catalogue complet en sous-titré et doublé ainsi que son lecteur léger. Le site est actuellement hors ligne et reste listé ici pour aider à trouver des alternatives fiables.",
+    "ar": "كان موقع AnimeKai خياراً شائعاً لمتابعة الأنمي المترجم والمدبلج بفضل تحديثاته السريعة ومشغله الخفيف. الموقع متوقف حالياً، ونحتفظ بصفحته هنا كمرجع لمساعدتك على إيجاد بدائل نشطة."
+  },
   "languages": [
     "en"
   ],

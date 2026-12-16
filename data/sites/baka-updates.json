@@ -1,0 +1,27 @@
+{
+  "slug": "baka-updates",
+  "name": "Baka-Updates Manga",
+  "url": "https://www.mangaupdates.com/",
+  "category": "database",
+  "rank": 5,
+  "tags": [
+    "free",
+    "database",
+    "tracker"
+  ],
+  "blurb": "MangaUpdates (Baka-Updates) is the most thorough reference for manga, manhwa, and scanlation release histories, letting you check licensing status, chapter counts, and granular content tags in seconds.",
+  "blurbI18n": {
+    "fr": "MangaUpdates (Baka-Updates) reste la référence la plus complète pour suivre l’historique des sorties manga et scantrad, vérifier les licences officielles et explorer des tags thématiques très fins.",
+    "ar": "يُعد MangaUpdates المرجع الأشمل لتتبع تاريخ إصدارات المانجا والمانهوا وترجماتها، مع إمكانية التحقق من حالة الترخيص الرسمي وعدد الفصول وتصفية الأعمال بوسوم دقيقة جداً."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

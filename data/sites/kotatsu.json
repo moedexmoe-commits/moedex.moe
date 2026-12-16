@@ -1,0 +1,30 @@
+{
+  "slug": "kotatsu",
+  "name": "Kotatsu",
+  "url": "https://github.com/Kotatsu-Redo/Kotatsu-Redo/",
+  "category": "apps",
+  "rank": 2,
+  "tags": [
+    "free",
+    "community",
+    "modern-interface"
+  ],
+  "blurb": "Kotatsu is a sleek open-source Android manga reader that works cleanly out of the box, offering Material You theming, offline chapter caching, and built-in sync with major anime and manga trackers.",
+  "blurbI18n": {
+    "fr": "Kotatsu est une application Android open-source élégante pour lire des mangas, prête à l’emploi avec interface Material You, téléchargement hors ligne et synchronisation avec les principaux trackers.",
+    "ar": "تطبيق أندرويد مفتوح المصدر وأنيق لقراءة المانجا، يعمل بسلاسة فور تثبيته مع تصميم عصري ودعم التحميل للقراءة دون اتصال ومزامنة التقدم مع أبرز مواقع التتبع."
+  },
+  "languages": [
+    "en",
+    "fr",
+    "ar",
+    "es"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "anizone",
+  "name": "AniZone",
+  "url": "https://anizone.to/",
+  "category": "anime",
+  "rank": 7,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "self-host",
+    "soft-sub",
+    "multi-language",
+    "modern-interface"
+  ],
+  "blurb": "AniZone focuses on sharp video quality and clean soft subtitles across several languages, without burying the player under clutter. Its minimalist layout puts the episode front and center.",
+  "blurbI18n": {
+    "fr": "AniZone met l’accent sur une belle qualité d’image et des sous-titres souples disponibles en plusieurs langues, le tout dans une mise en page minimaliste qui laisse toute la place au lecteur vidéo.",
+    "ar": "يركز AniZone على جودة العرض العالية وتوفير ترجمة مرنة بعدة لغات ضمن تصميم هادئ وبسيط. خلو الصفحات من الزحام يجعل تجربة المشاهدة مريحة وسريعة على مختلف الأجهزة."
+  },
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "ar"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

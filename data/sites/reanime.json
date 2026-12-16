@@ -1,15 +1,23 @@
 {
   "slug": "reanime",
-  "name": "Reanime",
+  "name": "Re:Anime",
   "url": "https://reanime.cz/",
   "category": "anime",
   "rank": 1,
   "tags": [
     "free",
     "streaming",
-    "anime"
+    "anime",
+    "self-host",
+    "soft-sub",
+    "dub-friendly",
+    "modern-interface"
   ],
-  "blurb": "Reanime is a free anime streaming site with a large catalog of subbed and dubbed episodes, fast updates, and a clean, easy-to-use interface.",
+  "blurb": "Re:Anime pairs a snappy, clutter-free player with both soft-subbed and dubbed anime releases. Episodes land quickly after broadcast, and built-in download options make it handy when you want to watch offline.",
+  "blurbI18n": {
+    "fr": "Re:Anime mise sur un lecteur fluide et une interface épurée, avec un grand choix d’animes en VOSTFR/VOSTA et en doublage anglais. Les épisodes arrivent vite après la diffusion japonaise et le téléchargement reste simple.",
+    "ar": "يجمع موقع Re:Anime بين مشغل سريع وواجهة نظيفة خالية من التعقيد، مع مكتبة واسعة من الأنمي المترجم والمدبلج. تتوفر الحلقات الجديدة بعد وقت قصير من عرضها، كما يدعم خيارات تحميل مريحة للمشاهدة لاحقاً."
+  },
   "languages": [
     "en"
   ],
@@ -18,5 +26,6 @@
   "status": "up",
   "checkedAt": "2026-12-16",
   "addedAt": "2026-12-16",
-  "featured": false
+  "featured": true,
+  "trusted": true
 }

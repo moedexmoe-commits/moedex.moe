@@ -1,0 +1,27 @@
+{
+  "slug": "fmteam",
+  "name": "FMTeam",
+  "url": "https://fmteam.fr/",
+  "category": "manga",
+  "rank": 13,
+  "tags": [
+    "free",
+    "community",
+    "modern-interface"
+  ],
+  "blurb": "FMTeam is an active French scanlation team publishing its own clean, carefully edited VF chapters directly on a fast, minimalist reader without unnecessary clutter.",
+  "blurbI18n": {
+    "fr": "FMTeam est une équipe de scantrad francophone active qui publie directement ses propres chapitres VF soignés sur un lecteur rapide, sobre et très agréable à parcourir.",
+    "ar": "فريق ترجمة فرنسي نشط ينشر فصوله المترجمة والمحررة بعناية مباشرة عبر قارئ سريع وبسيط خالٍ من التعقيد لمحبي قراءة المانجا بالفرنسية."
+  },
+  "languages": [
+    "fr"
+  ],
+  "region": "europe",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

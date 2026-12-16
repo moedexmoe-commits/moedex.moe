@@ -1,0 +1,27 @@
+{
+  "slug": "saucenao",
+  "name": "SauceNAO",
+  "url": "https://saucenao.com/",
+  "category": "tools",
+  "rank": 4,
+  "tags": [
+    "free",
+    "anime"
+  ],
+  "blurb": "SauceNAO is the staple reverse-image search engine for anime illustrations, manga panels, and Pixiv fan art, quickly tracing cropped reposts back to the original artist and source page.",
+  "blurbI18n": {
+    "fr": "SauceNAO est le moteur de recherche d’image inversée de référence pour les illustrations, planches de manga et fanarts Pixiv, permettant de retrouver l’artiste original en un clic.",
+    "ar": "محرك البحث العكسي الأشهر لرسومات الأنمي وصفحات المانجا وأعمال Pixiv، يساعدك على الوصول إلى الفنان الأصلي ومصدر الصورة بسرعة حتى لو كانت مقصوصة أو معاد نشرها."
+  },
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

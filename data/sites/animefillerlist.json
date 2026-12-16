@@ -1,0 +1,27 @@
+{
+  "slug": "animefillerlist",
+  "name": "AnimeFillerList",
+  "url": "https://www.animefillerlist.com/",
+  "category": "guides",
+  "rank": 1,
+  "tags": [
+    "free",
+    "anime",
+    "database"
+  ],
+  "blurb": "Before starting a long-running shonen like Naruto, Bleach, or One Piece, AnimeFillerList clearly marks manga-canon, mixed, and pure-filler episodes so you can skip detours without missing plot.",
+  "blurbI18n": {
+    "fr": "Indispensable avant d’attaquer un grand shonen comme Naruto, Bleach ou One Piece : AnimeFillerList sépare clairement les épisodes canon, mixtes et fillers pour avancer dans l’histoire sans détour.",
+    "ar": "مرجع عملي قبل متابعة أنميات الشونين الطويلة مثل ناروتو وبليتش وون بيس، حيث يوضح AnimeFillerList الحلقات المقتبسة من المانجا وحلقات الفلر بدقة لتوفير وقتك."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

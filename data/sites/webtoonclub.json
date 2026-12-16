@@ -1,0 +1,25 @@
+{
+  "slug": "webtoonclub",
+  "name": "WebtoonClub",
+  "url": "https://webtoonclub.com/",
+  "category": "manhwa",
+  "rank": 2,
+  "tags": [
+    "free",
+    "modern-interface"
+  ],
+  "blurb": "WebtoonClub collects popular Korean manhwa and full-color webtoons in a clean vertical reader. Chapters load continuously without awkward breaks, making long action or romance binges easy on the eyes.",
+  "blurbI18n": {
+    "fr": "WebtoonClub réunit de nombreux manhwas coréens tout en couleurs dans un lecteur vertical fluide. L’enchaînement des planches se fait sans coupure gênante, parfait pour lire confortablement sur téléphone.",
+    "ar": "يجمع WebtoonClub أشهر أعمال المانهوا الكورية الملونة ضمن قارئ عمودي سلس. تتدفق الصفحات بشكل متواصل دون تقطيع مزعج، مما يجعله مثالياً لجلسات القراءة الطويلة على الهاتف."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

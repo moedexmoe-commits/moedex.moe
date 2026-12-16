@@ -1,0 +1,29 @@
+{
+  "slug": "rivestream",
+  "name": "RiveStream",
+  "url": "https://www.rivestream.app/",
+  "category": "movies-tv",
+  "rank": 1,
+  "tags": [
+    "free",
+    "streaming",
+    "movies",
+    "tv",
+    "modern-interface"
+  ],
+  "blurb": "RiveStream wraps a Netflix-style dark interface around a broad catalog of movies, TV series, and anime, offering multiple playback servers, subtitle customization, and quick episode switching.",
+  "blurbI18n": {
+    "fr": "RiveStream habille un vaste catalogue de films et séries d’une interface sombre inspirée des plateformes de streaming, avec plusieurs serveurs de lecture et des sous-titres facilement réglables.",
+    "ar": "يقدم RiveStream واجهة داكنة عصرية تشبه منصات البث الكبرى مع مكتبة ضخمة من الأفلام والمسلسلات، إلى جانب خوادم تشغيل متعددة وخيارات مرنة للترجمة والتنقل بين الحلقات."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

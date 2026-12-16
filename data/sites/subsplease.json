@@ -1,0 +1,28 @@
+{
+  "slug": "subsplease",
+  "name": "SubsPlease",
+  "url": "https://subsplease.org/",
+  "category": "download",
+  "rank": 3,
+  "tags": [
+    "free",
+    "download",
+    "anime",
+    "soft-sub"
+  ],
+  "blurb": "SubsPlease publishes fast, reliable simulcast anime releases in 1080p, 720p, and SD via torrents and XDCC, alongside a tidy weekly airing schedule so you know exactly when each episode drops.",
+  "blurbI18n": {
+    "fr": "SubsPlease met en ligne très rapidement les simulcasts de la saison en 1080p, 720p ou SD via torrent et XDCC, avec un calendrier clair pour suivre l’heure exacte de chaque sortie.",
+    "ar": "ينشر SubsPlease حلقات الأنمي الموسمية بسرعة وانتظام بجودات 1080p و720p عبر التورنت وXDCC، مع جدول بث أسبوعي واضح يساعدك على معرفة موعد نزول كل حلقة بدقة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

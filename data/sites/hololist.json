@@ -1,0 +1,27 @@
+{
+  "slug": "hololist",
+  "name": "Hololist",
+  "url": "https://hololist.net/",
+  "category": "vtuber",
+  "rank": 2,
+  "tags": [
+    "free",
+    "database",
+    "community"
+  ],
+  "blurb": "Hololist indexes virtual YouTuber profiles, agencies, debut dates, and channel stats in a clean directory, making it simple to look up creators or browse VTuber groups by language.",
+  "blurbI18n": {
+    "fr": "Hololist recense les profils de VTubers, leurs agences, dates de début et statistiques de chaîne dans un annuaire clair, pratique pour découvrir de nouveaux créateurs par langue.",
+    "ar": "دليل منظم يوثق ملفات الفيتيوبرز ووكالاتهم وتواريخ انطلاقهم وإحصائيات قنواتهم، مما يسهل البحث عن صناع المحتوى الافتراضيين أو استكشافهم حسب اللغة."
+  },
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

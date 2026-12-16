@@ -1,0 +1,27 @@
+{
+  "slug": "anymex",
+  "name": "AnymeX",
+  "url": "https://anymex.vercel.app/",
+  "category": "apps",
+  "rank": 4,
+  "tags": [
+    "free",
+    "community",
+    "anime",
+    "modern-interface"
+  ],
+  "blurb": "AnymeX brings anime, manga, and light novels together inside one cross-platform app for Android, iOS, Windows, and macOS. It pairs smooth playback with AniList and MyAnimeList syncing.",
+  "blurbI18n": {
+    "fr": "AnymeX réunit anime, manga et light novels dans une seule application multiplateforme (Android, iOS, Windows, macOS), avec une interface moderne et la synchronisation AniList ou MyAnimeList.",
+    "ar": "يجمع AnymeX بين الأنمي والمانجا والروايات الخفيفة في تطبيق واحد متعدد المنصات لأندرويد وآيفون وويندوز وماك، مع تصميم جذاب ومزامنة مباشرة مع AniList وMyAnimeList."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

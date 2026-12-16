@@ -1,0 +1,33 @@
+{
+  "slug": "mangadex",
+  "name": "MangaDex",
+  "url": "https://mangadex.org/",
+  "category": "manga",
+  "rank": 1,
+  "tags": [
+    "free",
+    "community",
+    "multi-language",
+    "modern-interface"
+  ],
+  "blurb": "MangaDex is the gold standard for ad-free community scanlations, letting translation groups upload directly in dozens of languages including English, French, and Arabic. Its reader and advanced filters are hard to beat.",
+  "blurbI18n": {
+    "fr": "MangaDex reste la référence absolue de la lecture sans publicité : les équipes de scantrad y publient directement en français, anglais, arabe et bien d’autres langues, avec un lecteur ultra-personnalisable.",
+    "ar": "يُعد MangaDex المعيار الذهبي لقراءة المانجا بدون إعلانات، حيث ترفع فرق الترجمة فصولها مباشرة بعشرات اللغات بما فيها العربية والفرنسية والإنجليزية، مع قارئ مرن وفلاتر بحث متقدمة."
+  },
+  "languages": [
+    "en",
+    "fr",
+    "ar",
+    "es",
+    "pt",
+    "ja"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

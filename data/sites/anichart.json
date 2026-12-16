@@ -1,0 +1,28 @@
+{
+  "slug": "anichart",
+  "name": "AniChart",
+  "url": "https://anichart.net/",
+  "category": "schedule",
+  "rank": 2,
+  "tags": [
+    "free",
+    "anime",
+    "tracker",
+    "modern-interface"
+  ],
+  "blurb": "Powered directly by AniList, AniChart lays out seasonal and upcoming anime in clean visual grids with countdown timers, studio info, and one-click list syncing for logged-in AniList users.",
+  "blurbI18n": {
+    "fr": "Directement relié à AniList, AniChart présente les saisons en cours et à venir sous forme de cartes claires avec minuteurs de diffusion, studios et ajout en un clic à votre liste.",
+    "ar": "يعتمد AniChart مباشرة على بيانات AniList لعرض أنميات الموسم الحالي والقادم في بطاقات بصرية مرتبة مع أوقات البث ومعلومات الاستوديو ومزامنة فورية مع حسابك."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

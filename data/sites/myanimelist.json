@@ -1,0 +1,29 @@
+{
+  "slug": "myanimelist",
+  "name": "MyAnimeList",
+  "url": "https://myanimelist.net/",
+  "category": "database",
+  "rank": 1,
+  "tags": [
+    "free",
+    "database",
+    "tracker",
+    "community",
+    "anime"
+  ],
+  "blurb": "MyAnimeList is the largest English-speaking anime and manga database, home to millions of user lists, episode discussions, staff credits, and community rankings that have shaped otaku discovery for years.",
+  "blurbI18n": {
+    "fr": "Plus grande base de données communautaire dédiée à l’anime et au manga, MyAnimeList réunit des millions de listes, critiques, fiches de staff et classements suivis dans le monde entier.",
+    "ar": "أكبر قاعدة بيانات ومجتمع لمتابعة الأنمي والمانجا، يضم MyAnimeList ملايين القوائم الشخصية والمراجعات وبيانات طاقم العمل والتقييمات التي يعتمد عليها المتابعون حول العالم."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

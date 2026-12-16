@@ -1,0 +1,37 @@
+{
+  "slug": "crunchyroll",
+  "name": "Crunchyroll",
+  "url": "https://www.crunchyroll.com/",
+  "category": "anime",
+  "rank": 9,
+  "tags": [
+    "paid",
+    "licensed",
+    "official",
+    "streaming",
+    "anime",
+    "multi-language",
+    "dub-friendly",
+    "soft-sub"
+  ],
+  "blurb": "The largest official anime streaming service outside Japan, Crunchyroll carries hundreds of simulcasts with subtitles and dubs in English, French, Arabic, Spanish, and more across web, TV, and mobile apps.",
+  "blurbI18n": {
+    "fr": "Plus grande plateforme légale d’anime hors Japon, Crunchyroll propose des centaines de simulcasts avec sous-titres et doublages en français, anglais, arabe ou espagnol, sur navigateur, TV connectée et mobile.",
+    "ar": "أكبر منصة رسمية مرخصة لبث الأنمي عالمياً، توفر كرانشي رول مئات الأعمال بالتزامن مع عرضها في اليابان مع ترجمة عربية وفرنسية وإنجليزية ودبلجات متعددة عبر الويب والهواتف والشاشات الذكية."
+  },
+  "languages": [
+    "en",
+    "fr",
+    "ar",
+    "es",
+    "pt",
+    "de"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

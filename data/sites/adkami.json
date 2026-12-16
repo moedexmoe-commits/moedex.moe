@@ -1,0 +1,29 @@
+{
+  "slug": "adkami",
+  "name": "ADKami",
+  "url": "https://www.adkami.com/",
+  "category": "anime",
+  "rank": 18,
+  "tags": [
+    "free",
+    "community",
+    "database",
+    "tracker",
+    "anime"
+  ],
+  "blurb": "ADKami is a long-running French anime community and directory featuring episode release schedules, detailed series pages, personal watchlists, and links to official and community streams.",
+  "blurbI18n": {
+    "fr": "Communauté francophone installée de longue date, ADKami réunit fiches détaillées, planning des sorties, gestion de liste personnelle et accès rapide aux épisodes d’animes et dramas.",
+    "ar": "مجتمع ودليل فرنسي عريق لمحبي الأنمي، يقدم ADKami صفحات تفصيلية للأعمال وجداول مواعيد الحلقات وقوائم تتبع شخصية مع روابط منظمة لمتابعة الأنمي."
+  },
+  "languages": [
+    "fr"
+  ],
+  "region": "europe",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

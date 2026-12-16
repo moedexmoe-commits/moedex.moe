@@ -1,0 +1,28 @@
+{
+  "slug": "livechart",
+  "name": "LiveChart.me",
+  "url": "https://www.livechart.me/",
+  "category": "schedule",
+  "rank": 1,
+  "tags": [
+    "free",
+    "anime",
+    "tracker",
+    "modern-interface"
+  ],
+  "blurb": "LiveChart.me is the go-to seasonal anime calendar, displaying exact countdowns in your local time zone, official stream links, trailers, and customizable filters so you never miss a premiere.",
+  "blurbI18n": {
+    "fr": "LiveChart.me est le calendrier de référence pour suivre les saisons d’anime : comptes à rebours dans votre fuseau horaire, bandes-annonces, liens légaux et filtres pratiques pour ne rater aucune sortie.",
+    "ar": "يُعد LiveChart.me التقويم الأشهر لمتابعة مواسم الأنمي، حيث يعرض عداداً تنازلياً دقيقاً حسب توقيتك المحلي مع العروض الترويجية وروابط البث الرسمية لتتبع كل حلقة جديدة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "vostfree",
+  "name": "Vostfree",
+  "url": "https://vostfree.ws/",
+  "category": "anime",
+  "rank": 17,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "dub-friendly"
+  ],
+  "blurb": "Vostfree is a well-known French streaming hub that covers both VOSTFR simulcasts and French-dubbed series, offering multiple backup players per episode so you can switch quickly if a stream buffers.",
+  "blurbI18n": {
+    "fr": "Vostfree est un portail francophone très fréquenté qui couvre aussi bien les sorties VOSTFR que les séries en VF, avec plusieurs lecteurs de secours par épisode pour éviter les coupures.",
+    "ar": "موقع فرنسي معروف يغطي كلاً من الأنمي المترجم والمدبلج بالفرنسية، ويوفر عدة مشغلات بديلة لكل حلقة لتسهيل التبديل السريع في حال بطء أحد السيرفرات."
+  },
+  "languages": [
+    "fr"
+  ],
+  "region": "europe",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

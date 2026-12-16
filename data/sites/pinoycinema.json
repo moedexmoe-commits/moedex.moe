@@ -1,0 +1,27 @@
+{
+  "slug": "pinoycinema",
+  "name": "PinoyCinema",
+  "url": "https://pinoycinema.net/",
+  "category": "movies-tv",
+  "rank": 6,
+  "tags": [
+    "free",
+    "streaming",
+    "movies",
+    "tv"
+  ],
+  "blurb": "PinoyCinema highlights Filipino movies, regional dramas, and Asian cinema alongside popular international releases, making it a handy stop for Southeast Asian viewers and diaspora audiences.",
+  "blurbI18n": {
+    "fr": "PinoyCinema met en avant le cinéma philippin, les séries régionales et les films asiatiques aux côtés de sorties internationales, très apprécié du public d’Asie du Sud-Est.",
+    "ar": "يركز PinoyCinema على الأفلام الفلبينية والدراما الإقليمية والسينما الآسيوية إلى جانب الإصدارات العالمية، مما يجعله وجهة مميزة لجمهور جنوب شرق آسيا."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "asia",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

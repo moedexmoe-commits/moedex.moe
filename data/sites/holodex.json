@@ -1,0 +1,32 @@
+{
+  "slug": "holodex",
+  "name": "Holodex",
+  "url": "https://holodex.net/",
+  "category": "vtuber",
+  "rank": 1,
+  "tags": [
+    "free",
+    "streaming",
+    "community",
+    "multi-language",
+    "modern-interface"
+  ],
+  "blurb": "Holodex is the hub for VTuber fans, tracking live streams, upcoming schedules, translated clips, and music covers across Hololive, Nijisanji, and indie creators—complete with a multi-view stream layout.",
+  "blurbI18n": {
+    "fr": "Holodex est le centre névralgique des fans de VTubers : lives en cours, plannings, clips sous-titrés et reprises musicales de Hololive, Nijisanji ou d’indépendants, avec un mode multi-écrans génial.",
+    "ar": "المنصة الأبرز لمتابعي الفيتيوبرز، حيث تجمع البثوث المباشرة والجداول والمقاطع المترجمة والأغاني لفرق مثل Hololive وNijisanji والمستقلين مع ميزة مشاهدة عدة بثوث معاً."
+  },
+  "languages": [
+    "en",
+    "ja",
+    "id",
+    "es"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

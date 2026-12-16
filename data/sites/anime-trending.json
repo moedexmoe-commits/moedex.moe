@@ -1,0 +1,27 @@
+{
+  "slug": "anime-trending",
+  "name": "Anime Trending",
+  "url": "https://anitrendz.com/",
+  "category": "trends",
+  "rank": 1,
+  "tags": [
+    "free",
+    "anime",
+    "community"
+  ],
+  "blurb": "Anime Trending runs weekly community polls tracking the most popular airing anime, characters, ships, and theme songs each season, alongside editorial news and annual fan-voted awards.",
+  "blurbI18n": {
+    "fr": "Anime Trending publie chaque semaine ses classements votés par la communauté : meilleurs animes de la saison, personnages préférés et génériques populaires, en plus de ses récompenses annuelles.",
+    "ar": "ينشر Anime Trending تصنيفات أسبوعية مبنية على تصويت الجمهور لأكثر الأنميات والشخصيات والشارات شعبية كل موسم، إلى جانب أخبار الصناعة وجوائزه السنوية الشهيرة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

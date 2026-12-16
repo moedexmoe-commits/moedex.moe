@@ -1,0 +1,26 @@
+{
+  "slug": "wotaku",
+  "name": "Wotaku Wiki",
+  "url": "https://wotaku.wiki/glossary/general/",
+  "category": "guides",
+  "rank": 2,
+  "tags": [
+    "free",
+    "anime",
+    "community"
+  ],
+  "blurb": "Wotaku Wiki maintains clear, beginner-friendly guides and glossaries covering otaku terminology, video encoding basics, reader setups, and curated web resources.",
+  "blurbI18n": {
+    "fr": "Wotaku Wiki propose des guides accessibles et un glossaire complet autour de la culture otaku, des bases de l’encodage vidéo et de la configuration des lecteurs de manga ou d’anime.",
+    "ar": "يقدم Wotaku Wiki أدلة مبسطة ومعجماً شاملاً لمصطلحات ثقافة الأوتاكو، إضافة إلى شروحات عملية حول جودة الفيديو وإعداد تطبيقات قراءة المانجا ومشاهدة الأنمي."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "franime",
+  "name": "FRAnime",
+  "url": "https://franime.fr/",
+  "category": "anime",
+  "rank": 16,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "dub-friendly",
+    "modern-interface"
+  ],
+  "blurb": "FRAnime offers a sleek, ad-light French anime streaming experience with both VF and VOSTFR options, neat seasonal browsing, and fast episode loading across desktop and mobile browsers.",
+  "blurbI18n": {
+    "fr": "FRAnime propose une interface moderne et agréable pour regarder des animes en VF ou VOSTFR, avec un parcours saisonnier clair et des épisodes qui se lancent vite sur ordinateur comme sur mobile.",
+    "ar": "يوفر FRAnime تجربة مشاهدة فرنسية حديثة وخفيفة مع توفر الترجمة والدبلجة الفرنسية (VF وVOSTFR)، وتنظيم واضح لأعمال الموسم وسرعة تشغيل ممتازة على الحاسوب والهاتف."
+  },
+  "languages": [
+    "fr"
+  ],
+  "region": "europe",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "anime4up",
+  "name": "Anime4up",
+  "url": "https://anime4up.bond/",
+  "category": "anime",
+  "rank": 13,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "download"
+  ],
+  "blurb": "A longtime staple for Arabic-speaking anime fans, Anime4up maintains an extensive archive of ongoing series, classics, and movies with plenty of mirror servers and direct download links.",
+  "blurbI18n": {
+    "fr": "Acteur historique du streaming d’anime en arabe, Anime4up rassemble une immense bibliothèque de séries en cours, de classiques et de films, accompagnée de nombreux lecteurs miroirs et liens de téléchargement.",
+    "ar": "يُعد Anime4up من أقدم وأكبر مواقع الأنمي العربية، ويضم أرشيفاً ضخماً يجمع بين المسلسلات الموسمية والأعمال الكلاسيكية والأفلام مع وفرة في سيرفرات المشاهدة وروابط التحميل المباشر."
+  },
+  "languages": [
+    "ar"
+  ],
+  "region": "middle-east",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

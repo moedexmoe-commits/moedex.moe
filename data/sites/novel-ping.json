@@ -1,0 +1,25 @@
+{
+  "slug": "novel-ping",
+  "name": "Novel Ping",
+  "url": "https://novelping.com/",
+  "category": "novel",
+  "rank": 3,
+  "tags": [
+    "free",
+    "modern-interface"
+  ],
+  "blurb": "Novel Ping keeps chapter pages lightweight and fast, focusing on readable formatting for ongoing web novels. Its clean dark mode and quick search bar let you jump straight back into your current chapter.",
+  "blurbI18n": {
+    "fr": "Novel Ping privilégie des pages légères et une mise en forme lisible pour les web novels en cours. Son mode sombre soigné et sa recherche rapide permettent de reprendre sa lecture en un instant.",
+    "ar": "يركز Novel Ping على خفة الصفحات وتنسيق النص الواضح لروايات الويب المستمرة. بفضل الوضع الداكن المريح والبحث السريع يمكنك العودة فوراً إلى الفصل الذي توقفت عنده."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

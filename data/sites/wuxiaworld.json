@@ -1,0 +1,28 @@
+{
+  "slug": "wuxiaworld",
+  "name": "Wuxiaworld",
+  "url": "https://www.wuxiaworld.com/",
+  "category": "novel",
+  "rank": 4,
+  "tags": [
+    "freemium",
+    "licensed",
+    "official",
+    "community"
+  ],
+  "blurb": "One of the original licensed English publishers for Chinese wuxia, xianxia, and Korean web novels. Wuxiaworld works directly with authors and professional translators, offering polished edits and active reader forums.",
+  "blurbI18n": {
+    "fr": "Pionnier de l’édition officielle de romans wuxia, xianxia et web novels coréens en anglais, Wuxiaworld collabore directement avec les auteurs et des traducteurs pros pour proposer des textes soignés.",
+    "ar": "من أوائل المنصات الرسمية المرخصة لنشر روايات الووشيا والشيانشيا الصينية وروايات الويب الكورية بالإنجليزية، بالتعاون المباشر مع المؤلفين ومترجمين محترفين لضمان جودة لغوية عالية."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

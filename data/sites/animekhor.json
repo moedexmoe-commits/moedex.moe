@@ -1,0 +1,28 @@
+{
+  "slug": "animekhor",
+  "name": "AnimeKhor",
+  "url": "https://animekhor.org/",
+  "category": "donghua",
+  "rank": 1,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "soft-sub"
+  ],
+  "blurb": "AnimeKhor is one of the most consistent hubs for Chinese animation, covering ongoing 3D cultivation epics and 2D donghua alike. New episodes are posted promptly with readable English subtitles.",
+  "blurbI18n": {
+    "fr": "AnimeKhor compte parmi les adresses les plus fiables pour suivre le donghua, aussi bien les grandes séries 3D d’arts martiaux que l’animation 2D. Les épisodes sortent vite avec des sous-titres soignés.",
+    "ar": "يُعد AnimeKhor من أبرز المنصات المخصصة للأنميشن الصيني (الدونغهوا)، سواء أعمال الـ 3D الملحمية أو مسلسلات الـ 2D. يتميز بسرعة طرح الحلقات الجديدة وجودة الترجمة الإنجليزية."
+  },
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true
+}

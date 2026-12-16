@@ -1,0 +1,32 @@
+{
+  "slug": "nyaa",
+  "name": "Nyaa",
+  "url": "https://nyaa.si/",
+  "category": "download",
+  "rank": 1,
+  "tags": [
+    "free",
+    "download",
+    "anime",
+    "community",
+    "multi-language"
+  ],
+  "blurb": "Nyaa is the primary public BitTorrent index for East Asian media, hosting anime episodes, manga volumes, light novels, raw broadcasts, and soundtracks with clear trusted-uploader indicators.",
+  "blurbI18n": {
+    "fr": "Nyaa est l’index BitTorrent incontournable pour la culture japonaise et asiatique : animes, mangas, light novels, raws et bandes originales y sont classés avec des badges de confiance clairs.",
+    "ar": "يُعد Nyaa الفهرس العام الأهم لملفات التورنت الخاصة بالأنمي والمانجا والروايات الخفيفة والموسيقى اليابانية، مع تصنيف واضح للرافعين الموثوقين وسرعة كبيرة في توفر الإصدارات."
+  },
+  "languages": [
+    "en",
+    "ja",
+    "fr",
+    "ar"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

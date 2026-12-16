@@ -1,0 +1,27 @@
+{
+  "slug": "donghuastream",
+  "name": "DonghuaStream",
+  "url": "https://donghuastream.org/",
+  "category": "donghua",
+  "rank": 3,
+  "tags": [
+    "free",
+    "streaming",
+    "anime"
+  ],
+  "blurb": "Dedicated purely to Chinese animated series and movies, DonghuaStream keeps a clean archive of completed and airing titles. High-resolution video players make action-heavy 3D scenes look sharp.",
+  "blurbI18n": {
+    "fr": "Entièrement dédié à l’animation chinoise, DonghuaStream rassemble séries terminées, films et sorties de la semaine. La qualité HD met particulièrement en valeur les scènes d’action en 3D.",
+    "ar": "موقع مخصص بالكامل لمسلسلات وأفلام الدونغهوا الصينية، يضم أرشيفاً منظماً للأعمال المكتملة والمستمرة. توفر مشغلاته دقة عرض عالية تبرز تفاصيل مشاهد القتال ثلاثية الأبعاد."
+  },
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

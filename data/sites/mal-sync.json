@@ -1,0 +1,28 @@
+{
+  "slug": "mal-sync",
+  "name": "MAL-Sync",
+  "url": "https://malsync.moe/",
+  "category": "tools",
+  "rank": 2,
+  "tags": [
+    "free",
+    "community",
+    "tracker",
+    "anime"
+  ],
+  "blurb": "MAL-Sync is a browser extension that automatically updates your MyAnimeList, AniList, Kitsu, or Simkl progress as you watch anime or read manga across dozens of supported sites.",
+  "blurbI18n": {
+    "fr": "Extension de navigateur très pratique, MAL-Sync met automatiquement à jour votre avancée sur MyAnimeList, AniList, Kitsu ou Simkl dès que vous regardez un épisode ou lisez un chapitre.",
+    "ar": "إضافة متصفح ذكية تقوم بتحديث تقدمك تلقائياً على MyAnimeList وAniList وKitsu أثناء مشاهدتك للأنمي أو قراءتك للمانجا عبر عشرات المواقع المدعومة دون تدخل يدوي."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

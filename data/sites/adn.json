@@ -1,0 +1,32 @@
+{
+  "slug": "adn",
+  "name": "ADN (Animation Digital Network)",
+  "url": "https://animationdigitalnetwork.com/",
+  "category": "anime",
+  "rank": 15,
+  "tags": [
+    "paid",
+    "licensed",
+    "official",
+    "streaming",
+    "anime",
+    "dub-friendly",
+    "soft-sub",
+    "modern-interface"
+  ],
+  "blurb": "Animation Digital Network (ADN) is France’s dedicated legal anime streaming platform, known for high-quality French dubs (VF), fast VOSTFR simulcasts, and a deep library of beloved classics.",
+  "blurbI18n": {
+    "fr": "Plateforme légale française dédiée à l’animation japonaise, ADN brille par la qualité de ses VF, ses simulcasts VOSTFR rapides et un catalogue solide mêlant nouveautés et grands classiques.",
+    "ar": "منصة فرنسية رسمية مرخصة لبث الأنمي في أوروبا، تشتهر ADN بجودة الدبلجة الفرنسية العالية إلى جانب عرض أحدث الحلقات المترجمة بالتزامن مع اليابان ومكتبة غنية من الأعمال الكلاسيكية."
+  },
+  "languages": [
+    "fr"
+  ],
+  "region": "europe",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "hydrahd",
+  "name": "HydraHD",
+  "url": "https://hydrahd.gd/",
+  "category": "movies-tv",
+  "rank": 2,
+  "tags": [
+    "free",
+    "streaming",
+    "movies",
+    "tv",
+    "modern-interface"
+  ],
+  "blurb": "HydraHD focuses on fast-loading HD streams for recent theatrical movies and ongoing TV shows, with tidy season selectors and dependable backup players when traffic spikes.",
+  "blurbI18n": {
+    "fr": "HydraHD mise sur des flux HD rapides pour les films récents et les séries en cours, avec une navigation claire par saison et des lecteurs de secours fiables en cas d’affluence.",
+    "ar": "يركز HydraHD على توفير بث سريع بدقة عالية لأحدث الأفلام والمسلسلات المستمرة، مع تنظيم واضح للمواسم ومشغلات بديلة مستقرة عند ارتفاع الضغط."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

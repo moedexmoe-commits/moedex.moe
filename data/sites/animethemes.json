@@ -1,0 +1,30 @@
+{
+  "slug": "animethemes",
+  "name": "AnimeThemes",
+  "url": "https://animethemes.moe/",
+  "category": "music",
+  "rank": 1,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "database",
+    "modern-interface"
+  ],
+  "blurb": "AnimeThemes maintains a high-definition archive of creditless anime openings and endings, complete with song credits, artist pages, and smooth web playback. Essential for anyone who loves OP/ED animation.",
+  "blurbI18n": {
+    "fr": "AnimeThemes archive en haute définition des milliers d’openings et d’endings sans crédits, accompagnés des informations sur les artistes et d’un lecteur fluide. Un bonheur pour les fans de génériques.",
+    "ar": "يضم AnimeThemes أرشيفاً عالي الدقة لشارات البداية والنهاية للأنمي بدون نصوص، مع بيانات الفنانين والأغاني ومشغل سلس عبر المتصفح. موقع رائع لمحبي موسيقى وإخراج الشارات."
+  },
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

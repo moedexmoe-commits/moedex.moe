@@ -1,0 +1,30 @@
+{
+  "slug": "animepahe",
+  "name": "AnimePahe",
+  "url": "https://animepahe.pw/",
+  "category": "anime",
+  "rank": 6,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "self-host",
+    "hard-sub",
+    "download"
+  ],
+  "blurb": "Known for compact, high-efficiency encodes, AnimePahe is a favorite if you are watching on mobile data or slower connections. Episodes load fast, keep crisp video quality, and are easy to download.",
+  "blurbI18n": {
+    "fr": "Réputé pour ses encodages légers mais propres, AnimePahe est un allié précieux sur connexion modeste ou forfait mobile. Les épisodes démarrent vite et le téléchargement direct reste l’un de ses points forts.",
+    "ar": "يشتهر AnimePahe بضغط الحلقات بأحجام صغيرة مع الحفاظ على جودة صورة ممتازة، ما يجعله مثالياً للإنترنت المحدود أو المشاهدة عبر الهاتف. كما يتميز بسرعة التحميل وسهولة تنزيل الحلقات."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

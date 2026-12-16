@@ -1,0 +1,26 @@
+{
+  "slug": "anime-stats",
+  "name": "Anime Stats",
+  "url": "https://anime-stats.net/anime/current-anime/charts",
+  "category": "trends",
+  "rank": 3,
+  "tags": [
+    "free",
+    "anime",
+    "database"
+  ],
+  "blurb": "Anime Stats visualizes seasonal anime score curves, member growth, and rank trends over time so you can spot sleeper hits climbing the charts week by week.",
+  "blurbI18n": {
+    "fr": "Anime Stats met en graphique l’évolution des notes, de la popularité et des classements au fil de la saison, idéal pour repérer les bonnes surprises qui grimpent semaine après semaine.",
+    "ar": "يعرض Anime Stats رسوماً بيانية لتطور تقييمات الأنمي وعدد المتابعين والترتيب أسبوعاً بعد أسبوع، مما يساعدك على اكتشاف الأعمال الصاعدة التي تحقق نجاحاً متزايداً."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

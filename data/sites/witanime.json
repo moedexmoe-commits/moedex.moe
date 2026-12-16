@@ -1,0 +1,29 @@
+{
+  "slug": "witanime",
+  "name": "WitAnime",
+  "url": "https://www.witanime.net/",
+  "category": "anime",
+  "rank": 11,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "download",
+    "modern-interface"
+  ],
+  "blurb": "WitAnime is one of the most popular Arabic anime streaming hubs, offering fast seasonal episode updates, clean categorization, and multiple video servers ranging from lightweight SD to crisp Full HD.",
+  "blurbI18n": {
+    "fr": "WitAnime figure parmi les plateformes arabophones les plus suivies pour le streaming d’anime, avec des sorties saisonnières rapides, un catalogue bien rangé et plusieurs serveurs allant de la SD à la Full HD.",
+    "ar": "يُعد WitAnime من أشهر مواقع مشاهدة الأنمي المترجم للعربية وأكثرها استقراراً، حيث يوفر الحلقات الموسمية بسرعة فور صدورها مع تنظيم واضح وتعدد السيرفرات والجودات من المتوسطة حتى Full HD."
+  },
+  "languages": [
+    "ar"
+  ],
+  "region": "middle-east",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

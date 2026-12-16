@@ -1,0 +1,34 @@
+{
+  "slug": "webtoons",
+  "name": "WEBTOON",
+  "url": "https://webtoons.com/",
+  "category": "manhwa",
+  "rank": 1,
+  "tags": [
+    "freemium",
+    "licensed",
+    "official",
+    "multi-language",
+    "modern-interface"
+  ],
+  "blurb": "The official home for thousands of vertical-scroll Korean manhwa and global Canvas comics. WEBTOON publishes licensed hits in English, French, Spanish, Indonesian, and more, with free weekly episodes.",
+  "blurbI18n": {
+    "fr": "Plateforme officielle de référence pour les webtoons coréens et créations indépendantes au format vertical. WEBTOON publie des séries phares en français, anglais ou espagnol avec des épisodes gratuits chaque semaine.",
+    "ar": "المنصة الرسمية الأوسع لقصص المانهوا الكورية والويبتون بالتمرير العمودي، حيث تنشر أعمالاً مرخصة بلغات متعددة منها الإنجليزية والفرنسية والإسبانية مع فصول مجانية أسبوعياً."
+  },
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "id",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

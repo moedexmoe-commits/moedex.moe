@@ -1,0 +1,29 @@
+{
+  "slug": "gotaku",
+  "name": "Gotaku",
+  "url": "https://gotaku.to/",
+  "category": "anime",
+  "rank": 8,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "soft-sub",
+    "dub-friendly",
+    "modern-interface"
+  ],
+  "blurb": "Gotaku offers a brisk browsing experience with well-organized seasonal charts, sub and dub toggles, and quick episode playback. It is a solid everyday backup when main streaming hubs slow down.",
+  "blurbI18n": {
+    "fr": "Gotaku séduit par sa réactivité, ses classements de saison clairs et son passage rapide entre sous-titrage et doublage. Une excellente roue de secours, et même un très bon site principal au quotidien.",
+    "ar": "يقدم Gotaku تصفحاً سريعاً وقوائم موسمية منظمة مع إمكانية التبديل السلس بين المترجم والمدبلج. يُعد خياراً عملياً للمشاهدة اليومية أو كبديل موثوق عند تعطل المنصات الأخرى."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

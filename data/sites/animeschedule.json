@@ -1,0 +1,27 @@
+{
+  "slug": "animeschedule",
+  "name": "AnimeSchedule",
+  "url": "https://animeschedule.net/",
+  "category": "schedule",
+  "rank": 3,
+  "tags": [
+    "free",
+    "anime",
+    "tracker",
+    "modern-interface"
+  ],
+  "blurb": "AnimeSchedule turns weekly anime airings into a clean timetable you can customize around the exact shows you watch, distinguishing between Japanese TV broadcasts, subbed drops, and dubbed releases.",
+  "blurbI18n": {
+    "fr": "AnimeSchedule transforme les sorties hebdomadaires en un emploi du temps clair et personnalisable, en distinguant la diffusion japonaise, la mise en ligne VOST et les épisodes doublés.",
+    "ar": "يحوّل AnimeSchedule مواعيد عرض الأنمي الأسبوعية إلى جدول زمني منظم يمكنك تخصيصه حسب أعمالك المفضلة، مع التمييز بين موعد البث الياباني وتوقيت توفر الترجمة والدبلجة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

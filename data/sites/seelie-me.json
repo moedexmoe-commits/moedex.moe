@@ -1,0 +1,26 @@
+{
+  "slug": "seelie-me",
+  "name": "SEELIE.me",
+  "url": "https://seelie.me/",
+  "category": "gacha",
+  "rank": 2,
+  "tags": [
+    "free",
+    "tracker",
+    "modern-interface"
+  ],
+  "blurb": "SEELIE.me helps Genshin Impact players plan character and weapon ascension materials, resin schedules, and daily farming routes without juggling spreadsheets.",
+  "blurbI18n": {
+    "fr": "SEELIE.me aide les joueurs de Genshin Impact à planifier leurs matériaux d’élévation, leur résine et leur farm quotidien de façon claire, sans avoir à bricoler des tableurs.",
+    "ar": "أداة تخطيط عملية للاعبي Genshin Impact تساعد على حساب مواد تطوير الشخصيات والأسلحة وتنظيم استهلاك الرزن والمهام اليومية بسهولة دون الحاجة لجداول يدوية."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

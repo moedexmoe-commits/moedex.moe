@@ -1,0 +1,27 @@
+{
+  "slug": "team-x",
+  "name": "Team-X (FareeqX)",
+  "url": "https://fareeqx.com/",
+  "category": "manga",
+  "rank": 7,
+  "tags": [
+    "free",
+    "community",
+    "modern-interface"
+  ],
+  "blurb": "Team-X is one of the biggest Arabic scanlation hubs, renowned for fast, consistent Arabic translations of popular action manga, Korean manhwa, and Chinese cultivation manhua.",
+  "blurbI18n": {
+    "fr": "Team-X compte parmi les plus grands hubs de scantrad arabophones, particulièrement réputé pour la rapidité et la régularité de ses traductions de mangas d’action, manhwas coréens et manhuas.",
+    "ar": "يُعد فريق إكس (Team-X) من أضخم وأنشط منصات ترجمة المانجا والمانهوا والمانها إلى العربية، ويشتهر بسرعة تنزيل الفصول وجودة التبييض والترجمة لأشهر أعمال الأكشن والقتال."
+  },
+  "languages": [
+    "ar"
+  ],
+  "region": "middle-east",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

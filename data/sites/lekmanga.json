@@ -1,0 +1,25 @@
+{
+  "slug": "lekmanga",
+  "name": "LekManga",
+  "url": "https://mangaleknet.com/",
+  "category": "manga",
+  "rank": 10,
+  "tags": [
+    "free",
+    "community"
+  ],
+  "blurb": "LekManga gathers thousands of Arabic-translated manga, manhwa, and manhua chapters in one searchable archive, making it easy to catch up on long-running series from chapter one.",
+  "blurbI18n": {
+    "fr": "LekManga rassemble des milliers de chapitres de mangas, manhwas et manhuas traduits en arabe dans une archive facile à explorer, idéale pour rattraper de longues séries depuis le début.",
+    "ar": "يجمع LekManga آلاف الفصول المترجمة للعربية من المانجا والمانهوا والمانها في أرشيف واحد سهل البحث، ما يجعله عملياً لمتابعة السلاسل الطويلة من الفصل الأول حتى أحدث إصدار."
+  },
+  "languages": [
+    "ar"
+  ],
+  "region": "middle-east",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

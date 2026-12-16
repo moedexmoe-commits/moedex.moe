@@ -1,0 +1,25 @@
+{
+  "slug": "novelarchive",
+  "name": "NovelArchive",
+  "url": "https://novelarchive.st/",
+  "category": "novel",
+  "rank": 1,
+  "tags": [
+    "free",
+    "modern-interface"
+  ],
+  "blurb": "NovelArchive pairs a clean, distraction-free reading view with a growing library of translated Japanese light novels, Korean web novels, and Chinese xianxia. Adjustable font sizes make long reading sessions easy.",
+  "blurbI18n": {
+    "fr": "NovelArchive offre un mode lecture reposant et un catalogue varié de light novels japonais, web novels coréens et romans chinois traduits. Le réglage de la typographie rend les longs chapitres très confortables.",
+    "ar": "يوفر NovelArchive تجربة قراءة هادئة ومكتبة متنامية من الروايات الخفيفة اليابانية والويب نوفل الكورية والصينية المترجمة. التحكم بحجم الخط وتنسيق الصفحة يجعل القراءة الطويلة مريحة للغاية."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true
+}

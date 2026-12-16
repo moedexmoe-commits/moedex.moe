@@ -1,0 +1,26 @@
+{
+  "slug": "phenix-scans",
+  "name": "PhenixScans",
+  "url": "https://phenix-scans.com/",
+  "category": "manga",
+  "rank": 14,
+  "tags": [
+    "free",
+    "community",
+    "modern-interface"
+  ],
+  "blurb": "PhenixScans focuses on French translations of popular action manhwa, webtoons, and manga, pairing brisk weekly chapter drops with a smooth vertical scroll reader.",
+  "blurbI18n": {
+    "fr": "PhenixScans se spécialise dans la traduction française de manhwas d’action, webtoons et mangas populaires, avec des sorties hebdomadaires régulières et un lecteur vertical fluide.",
+    "ar": "يركز PhenixScans على ترجمة أشهر أعمال المانهوا والويبتون والمانجا إلى اللغة الفرنسية، مع تحديثات أسبوعية منتظمة وقارئ عمودي سلس يناسب الهواتف والحواسيب."
+  },
+  "languages": [
+    "fr"
+  ],
+  "region": "europe",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

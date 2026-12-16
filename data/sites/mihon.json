@@ -1,0 +1,31 @@
+{
+  "slug": "mihon",
+  "name": "Mihon",
+  "url": "https://mihon.app/",
+  "category": "apps",
+  "rank": 1,
+  "tags": [
+    "free",
+    "community",
+    "modern-interface"
+  ],
+  "blurb": "The open-source Android successor to Tachiyomi, Mihon lets you read manga, manhwa, and comics offline or online with custom reader settings, tracker sync for MAL and AniList, and automatic library backups.",
+  "blurbI18n": {
+    "fr": "Successeur open-source de Tachiyomi sur Android, Mihon permet de lire mangas et webtoons en ligne ou hors ligne avec un lecteur finement réglable, la synchro MAL/AniList et des sauvegardes automatiques.",
+    "ar": "الخليفة مفتوح المصدر لتطبيق Tachiyomi على أندرويد، يتيح لك Mihon قراءة المانجا والمانهوا محلياً أو عبر الإنترنت مع تخصيص كامل للقارئ ومزامنة قوائمك مع MAL وAniList."
+  },
+  "languages": [
+    "en",
+    "fr",
+    "ar",
+    "es",
+    "ja"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

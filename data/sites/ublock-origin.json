@@ -1,0 +1,30 @@
+{
+  "slug": "ublock-origin",
+  "name": "uBlock Origin",
+  "url": "https://ublockorigin.com/",
+  "category": "tools",
+  "rank": 1,
+  "tags": [
+    "free",
+    "community"
+  ],
+  "blurb": "uBlock Origin is a lightweight, open-source content blocker that strips intrusive pop-ups, trackers, and malicious redirects before they load—pretty much essential before visiting free streaming sites.",
+  "blurbI18n": {
+    "fr": "uBlock Origin est un bloqueur open-source léger et redoutablement efficace contre les pop-ups, pisteurs et redirections douteuses. Indispensable avant de parcourir des sites de streaming gratuits.",
+    "ar": "إضافة مفتوحة المصدر وخفيفة لحظر الإعلانات المزعجة والنوافذ المنبثقة وروابط التتبع قبل تحميلها، وتُعد أداة أساسية لحماية تصفحك عند استخدام مواقع البث المجانية."
+  },
+  "languages": [
+    "en",
+    "fr",
+    "ar",
+    "es",
+    "de"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

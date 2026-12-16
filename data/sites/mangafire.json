@@ -1,0 +1,31 @@
+{
+  "slug": "mangafire",
+  "name": "MangaFire",
+  "url": "https://mangafire.to/home",
+  "category": "manga",
+  "rank": 2,
+  "tags": [
+    "free",
+    "multi-language",
+    "modern-interface"
+  ],
+  "blurb": "MangaFire combines a sleek dark reader with a massive catalog spanning Japanese manga, Korean manhwa, and Chinese manhua in multiple languages. Volume and chapter switching works smoothly on both desktop and phones.",
+  "blurbI18n": {
+    "fr": "MangaFire marie un lecteur sombre très confortable à un immense catalogue de mangas, manhwas et manhuas en plusieurs langues. Le passage d’un chapitre ou d’un tome à l’autre reste fluide sur mobile comme sur PC.",
+    "ar": "يجمع MangaFire بين قارئ أنيق ومكتبة ضخمة تشمل المانجا والمانهوا والمانها بعدة لغات. سهولة التنقل بين الفصول والمجلدات تجعله مريحاً للقراءة سواء على الحاسوب أو الهاتف."
+  },
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "pt",
+    "ja"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

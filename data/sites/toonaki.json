@@ -1,0 +1,25 @@
+{
+  "slug": "toonaki",
+  "name": "Toonaki",
+  "url": "https://toonaki.com/fr",
+  "category": "manga",
+  "rank": 15,
+  "tags": [
+    "free",
+    "modern-interface"
+  ],
+  "blurb": "Toonaki offers a tidy French catalog of manga and full-color webtoons with quick search, genre filters, and a responsive reader tailored for both desktop monitors and smartphones.",
+  "blurbI18n": {
+    "fr": "Toonaki propose un catalogue francophone bien rangé de mangas et webtoons en couleur, avec une recherche rapide, des filtres par genre et un lecteur confortable sur mobile comme sur PC.",
+    "ar": "يقدم Toonaki مكتبة فرنسية منظمة للمانجا والويبتون الملون، مع بحث سريع وفلاتر للتصنيفات وقارئ متجاوب يمنح تجربة قراءة مريحة على الهاتف أو الحاسوب."
+  },
+  "languages": [
+    "fr"
+  ],
+  "region": "europe",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

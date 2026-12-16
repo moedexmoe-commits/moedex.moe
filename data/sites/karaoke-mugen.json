@@ -1,0 +1,30 @@
+{
+  "slug": "karaoke-mugen",
+  "name": "Karaoke Mugen",
+  "url": "https://kara.moe/",
+  "category": "music",
+  "rank": 2,
+  "tags": [
+    "free",
+    "community",
+    "multi-language",
+    "anime"
+  ],
+  "blurb": "Created by a passionate French open-source community, Karaoke Mugen hosts a massive multilingual database of synchronized anime, video game, and J-pop karaoke tracks you can browse or run at parties.",
+  "blurbI18n": {
+    "fr": "Né au sein d’une communauté open-source française très active, Karaoke Mugen rassemble une immense base de karaokés synchronisés d’animes, jeux vidéo et J-pop, idéale pour les soirées entre amis.",
+    "ar": "مشروع مجتمعي مفتوح المصدر انطلق من فرنسا، يوفر قاعدة بيانات ضخمة لأغاني الكاريوكي المتزامنة من الأنمي وألعاب الفيديو والموسيقى اليابانية مع دعم متعدد اللغات."
+  },
+  "languages": [
+    "fr",
+    "en",
+    "ja"
+  ],
+  "region": "europe",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

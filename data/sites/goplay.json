@@ -1,0 +1,30 @@
+{
+  "slug": "goplay",
+  "name": "GoPlay",
+  "url": "https://goplay.su/",
+  "category": "drama",
+  "rank": 2,
+  "tags": [
+    "free",
+    "streaming",
+    "tv",
+    "soft-sub",
+    "modern-interface"
+  ],
+  "blurb": "GoPlay delivers crisp, high-bitrate streams for Korean and Chinese dramas with minimal clutter and clean soft subtitles. It is especially popular among viewers who care about sharp video and clean audio.",
+  "blurbI18n": {
+    "fr": "GoPlay propose des flux très propres à haut débit pour les dramas coréens et chinois, sans surcharge visuelle. Un choix particulièrement apprécié par ceux qui recherchent une belle qualité d’image.",
+    "ar": "يقدم GoPlay بثاً نقياً وعالي الجودة لمسلسلات الدراما الكورية والصينية بواجهة مرتبة وترجمة واضحة. يحظى بشعبية خاصة بين المشاهدين الذين يفضلون دقة الصورة واستقرار المشغل."
+  },
+  "languages": [
+    "en",
+    "ko",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

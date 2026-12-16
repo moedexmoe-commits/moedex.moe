@@ -1,0 +1,28 @@
+{
+  "slug": "animeblkom",
+  "name": "AnimeBlkom",
+  "url": "https://animeblkom.net/",
+  "category": "anime",
+  "rank": 14,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "download",
+    "community"
+  ],
+  "blurb": "AnimeBlkom pairs a large Arabic-subbed anime catalog with personal watchlists, episode comments, and flexible quality choices—making it easy to track what you are watching without leaving the site.",
+  "blurbI18n": {
+    "fr": "AnimeBlkom associe un grand catalogue d’animes sous-titrés en arabe à des listes de suivi personnelles, des commentaires par épisode et plusieurs qualités vidéo pour tout centraliser au même endroit.",
+    "ar": "يجمع AnimeBlkom بين مكتبة واسعة من الأنمي المترجم للعربية وميزات تفاعلية مثل قوائم المشاهدة والتقييمات وتعليقات الحلقات، ما يمنحك تجربة متابعة متكاملة في مكان واحد."
+  },
+  "languages": [
+    "ar"
+  ],
+  "region": "middle-east",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

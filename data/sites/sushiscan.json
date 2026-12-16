@@ -1,0 +1,27 @@
+{
+  "slug": "sushiscan",
+  "name": "SushiScan",
+  "url": "https://sushiscan.net/",
+  "category": "manga",
+  "rank": 12,
+  "tags": [
+    "free",
+    "community",
+    "modern-interface"
+  ],
+  "blurb": "SushiScan is a go-to French scanlation reader with rapid chapter releases for trending shonen, isekai, and webtoons, organized cleanly by volume and chapter for effortless reading.",
+  "blurbI18n": {
+    "fr": "SushiScan est une adresse incontournable pour lire des scans VF rapidement, couvrant les gros shonen, isekai et webtoons du moment avec un classement propre par tome et par chapitre.",
+    "ar": "يُعد SushiScan من أشهر مواقع قراءة المانجا المترجمة للفرنسية، حيث يغطي أحدث فصول الشونين والإيسيكاي والويبتون بسرعة عالية مع ترتيب منظم حسب المجلدات والفصول."
+  },
+  "languages": [
+    "fr"
+  ],
+  "region": "europe",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

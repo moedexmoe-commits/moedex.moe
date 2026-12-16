@@ -1,0 +1,26 @@
+{
+  "slug": "japanese-with-anime",
+  "name": "Japanese with Anime",
+  "url": "https://www.japanesewithanime.com/2017/01/anime-words-japanese-meanings.html",
+  "category": "guides",
+  "rank": 3,
+  "tags": [
+    "free",
+    "anime"
+  ],
+  "blurb": "Japanese with Anime breaks down common Japanese grammar, slang, and recurring phrases heard in anime using real manga panels and dialogue examples instead of dry textbook sentences.",
+  "blurbI18n": {
+    "fr": "Japanese with Anime décortique la grammaire, l’argot et les expressions japonaises récurrentes dans les animes à l’aide de vrais exemples tirés de mangas plutôt que de phrases scolaires.",
+    "ar": "يشرح Japanese with Anime قواعد اللغة اليابانية والتعابير الشائعة في الأنمي بأسلوب ممتع يعتمد على أمثلة حقيقية من المانجا والحوارات بدلاً من الجمل الدراسية الجافة."
+  },
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

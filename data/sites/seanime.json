@@ -1,0 +1,28 @@
+{
+  "slug": "seanime",
+  "name": "Seanime",
+  "url": "https://seanime.app/",
+  "category": "apps",
+  "rank": 3,
+  "tags": [
+    "free",
+    "community",
+    "anime",
+    "modern-interface"
+  ],
+  "blurb": "Seanime is an open-source desktop media server for Windows, macOS, and Linux tailored specifically for anime and manga collectors. It integrates AniList tracking, local library scanning, and a polished web UI.",
+  "blurbI18n": {
+    "fr": "Seanime est un serveur multimédia open-source pour Windows, macOS et Linux pensé pour les amateurs d’anime et de manga. Il relie bibliothèque locale, suivi AniList et interface web soignée.",
+    "ar": "خادم وسائط مفتوح المصدر لأنظمة ويندوز وماك ولينكس صُمم خصيصاً لعشاق الأنمي والمانجا. يجمع بين تنظيم مكتبتك المحلية ومزامنة AniList بواجهة عصرية متقنة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

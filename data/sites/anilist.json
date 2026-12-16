@@ -1,0 +1,30 @@
+{
+  "slug": "anilist",
+  "name": "AniList",
+  "url": "https://anilist.co/",
+  "category": "database",
+  "rank": 2,
+  "tags": [
+    "free",
+    "database",
+    "tracker",
+    "community",
+    "anime",
+    "modern-interface"
+  ],
+  "blurb": "AniList pairs a sleek, modern interface with deep stats, custom scoring systems, and an active social feed. Its open GraphQL API also makes it the favorite tracker for third-party anime and manga apps.",
+  "blurbI18n": {
+    "fr": "AniList séduit par son design moderne, ses statistiques détaillées, ses barèmes de notes sur mesure et son fil communautaire. Son API ouverte en fait aussi le favori des applications tierces.",
+    "ar": "يجمع AniList بين واجهة عصرية أنيقة وإحصائيات تفصيلية وأنظمة تقييم مرنة مع مجتمع نشط. وبفضل واجهته البرمجية المفتوحة أصبح الخيار المفضل للمزامنة مع أغلب تطبيقات الأنمي والمانجا."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "atsumaru",
+  "name": "Atsumaru",
+  "url": "https://atsu.moe/",
+  "category": "manga",
+  "rank": 5,
+  "tags": [
+    "free",
+    "modern-interface"
+  ],
+  "blurb": "Atsumaru stands out for its minimal, distraction-free reader and fast image delivery. Whether you prefer vertical long-strip scrolling or single-page spreads, the controls stay neatly out of your way.",
+  "blurbI18n": {
+    "fr": "Atsumaru se distingue par son lecteur minimaliste sans distraction et l’affichage rapide des planches. Que l’on préfère le défilement vertical ou page par page, l’interface reste discrète et efficace.",
+    "ar": "يبرز Atsumaru بفضل قارئه البسيط الخالي من المشتتات وسرعة عرض الصفحات. سواء كنت تفضل التمرير العمودي أو القراءة صفحة بصفحة، تمنحك الواجهة تحكماً سلساً ومريحاً."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

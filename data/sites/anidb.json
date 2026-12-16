@@ -1,0 +1,29 @@
+{
+  "slug": "anidb",
+  "name": "AniDB",
+  "url": "https://anidb.net/",
+  "category": "database",
+  "rank": 4,
+  "tags": [
+    "free",
+    "database",
+    "tracker",
+    "anime"
+  ],
+  "blurb": "Built for detail-oriented anime fans, AniDB excels at granular metadata: exact file hashes, fansub group histories, weighted tags, and thorough staff and character relationship trees.",
+  "blurbI18n": {
+    "fr": "Pensé pour les amateurs de données précises, AniDB excelle dans les métadonnées poussées : historique des groupes de fansub, empreintes de fichiers, tags pondérés et liens détaillés entre œuvres.",
+    "ar": "قاعدة بيانات متعمقة تناسب المهتمين بأدق التفاصيل، حيث تتفوق AniDB في أرشفة بيانات فرق الترجمة وتفاصيل الحلقات والعلاقات بين الأعمال وطاقم الإنتاج بدقة عالية."
+  },
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

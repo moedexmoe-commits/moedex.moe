@@ -1,0 +1,28 @@
+{
+  "slug": "manga-arabia",
+  "name": "Manga Arabia",
+  "url": "https://www.mangaarabia.com/",
+  "category": "manga",
+  "rank": 6,
+  "tags": [
+    "free",
+    "licensed",
+    "official",
+    "modern-interface"
+  ],
+  "blurb": "Manga Arabia is the official Arabic manga platform backed by SRMG, publishing professionally localized Japanese hits alongside original Arabic manga created by regional artists for both youth and younger readers.",
+  "blurbI18n": {
+    "fr": "Manga Arabia est la plateforme officielle de manga en arabe : elle publie des titres japonais licenciés traduits par des professionnels ainsi que des créations originales signées par des auteurs arabes.",
+    "ar": "مانجا العربية هي المنصة الرسمية والمرخصة لقراءة المانجا باللغة العربية، حيث تنشر أعمالاً يابانية عالمية مترجمة باحترافية إلى جانب قصص مانجا عربية أصلية بأقلام مبدعين من المنطقة."
+  },
+  "languages": [
+    "ar"
+  ],
+  "region": "middle-east",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "comix",
+  "name": "Comix",
+  "url": "https://comix.ws/",
+  "category": "manga",
+  "rank": 4,
+  "tags": [
+    "free",
+    "modern-interface"
+  ],
+  "blurb": "Comix offers a crisp, modern manga reading layout with quick chapter updates and clean typography. Its discovery page highlights trending series and newly updated chapters without overwhelming the screen.",
+  "blurbI18n": {
+    "fr": "Comix propose une expérience de lecture moderne et aérée, avec des mises à jour rapides et une page d’accueil claire pour repérer les séries tendance et les derniers chapitres parus.",
+    "ar": "يقدم Comix تجربة قراءة عصرية وواجهة مريحة للعين مع تحديثات سريعة للفصول. تسهل صفحته الرئيسية اكتشاف الأعمال الرائجة وأحدث الإصدارات دون فوضى بصرية."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

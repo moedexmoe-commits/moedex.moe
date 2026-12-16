@@ -1,0 +1,25 @@
+{
+  "slug": "baetoon",
+  "name": "BaeToon",
+  "url": "https://baetoon.com/",
+  "category": "manhwa",
+  "rank": 3,
+  "tags": [
+    "free",
+    "modern-interface"
+  ],
+  "blurb": "BaeToon focuses on up-to-date manhwa chapters across fantasy, regression, and romance genres. Its tidy genre filters and bookmark-friendly layout make tracking ongoing weekly series straightforward.",
+  "blurbI18n": {
+    "fr": "BaeToon se concentre sur les manhwas récents, de la fantasy à la romance. Ses filtres par genre bien pensés permettent de suivre facilement ses séries hebdomadaires sans perdre le fil.",
+    "ar": "يهتم BaeToon بتحديث فصول المانهوا الجديدة في تصنيفات الفانتازيا والرومانسية والأكشن باستمرار. تسهل فلاتره الواضحة متابعة الأعمال الأسبوعية واكتشاف سلاسل جديدة بسرعة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

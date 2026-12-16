@@ -1,0 +1,26 @@
+{
+  "slug": "aniguessr",
+  "name": "AniGuessr",
+  "url": "https://aniguessr.com/",
+  "category": "quiz",
+  "rank": 2,
+  "tags": [
+    "free",
+    "anime",
+    "modern-interface"
+  ],
+  "blurb": "AniGuessr offers quick daily anime trivia modes—guessing titles from blurred screenshots, character clues, or themes—with zero account friction for a fun two-minute break.",
+  "blurbI18n": {
+    "fr": "AniGuessr propose des défis quotidiens rapides autour de l’anime : deviner une œuvre à partir d’une image floutée, d’indices sur un personnage ou d’un générique, sans inscription obligatoire.",
+    "ar": "يقدم AniGuessr تحديات يومية سريعة لمحبي الأنمي لتخمين الأعمال من لقطات مموهة أو تلميحات الشخصيات، دون الحاجة لتسجيل حساب مما يجعله ممتعاً لاستراحة قصيرة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

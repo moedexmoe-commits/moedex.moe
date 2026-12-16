@@ -1,0 +1,27 @@
+{
+  "slug": "kshow123",
+  "name": "Kshow123",
+  "url": "https://kshow123.tv/",
+  "category": "drama",
+  "rank": 3,
+  "tags": [
+    "free",
+    "streaming",
+    "tv"
+  ],
+  "blurb": "While many sites focus strictly on scripted dramas, Kshow123 shines for Korean variety shows, reality competitions, and idol specials alongside K-dramas, all subbed shortly after Korean broadcast.",
+  "blurbI18n": {
+    "fr": "Là où la plupart des sites se limitent aux séries, Kshow123 brille par son catalogue d’émissions de variété coréennes, de téléréalités et de programmes d’idoles sous-titrés peu après leur diffusion.",
+    "ar": "بينما تركز معظم المواقع على المسلسلات فقط، يتميز Kshow123 بمكتبته الغنية من برامج المنوعات الكورية والمسابقات وعروض الآيدولز المترجمة بعد وقت قصير من عرضها في كوريا."
+  },
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

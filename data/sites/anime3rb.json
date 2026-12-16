@@ -1,0 +1,29 @@
+{
+  "slug": "anime3rb",
+  "name": "Anime3rb",
+  "url": "https://anime3rb.com/",
+  "category": "anime",
+  "rank": 12,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "download",
+    "modern-interface"
+  ],
+  "blurb": "Anime3rb stands out among Arabic anime sites for its tidy dark design, responsive built-in player, and quick simulcast uploads. Viewers can switch resolutions easily or grab direct downloads for offline watching.",
+  "blurbI18n": {
+    "fr": "Anime3rb se démarque dans le paysage arabophone par son interface sombre soignée, son lecteur réactif et la rapidité de ses mises en ligne. Le téléchargement direct reste simple pour regarder hors connexion.",
+    "ar": "يتميز Anime3rb بواجهة داكنة أنيقة ومشغل سريع ومريح بعيداً عن الزحام، مع رفع سريع لحلقات الموسم الجديد وإتاحة خيارات متعددة للمشاهدة المباشرة أو التحميل بجودات مختلفة."
+  },
+  "languages": [
+    "ar"
+  ],
+  "region": "middle-east",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

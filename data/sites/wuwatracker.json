@@ -1,0 +1,26 @@
+{
+  "slug": "wuwatracker",
+  "name": "WuWa Tracker",
+  "url": "https://wuwatracker.com/",
+  "category": "gacha",
+  "rank": 3,
+  "tags": [
+    "free",
+    "tracker",
+    "modern-interface"
+  ],
+  "blurb": "WuWa Tracker imports your Wuthering Waves convene history to visualize pity counts, pull luck stats, and global banner averages in a crisp, fast dashboard.",
+  "blurbI18n": {
+    "fr": "WuWa Tracker importe votre historique d’invocations dans Wuthering Waves pour afficher votre pity, vos statistiques de chance et les moyennes communautaires dans un tableau de bord clair.",
+    "ar": "يتيح لك WuWa Tracker استيراد سجل السحبات في لعبة Wuthering Waves لمتابعة عداد الـ Pity وإحصائيات الحظ ومقارنتها بمتوسط اللاعبين عبر لوحة تحكم سريعة وواضحة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}

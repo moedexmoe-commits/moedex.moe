@@ -1,0 +1,32 @@
+{
+  "slug": "bilibili",
+  "name": "Bilibili",
+  "url": "https://www.bilibili.tv/en/anime",
+  "category": "anime",
+  "rank": 10,
+  "tags": [
+    "freemium",
+    "licensed",
+    "official",
+    "streaming",
+    "anime",
+    "multi-language"
+  ],
+  "blurb": "Bilibili’s international portal streams licensed seasonal anime and donghua with official multilingual subtitles. Catalog availability is strongest across Southeast Asia and East Asia, where many simulcasts launch first.",
+  "blurbI18n": {
+    "fr": "Le portail international de Bilibili diffuse légalement des animes de saison et des donghua avec sous-titres officiels. Son catalogue brille surtout en Asie, où la majorité des exclusivités sont accessibles.",
+    "ar": "تقدم بوابة Bilibili الدولية بثاً رسمياً مرخصاً للأنمي والدونغهوا بترجمات متعددة اللغات. تتركز قوة مكتبتها بشكل أساسي في دول آسيا حيث تتوفر معظم العروض الحصرية والموسمية."
+  },
+  "languages": [
+    "en",
+    "zh",
+    "id"
+  ],
+  "region": "asia",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "anikoto",
+  "name": "AniKoto",
+  "url": "https://anikototv.bz/home",
+  "category": "anime",
+  "rank": 4,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "self-host",
+    "soft-sub",
+    "dub-friendly",
+    "modern-interface"
+  ],
+  "blurb": "AniKoto delivers a polished dark interface with reliable self-hosted streams, customizable soft subtitles, and both sub and dub audio. Watch history and quick server switching keep binge sessions smooth.",
+  "blurbI18n": {
+    "fr": "AniKoto propose une interface sombre soignée avec des flux auto-hébergés stables, des sous-titres réglables et le choix entre VO et doublage. Le changement de serveur rapide rend le visionnage agréable même aux heures de pointe.",
+    "ar": "يوفر AniKoto واجهة داكنة أنيقة مع خوادم بث مستقرة، وترجمة قابلة للتخصيص وخيارات للدبلجة. سهولة التبديل بين السيرفرات وتنظيم الحلقات تجعله مريحاً لجلسات المشاهدة الطويلة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

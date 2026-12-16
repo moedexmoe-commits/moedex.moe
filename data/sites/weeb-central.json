@@ -1,0 +1,26 @@
+{
+  "slug": "weeb-central",
+  "name": "Weeb Central",
+  "url": "https://weebcentral.com/",
+  "category": "manga",
+  "rank": 3,
+  "tags": [
+    "free",
+    "modern-interface"
+  ],
+  "blurb": "Built by the team behind the classic MangaSee archive, Weeb Central prioritizes crisp official-quality scans and reliable chapter completeness. It skips flashy gimmicks in favor of fast page loads.",
+  "blurbI18n": {
+    "fr": "Créé par l’équipe derrière l’ancien MangaSee, Weeb Central mise sur des planches d’une netteté remarquable et des séries complètes. Pas de fioritures inutiles : les pages chargent vite et proprement.",
+    "ar": "طوّره الفريق نفسه الذي أطلق MangaSee سابقاً، ويركز Weeb Central على جودة الصفحات العالية واكتمال الفصول دون نقص. يتميز بسرعة التحميل والابتعاد عن التعقيدات غير الضرورية."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false,
+  "trusted": true
+}

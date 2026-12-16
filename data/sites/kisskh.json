@@ -1,0 +1,35 @@
+{
+  "slug": "kisskh",
+  "name": "Kisskh",
+  "url": "https://kisskh.co/",
+  "category": "drama",
+  "rank": 1,
+  "tags": [
+    "free",
+    "streaming",
+    "tv",
+    "soft-sub",
+    "multi-language",
+    "modern-interface"
+  ],
+  "blurb": "Kisskh is a standout destination for K-dramas, C-dramas, J-dramas, and Asian films, offering fast HD playback and soft subtitles in multiple languages including Arabic, English, and Indonesian.",
+  "blurbI18n": {
+    "fr": "Kisskh s’impose comme une excellente adresse pour les K-dramas, C-dramas, J-dramas et films asiatiques, avec un lecteur HD réactif et des sous-titres disponibles dans plusieurs langues.",
+    "ar": "يُعد Kisskh من أفضل المواقع لمتابعة الدراما الكورية والصينية واليابانية والأفلام الآسيوية بجودة عالية، مع ترجمات مرنة بعدة لغات تشمل العربية والإنجليزية وتحديثات سريعة للحلقات."
+  },
+  "languages": [
+    "en",
+    "ar",
+    "id",
+    "ko",
+    "zh",
+    "ja"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": true,
+  "trusted": true
+}
