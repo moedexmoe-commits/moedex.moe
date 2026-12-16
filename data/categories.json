@@ -127,32 +127,6 @@
     ]
   },
   {
-    "slug": "movies",
-    "title": "Movie Streaming",
-    "blurb": "Best movie streaming sites — free and paid films, classics, documentaries and new releases.",
-    "filters": [
-      "Free",
-      "Paid",
-      "Ad-supported",
-      "Library card",
-      "Subtitles",
-      "HD"
-    ]
-  },
-  {
-    "slug": "tv",
-    "title": "TV Shows Streaming",
-    "blurb": "Best TV show streaming sites — full series, live TV channels, and free and paid options.",
-    "filters": [
-      "Free",
-      "Paid",
-      "Live TV",
-      "Ad-supported",
-      "Subtitles",
-      "Full series"
-    ]
-  },
-  {
     "slug": "tools",
     "title": "Tools",
     "blurb": "General and otaku tools — ad-blockers, VPNs, MAL-sync, trace.moe and more.",
