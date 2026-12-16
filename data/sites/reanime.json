@@ -1,0 +1,22 @@
+{
+  "slug": "reanime",
+  "name": "Reanime",
+  "url": "https://reanime.cz/",
+  "category": "anime",
+  "rank": 1,
+  "tags": [
+    "free",
+    "streaming",
+    "anime"
+  ],
+  "blurb": "Reanime is a free anime streaming site with a large catalog of subbed and dubbed episodes, fast updates, and a clean, easy-to-use interface.",
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}
