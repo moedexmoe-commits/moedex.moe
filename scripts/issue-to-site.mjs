@@ -20,6 +20,12 @@ const field = (label) => {
   const re = new RegExp(`^(?:[-*]\\s*)?(?:\\*\\*)?${label}(?:\\*\\*)?:\\s*(.+?)\\s*$`, 'im');
   return body.match(re)?.[1]?.trim() ?? '';
 };
+// Extract a multi-line section introduced by "### Label" up to the next "### " or end.
+const section = (label) => {
+  const re = new RegExp(`###\\s*${label}\\s*\\n([\\s\\S]*?)(?=\\n###\\s|$)`, 'i');
+  const m = body.match(re);
+  return m ? m[1].trim() : '';
+};
 const url = field('URL').match(/^<?(https:\/\/[^\s>]+)>?/)?.[1];
 const category = field('Category').match(/^([a-z0-9-]+)/i)?.[1]?.toLowerCase();
 const tags = field('Tags')
@@ -27,6 +33,8 @@ const tags = field('Tags')
 const languages = field('Languages')
   .split(',').map((l) => l.trim().toLowerCase()).filter((l) => /^[a-z]{2}(-[a-z]{2})?$/.test(l)).slice(0, 8);
 const region = field('Region').match(/^([a-z-]+)/i)?.[1]?.toLowerCase() ?? '';
+const descFr = section('Description \\(fr\\)');
+const descAr = section('Description \\(ar\\)');
 if (!slug || !url || !category) throw new Error('Could not read name, URL or category from the issue');
 
 const cats = JSON.parse(await readFile(`${DATA_DIR}/categories.json`, 'utf8'));
@@ -51,6 +59,7 @@ const draft = {
   slug, name, url, category, rank,
   tags,                // visitor-selected tags (free, paid, nsfw, new…)
   blurb: 'TODO',       // too short on purpose: the build fails until you write the blurb yourself
+  ...(descFr || descAr ? { blurbI18n: { ...(descFr ? { fr: descFr } : {}), ...(descAr ? { ar: descAr } : {}) } } : {}),
   languages: languages.length ? languages : ['en'],
   ...(region ? { region } : {}),
   nsfw: tags.includes('nsfw'),

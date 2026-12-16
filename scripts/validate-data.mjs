@@ -44,6 +44,12 @@ for (const f of files) {
   if (seenUrl.has(s.url)) fail(`${tag}: duplicate url ${s.url}`); seenUrl.add(s.url);
   if (typeof s.blurb !== 'string' || s.blurb.length < 80) fail(`${tag}: blurb needs >= 80 characters`);
   if (typeof s.blurb === 'string' && s.blurb.includes('TODO')) fail(`${tag}: blurb still contains TODO`);
+  if (s.blurbI18n && typeof s.blurbI18n === 'object') {
+    for (const loc of ['fr', 'ar']) {
+      const v = s.blurbI18n[loc];
+      if (v !== undefined && (typeof v !== 'string' || v.length < 80 || v.includes('TODO'))) fail(`${tag}: blurbI18n.${loc} needs >= 80 chars`);
+    }
+  }
   if (!Array.isArray(s.tags) || !s.tags.length) fail(`${tag}: needs >= 1 tag`);
   if (!dateRe.test(String(s.checkedAt ?? ''))) fail(`${tag}: checkedAt must be YYYY-MM-DD`);
   if (s.addedAt && !dateRe.test(String(s.addedAt))) fail(`${tag}: addedAt must be YYYY-MM-DD`);
