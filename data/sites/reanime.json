@@ -1,0 +1,22 @@
+{
+  "slug": "reanime",
+  "name": "Reanime",
+  "url": "https://reanime.cz/",
+  "category": "anime",
+  "rank": 1,
+  "tags": [
+    "free",
+    "streaming",
+    "anime"
+  ],
+  "blurb": "TODO",
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-16",
+  "addedAt": "2026-12-16",
+  "featured": false
+}
