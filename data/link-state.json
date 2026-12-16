@@ -1,1 +1,314 @@
-{}
+{
+  "amq": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "anilist": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "animepahe": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "anitrendz": {
+    "failures": 1,
+    "lastStatus": 0
+  },
+  "ap-news": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "artstation": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "backloggd": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "bandcamp": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "bbc-news": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "behance": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "chatgpt": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "claude": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "comix": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "coursera": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "crackle": {
+    "failures": 1,
+    "lastStatus": 0
+  },
+  "crunchyroll": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "discord": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "dribbble": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 202
+  },
+  "ground-news": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "holodex": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "hoopla": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "huggingface": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "imdb": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 202
+  },
+  "internet-archive": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "itch-io": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "justwatch": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "kanopy": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "khan-academy": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "kisskh": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "letterboxd": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "listen-moe": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "livechart": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "mangafire": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "mangaplus": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "mastodon": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "mihon": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "miruro": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "mit-ocw": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "mubi": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "myanimelist": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "novelupdates": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "nyaa": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "openlibrary": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "pcgamingwiki": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "perplexity": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "pixiv": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "pluto-tv": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "project-gutenberg": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "prydwen": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "reddit": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "reuters": {
+    "failures": 0,
+    "lastStatus": 401
+  },
+  "roku-channel": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "samsung-tv-plus": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "soundcloud": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "spotify": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "steam": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "tmdb": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "toonily": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "trace-moe": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "tubi": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "unsplash": {
+    "failures": 0,
+    "lastStatus": 401
+  },
+  "webtoon": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "weeb-central": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "wikipedia": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "wiktionary": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  },
+  "wotaku": {
+    "failures": 0,
+    "lastOk": "2026-12-16",
+    "lastStatus": 200
+  }
+}
