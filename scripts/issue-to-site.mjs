@@ -26,7 +26,16 @@ const section = (label) => {
   const m = body.match(re);
   return m ? m[1].trim() : '';
 };
-const url = field('URL').match(/^<?(https:\/\/[^\s>]+)>?/)?.[1];
+const rawUrl = field('URL').match(/^<?(https:\/\/[^\s>]+)>?/)?.[1];
+let url;
+if (rawUrl) {
+  try {
+    const u = new URL(rawUrl);
+    u.search = '';
+    u.hash = '';
+    url = u.href;
+  } catch {}
+}
 const category = field('Category').match(/^([a-z0-9-]+)/i)?.[1]?.toLowerCase();
 const tags = field('Tags')
   .split(',').map((t) => t.trim().toLowerCase()).filter((t) => /^[a-z0-9-]+$/.test(t)).slice(0, 5);
