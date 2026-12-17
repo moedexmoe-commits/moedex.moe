@@ -34,14 +34,6 @@ jobs:
           body: |
             Draft created from issue #${{ github.event.issue.number }}.
             Auto-generated from the approved issue (AI-improved description + fr/ar translations).
+            Validate and auto-merge run on this PR.
           add-paths: |
             data/sites/*.json
-      - name: Merge submission PR
-        if: success()
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BRANCH: submission/issue-${{ github.event.issue.number }}
-        run: |
-          if gh pr list --head "$BRANCH" --json number --jq '.[0].number' | grep -q .; then
-            gh pr merge "$BRANCH" --squash --delete-branch
-          fi
