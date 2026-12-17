@@ -1,0 +1,26 @@
+{
+  "slug": "anime-ultime",
+  "name": "Anime-Ultime",
+  "url": "https://www.anime-ultime.net/",
+  "category": "anime",
+  "rank": 20,
+  "tags": [
+    "free",
+    "streaming",
+    "anime"
+  ],
+  "blurb": "Anime-Ultime is a French anime streaming site offering a large catalog of series and OVAs in VOSTFR and VF. It features an active community, a forum, and a release tracker. Basic viewing is free in the browser.",
+  "blurbI18n": {
+    "fr": "Anime-Ultime est un site de streaming d’anime en français proposant un large catalogue de séries et d’OVAs en VOSTFR et VF. Il dispose d’une communauté active, d’un forum et d’un suivi des sorties. La visionnage de base est gratuit dans le navigateur.",
+    "ar": "Anime-Ultime هو موقع فرنسي لبث الأنمي يوفر كتالوجًا كبيرًا من المسلسلات وأعمال OVA مترجمة إلى الفرنسية (VOSTFR) أو مدبلجة بالفرنسية (VF). يتميز بالمجتمع النشط، ولوحة نقاش، ومتتبع للإصدارات. العرض الأساسي مجاني عبر المتصفح."
+  },
+  "languages": [
+    "fr"
+  ],
+  "region": "europe",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-17",
+  "addedAt": "2026-12-17",
+  "featured": false
+}
