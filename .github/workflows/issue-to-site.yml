@@ -6,7 +6,8 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
+  issues: write
+  actions: write
 
 jobs:
   draft:
@@ -22,18 +23,28 @@ jobs:
           DATA_DIR: data
           ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_BODY: ${{ github.event.issue.body }}
-      - name: Validate draft
+      - name: Validate data
         run: node scripts/validate-data.mjs
         env:
           DATA_DIR: data
-      - uses: peter-evans/create-pull-request@v8
-        with:
-          branch: submission/issue-${{ github.event.issue.number }}
-          title: 'feat: add site from issue #${{ github.event.issue.number }}'
-          commit-message: 'feat: add site draft from issue #${{ github.event.issue.number }}'
-          body: |
-            Draft created from issue #${{ github.event.issue.number }}.
-            Auto-generated from the approved issue (AI-improved description + fr/ar translations).
-            Validate and auto-merge run on this PR.
-          add-paths: |
-            data/sites/*.json
+      - name: Commit and push site
+        run: |
+          git config user.name 'Moedex'
+          git config user.email 'moedexmoe-commits@users.noreply.github.com'
+          git add data/sites
+          if git diff --cached --quiet; then
+            echo 'No data changes.'
+            exit 0
+          fi
+          git commit -m "feat: add site from issue #${{ github.event.issue.number }}"
+          git push
+      - name: Close issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: gh issue close "$ISSUE_NUMBER" --comment "Published after validation."
+      - name: Fetch site icons
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run fetch-icons.yml --ref main
