@@ -1,0 +1,26 @@
+{
+  "slug": "aniverse",
+  "name": "Aniverse",
+  "url": "https://aniverse.fr/home",
+  "category": "anime",
+  "rank": 19,
+  "tags": [
+    "free",
+    "streaming",
+    "anime"
+  ],
+  "blurb": "Aniverse is a French anime streaming site offering a large catalog of episodes in French dub (VF) and original audio with French subtitles (VOSTFR). It features fast releases and a simple interface. Streaming is free and does not require an account.",
+  "blurbI18n": {
+    "fr": "Aniverse est un site de streaming d'anime français proposant un large catalogue d'épisodes en version française (VF) et en audio original avec sous-titres français (VOSTFR). Il se distingue par des sorties rapides et une interface simple. Le streaming est gratuit et ne nécessite pas de compte.",
+    "ar": "Aniverse هو موقع فرنسي لبث الأنمي، يقدم كتالوجًا كبيرًا من الحلقات بالدبلجة الفرنسية (VF) والصوت الأصلي مع ترجمة فرنسية (VOSTFR). يتميز بإصدارات سريعة وواجهة بسيطة. البث مجاني ولا يتطلب إنشاء حساب."
+  },
+  "languages": [
+    "fr"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-17",
+  "addedAt": "2026-12-17",
+  "featured": false
+}
