@@ -1,0 +1,30 @@
+{
+  "slug": "reezn-tv",
+  "name": "Reezn TV",
+  "url": "https://reezntvapp.com/",
+  "category": "apps",
+  "rank": 7,
+  "tags": [
+    "freemium",
+    "streaming",
+    "download",
+    "movies",
+    "tv"
+  ],
+  "blurb": "Reezn TV is a free Android media player for phones, tablets, and Android TV. It organizes live TV, movies, and TV shows in one place. The app supports Chromecast casting and offers a premium plan that includes offline playback.",
+  "blurbI18n": {
+    "fr": "Reezn TV est un lecteur multimédia Android gratuit pour téléphones, tablettes et Android TV. Il regroupe la télévision en direct, les films et les séries télévisées en un seul endroit. L’application prend en charge le Chromecast et propose un abonnement premium incluant la lecture hors ligne.",
+    "ar": "ريزن تي في هو مشغل وسائط مجاني لنظام أندرويد للهواتف والأجهزة اللوحية وأجهزة أندرويد تي في. يجمع بين التلفزيون المباشر والأفلام والمسلسلات التلفزيونية في مكان واحد. يدعم التطبيق البث عبر كرومكاست ويوفر خطة مميزة تشمل التشغيل دون اتصال بالإنترنت."
+  },
+  "languages": [
+    "en",
+    "ar",
+    "fr"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-17",
+  "addedAt": "2026-12-17",
+  "featured": false
+}

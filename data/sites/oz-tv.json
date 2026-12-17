@@ -1,0 +1,30 @@
+{
+  "slug": "oz-tv",
+  "name": "OzTV",
+  "url": "https://oz-tv.online/",
+  "category": "apps",
+  "rank": 6,
+  "tags": [
+    "free",
+    "streaming",
+    "download",
+    "movies",
+    "tv",
+    "anime"
+  ],
+  "blurb": "OzTV is a free Android app for live TV, sports, movies, series, and anime. It offers over 5,000 channels, including live football. The app works on Android TV, Google TV, phones, tablets, and Fire TV Stick.",
+  "blurbI18n": {
+    "fr": "OzTV est une application Android gratuite pour la télévision en direct, le sport, les films, les séries et l'anime. Elle propose plus de 5 000 chaînes, dont le football en direct. L'application fonctionne sur Android TV, Google TV, téléphones, tablettes et Fire TV Stick.",
+    "ar": "أوز تي في هو تطبيق أندرويد مجاني للبث المباشر للتلفزيون والرياضة والأفلام والمسلسلات والأنمي. يقدم أكثر من 5000 قناة، بما في ذلك بث مباريات كرة القدم مباشرة. يعمل التطبيق على أندرويد تي في وجوجل تي في والهواتف والأجهزة اللوحية وفاير تي في ستك."
+  },
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-17",
+  "addedAt": "2026-12-17",
+  "featured": false
+}

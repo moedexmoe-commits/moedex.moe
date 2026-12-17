@@ -42,6 +42,7 @@ const tags = field('Tags')
 const languages = field('Languages')
   .split(',').map((l) => l.trim().toLowerCase()).filter((l) => /^[a-z]{2}(-[a-z]{2})?$/.test(l)).slice(0, 8);
 const region = field('Region').match(/^([a-z-]+)/i)?.[1]?.toLowerCase() ?? '';
+const descEn = section('Description');
 const descFr = section('Description \\(fr\\)');
 const descAr = section('Description \\(ar\\)');
 if (!slug || !url || !category) throw new Error('Could not read name, URL or category from the issue');
@@ -67,7 +68,7 @@ const today = new Date().toISOString().slice(0, 10);
 const draft = {
   slug, name, url, category, rank,
   tags,                // visitor-selected tags (free, paid, nsfw, new…)
-  blurb: 'TODO',       // too short on purpose: the build fails until you write the blurb yourself
+  blurb: descEn.length >= 80 && descEn.length <= 400 ? descEn : 'TODO',
   ...(descFr || descAr ? { blurbI18n: { ...(descFr ? { fr: descFr } : {}), ...(descAr ? { ar: descAr } : {}) } } : {}),
   languages: languages.length ? languages : ['en'],
   ...(region ? { region } : {}),

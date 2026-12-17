@@ -22,6 +22,10 @@ jobs:
           DATA_DIR: data
           ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_BODY: ${{ github.event.issue.body }}
+      - name: Validate draft
+        run: node scripts/validate-data.mjs
+        env:
+          DATA_DIR: data
       - uses: peter-evans/create-pull-request@v8
         with:
           branch: submission/issue-${{ github.event.issue.number }}
@@ -29,7 +33,15 @@ jobs:
           commit-message: 'feat: add site draft from issue #${{ github.event.issue.number }}'
           body: |
             Draft created from issue #${{ github.event.issue.number }}.
-            Fill in `blurb` and `tags`, check the URL, languages and rank, then merge.
-            The validation workflow fails until you do.
+            Auto-generated from the approved issue (AI-improved description + fr/ar translations).
           add-paths: |
             data/sites/*.json
+      - name: Merge submission PR
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH: submission/issue-${{ github.event.issue.number }}
+        run: |
+          if gh pr list --head "$BRANCH" --json number --jq '.[0].number' | grep -q .; then
+            gh pr merge "$BRANCH" --squash --delete-branch
+          fi
