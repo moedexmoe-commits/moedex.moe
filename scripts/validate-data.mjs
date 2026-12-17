@@ -58,6 +58,33 @@ for (const f of files) {
   }
 }
 
+// AI agents section data (optional file): agents.json
+for (const agentsPath of [path.join(DATA_DIR, 'ai-agents', 'agents.json'), 'public/ai-agents/agents.json']) {
+  let rawAgents;
+  try { rawAgents = await readFile(agentsPath, 'utf8'); } catch { continue; }
+  let ai;
+  try { ai = JSON.parse(rawAgents); } catch (e) { fail(`${agentsPath}: invalid JSON (${e.message})`); continue; }
+  if (!ai || !Array.isArray(ai.categories) || !ai.categories.length) { fail(`${agentsPath}: categories must be a non-empty array`); continue; }
+  if (!Array.isArray(ai.agents) || !ai.agents.length) { fail(`${agentsPath}: agents must be a non-empty array`); continue; }
+  const aiCats = new Set(ai.categories.map((c) => c?.slug).filter(Boolean));
+  const seenAiSlug = new Set();
+  for (const a of ai.agents) {
+    const tag = `ai-agent ${a?.slug ?? '?'}`;
+    if (!slugRe.test(String(a?.slug ?? ''))) fail(`${tag}: bad slug`);
+    if (seenAiSlug.has(a.slug)) fail(`${tag}: duplicate slug`); seenAiSlug.add(a.slug);
+    if (typeof a.name !== 'string' || a.name.length < 1 || a.name.length > 80) fail(`${tag}: bad name`);
+    let ok = false;
+    try { const u = new URL(a.url); ok = u.protocol === 'https:' && !u.username && !u.password; } catch {}
+    if (!ok) fail(`${tag}: url must be a public https URL`);
+    if (!Array.isArray(a.cats) || a.cats.some((c) => !aiCats.has(c))) fail(`${tag}: bad categories`);
+    for (const k of ['en', 'fr', 'ar']) {
+      const v = a[k];
+      if (typeof v !== 'string' || v.length < 80 || v.length > 600) fail(`${tag}: ${k} needs 80-600 chars`);
+    }
+  }
+  console.log(`✓ validate-data: ${ai.agents.length} AI agents OK (${agentsPath})`);
+}
+
 // votes.json: slug -> { up: int >= 0, down: int >= 0 }
 try {
   const votes = JSON.parse(await readFile(path.join(DATA_DIR, 'votes.json'), 'utf8'));
