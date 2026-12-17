@@ -6,13 +6,13 @@
   },
   "anilist": {
     "failures": 0,
-    "lastOk": "2026-12-16",
+    "lastOk": "2026-12-17",
     "lastStatus": 200
   },
   "animepahe": {
     "failures": 0,
     "lastOk": "2026-12-16",
-    "lastStatus": 200
+    "lastStatus": 403
   },
   "anitrendz": {
     "failures": 1,
@@ -90,7 +90,7 @@
   },
   "holodex": {
     "failures": 0,
-    "lastOk": "2026-12-16",
+    "lastOk": "2026-12-17",
     "lastStatus": 200
   },
   "hoopla": {
@@ -149,7 +149,7 @@
   },
   "livechart": {
     "failures": 0,
-    "lastOk": "2026-12-16",
+    "lastOk": "2026-12-17",
     "lastStatus": 200
   },
   "mangafire": {
@@ -168,7 +168,7 @@
   },
   "mihon": {
     "failures": 0,
-    "lastOk": "2026-12-16",
+    "lastOk": "2026-12-17",
     "lastStatus": 200
   },
   "miruro": {
@@ -187,7 +187,7 @@
   },
   "myanimelist": {
     "failures": 0,
-    "lastOk": "2026-12-16",
+    "lastOk": "2026-12-17",
     "lastStatus": 200
   },
   "novelupdates": {
@@ -196,7 +196,7 @@
   },
   "nyaa": {
     "failures": 0,
-    "lastOk": "2026-12-16",
+    "lastOk": "2026-12-17",
     "lastStatus": 200
   },
   "openlibrary": {
@@ -275,7 +275,7 @@
   },
   "trace-moe": {
     "failures": 0,
-    "lastOk": "2026-12-16",
+    "lastOk": "2026-12-17",
     "lastStatus": 200
   },
   "tubi": {
@@ -308,7 +308,365 @@
   },
   "wotaku": {
     "failures": 0,
-    "lastOk": "2026-12-16",
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "3asq": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "adkami": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "adn": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "anichart": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "anidb": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "aniguessr": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "anikoto": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "anime-sama": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "anime-song-lyrics": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "anime-stats": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "anime-trending": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "anime3rb": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "anime4up": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "animeblkom": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "animecorner": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "animefillerlist": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "animekai": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "animekhor": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "animemusicquiz": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "animeschedule": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "animethemes": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "animetosho": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "animexin": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "anisongdb": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "anizone": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "anymex": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "atsumaru": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "azora-manga": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "baetoon": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "baka-updates": {
+    "failures": 0,
+    "lastStatus": 429
+  },
+  "bilibili": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "bingr": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "chiaki": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "comick": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "donghuastream": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "fmhy": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "fmteam": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "franime": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "goplay": {
+    "failures": 1,
+    "lastStatus": 404
+  },
+  "gotaku": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "hololist": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "hydrahd": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "japanese-with-anime": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "karaoke-mugen": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "komikku": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "kotatsu": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "kshow123": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "lekmanga": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "lookmovie2": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "mal-sync": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "manga-arabia": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "mangadex": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "mangas-io": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "manhwatop": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "novel-ping": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "novelarchive": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "novelbuddy": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "phenix-scans": {
+    "failures": 1,
+    "lastStatus": 0
+  },
+  "pinoycinema": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "reanime": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "rivestream": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "saucenao": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "seadex": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "seanime": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "seelie-me": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "subsplease": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "sushiscan": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "syoboi-calendar": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "team-x": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "toonaki": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "ublock-origin": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "vostfree": {
+    "failures": 0,
+    "lastStatus": 403
+  },
+  "webtoonclub": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "webtoons": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "witanime": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 204
+  },
+  "wuwatracker": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
+    "lastStatus": 200
+  },
+  "wuxiaworld": {
+    "failures": 0,
+    "lastOk": "2026-12-17",
     "lastStatus": 200
   }
 }
