@@ -1,0 +1,22 @@
+{
+  "slug": "orkas",
+  "name": "Orkas",
+  "url": "https://orkas.ai/",
+  "category": "ai",
+  "rank": 1,
+  "tags": [
+    "freemium",
+    "official",
+    "download"
+  ],
+  "blurb": "TODO",
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-17",
+  "addedAt": "2026-12-17",
+  "featured": false
+}
