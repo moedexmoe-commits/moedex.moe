@@ -1,0 +1,26 @@
+{
+  "slug": "orkas",
+  "name": "Orkas",
+  "url": "https://orkas.ai/",
+  "category": "ai",
+  "rank": 1,
+  "tags": [
+    "freemium",
+    "official",
+    "download"
+  ],
+  "blurb": "Orkas is a local-first AI workspace for macOS and Windows. It runs an installed coding CLI in a local project alongside assistants for research, slides and other tasks. The public site explains setup, supported platforms and the MIT-licensed edition.",
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-17",
+  "addedAt": "2026-12-17",
+  "featured": false,
+  "blurbI18n": {
+    "fr": "Orkas est un espace de travail IA privilégiant l'utilisation locale pour macOS et Windows. Il exécute une CLI de codage installée dans un projet local, ainsi que des assistants pour la recherche, les diapositives et d'autres tâches. Le site public explique la configuration, les plateformes prises en charge et l'édition sous licence MIT.",
+    "ar": "Orkas هي مساحة عمل للذكاء الاصطناعي تعطي الأولوية للعمل المحلي لنظامي التشغيل macOS وWindows. وهو يشغّل واجهة سطر أوامر (CLI) للترميز مثبتة في مشروع محلي جنبًا إلى جنب مع مساعدين للبحث والعروض التقديمية والمهام الأخرى. يوضح الموقع العام الإعداد والمنصات المدعومة والإصدار المرخص من MIT."
+  }
+}
