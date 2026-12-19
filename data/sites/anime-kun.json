@@ -1,0 +1,28 @@
+{
+  "slug": "anime-kun",
+  "name": "Anime-Kun",
+  "url": "https://www.anime-kun.net/",
+  "category": "database",
+  "rank": 6,
+  "tags": [
+    "free",
+    "database",
+    "community",
+    "anime"
+  ],
+  "blurb": "Anime-Kun is a long-running French anime and manga database and community. It pairs detailed series pages and member reviews with weekly rankings, manga release calendars, a forum and a webzine.",
+  "blurbI18n": {
+    "fr": "Anime-Kun est une base de données et une communauté francophone dédiée à l'anime et au manga : fiches détaillées, critiques des membres, classements hebdomadaires, planning des sorties manga, forum et webzine.",
+    "ar": "أنمي-كون قاعدة بيانات ومجتمع فرنسي عريق مخصص للأنمي والمانغا، يجمع صفحات تفصيلية للأعمال ومراجعات الأعضاء وتصنيفات أسبوعية وجدول إصدارات المانغا مع منتدى ومجلة إلكترونية."
+  },
+  "languages": [
+    "fr"
+  ],
+  "region": "europe",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-19",
+  "addedAt": "2026-12-19",
+  "featured": false,
+  "trusted": true
+}
