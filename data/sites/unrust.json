@@ -1,0 +1,25 @@
+{
+  "slug": "unrust",
+  "name": "Unrust",
+  "url": "https://unrust.dev/",
+  "category": "learning",
+  "rank": 1,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Unrust is a coding practice site for JavaScript, TypeScript and Python. Timed diagnostics and spaced-repetition challenges test bug finding, code tracing and review skills with AI and autocomplete turned off. Short guides and a full diagnostic help developers measure and rebuild core skills.",
+  "blurbI18n": {
+    "fr": "Unrust est un site d'entraînement au code pour JavaScript, TypeScript et Python. Des diagnostics chronométrés et des exercices de répétition espacée évaluent la recherche de bugs, le traçage et la revue de code sans IA ni autocomplétion. Des guides courts et un diagnostic complet aident à mesurer et reconstruire ses bases.",
+    "ar": "Unrust موقع لتدريب البرمجة بلغات JavaScript وTypeScript وPython. تختبر التشخيصات الموقوتة وتمارين التكرار المتباعد مهارات اكتشاف الأخطاء وتتبع الكود ومراجعته مع تعطيل الذكاء الاصطناعي والإكمال التلقائي. تساعد الأدلة القصيرة والتشخيص الشامل المطورين على قياس أساسياتهم وإعادة بنائها."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-21",
+  "addedAt": "2026-12-21",
+  "featured": false,
+  "trusted": false
+}

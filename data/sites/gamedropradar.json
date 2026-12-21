@@ -1,0 +1,28 @@
+{
+  "slug": "gamedropradar",
+  "name": "GameDropRadar",
+  "url": "https://gamedropradar.com/",
+  "category": "gaming",
+  "rank": 1,
+  "tags": [
+    "free",
+    "official",
+    "tracker"
+  ],
+  "blurb": "GameDropRadar tracks release dates for upcoming PC and console games. It shows confirmed dates, release windows, a day-by-day calendar, and the old date beside every delay. Browsing is free in English and Arabic, with optional game lists and alerts on web, iOS and Android.",
+  "blurbI18n": {
+    "fr": "GameDropRadar suit les dates de sortie des jeux PC et console. Il affiche les dates confirmées, les fenêtres de sortie, un calendrier jour par jour et l'ancienne date à côté de chaque report. La consultation est gratuite en anglais et en arabe, avec des listes de jeux et des alertes sur le web, iOS et Android.",
+    "ar": "يتتبع GameDropRadar مواعيد إصدار ألعاب الحاسوب والأجهزة المنزلية. ويعرض التواريخ المؤكدة ونوافذ الإصدار وتقويمًا يوميًا مع التاريخ القديم إلى جانب كل تأجيل. التصفح مجاني باللغتين الإنجليزية والعربية، مع قوائم ألعاب وتنبيهات اختيارية على الويب وiOS وAndroid."
+  },
+  "languages": [
+    "en",
+    "ar"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-21",
+  "addedAt": "2026-12-21",
+  "featured": false,
+  "trusted": false
+}
