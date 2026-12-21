@@ -1,0 +1,25 @@
+{
+  "slug": "krillionhint",
+  "name": "Krillion Hint",
+  "url": "https://krillionhint.com/",
+  "category": "guides",
+  "rank": 5,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Krillion Hint is an independent English guide for Krillion's Daily Dive. It gives two spoiler-free clues for each prompt and lets you open past dives by date, so you can get a nudge and return to the game without seeing answers.",
+  "blurbI18n": {
+    "fr": "Krillion Hint est un guide indépendant en anglais pour le Daily Dive de Krillion. Il propose deux indices sans spoiler pour chaque question et permet d'ouvrir les plongées passées par date, pour obtenir un coup de pouce sans voir la réponse.",
+    "ar": "Krillion Hint هو دليل إنجليزي مستقل لغوص Krillion اليومي. ويقدم تلميحين دون إفشاء الإجابة لكل سؤال، ويتيح فتح الغوصات السابقة حسب التاريخ، لتأخذ تلميحًا وتعود إلى اللعبة دون رؤية الإجابات."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-21",
+  "addedAt": "2026-12-21",
+  "featured": false,
+  "trusted": false
+}

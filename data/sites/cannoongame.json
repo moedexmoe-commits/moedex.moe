@@ -1,0 +1,25 @@
+{
+  "slug": "cannoongame",
+  "name": "Cannoon Game",
+  "url": "https://cannoongame.games/",
+  "category": "quiz",
+  "rank": 3,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Cannoon Game is a free daily trivia game you play in your browser. Each day has seven categories and 30 seconds per bid. This independent guide covers how to play, scoring and a practice ticket for bidding.",
+  "blurbI18n": {
+    "fr": "Cannoon Game est un jeu de culture générale quotidien et gratuit qui se joue dans le navigateur. Chaque jour propose sept catégories et 30 secondes par mise. Ce guide indépendant explique les règles, le score et un ticket d'entraînement pour les enchères.",
+    "ar": "Cannoon Game هي لعبة معلومات عامة يومية مجانية تُلعب في المتصفح. كل يوم يضم سبع فئات و30 ثانية لكل عرض. يشرح هذا الدليل المستقل طريقة اللعب والنقاط وتذكرة تدريبية للمزايدة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-21",
+  "addedAt": "2026-12-21",
+  "featured": false,
+  "trusted": false
+}

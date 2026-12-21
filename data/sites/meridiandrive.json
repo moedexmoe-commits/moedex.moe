@@ -1,0 +1,25 @@
+{
+  "slug": "meridiandrive",
+  "name": "Meridian Drive Play Guide",
+  "url": "https://meridiandrive.net/",
+  "category": "guides",
+  "rank": 6,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This independent English guide covers Meridian Drive, a free browser-based driving game. It includes a reference for the Russian menu, details on keyboard and touch controls, and solutions for browser loading problems.",
+  "blurbI18n": {
+    "fr": "Ce guide indépendant en anglais couvre Meridian Drive, un jeu de conduite gratuit dans le navigateur. Il comprend une référence pour le menu en russe, des détails sur les commandes au clavier et au tactile, ainsi que des solutions aux problèmes de chargement.",
+    "ar": "يغطي هذا الدليل الإنجليزي المستقل لعبة Meridian Drive، وهي لعبة قيادة مجانية تعمل عبر المتصفح. ويتضمن مرجعًا للقائمة الروسية، وتفاصيل حول التحكم بلوحة المفاتيح واللمس، وحلولًا لمشاكل التحميل في المتصفح."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-21",
+  "addedAt": "2026-12-21",
+  "featured": false,
+  "trusted": false
+}

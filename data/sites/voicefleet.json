@@ -1,0 +1,26 @@
+{
+  "slug": "voicefleet",
+  "name": "VoiceFleet",
+  "url": "https://voicefleet.ai/",
+  "category": "ai",
+  "rank": 2,
+  "tags": [
+    "paid",
+    "official"
+  ],
+  "blurb": "VoiceFleet is an official AI voice receptionist for small businesses. It answers calls 24/7, handles approved FAQs, takes messages and books appointments on Google Calendar, Calendly, Cal.com and Square. A free browser demo and 7-day trial are available.",
+  "blurbI18n": {
+    "fr": "VoiceFleet est un standard téléphonique vocal par IA officiel pour les petites entreprises. Il répond aux appels 24h/24, gère les questions fréquentes approuvées, prend les messages et réserve des rendez-vous sur Google Calendar, Calendly, Cal.com et Square. Une démo navigateur gratuite et un essai de 7 jours sont disponibles.",
+    "ar": "VoiceFleet هو موظف استقبال صوتي رسمي بالذكاء الاصطناعي للشركات الصغيرة. يجيب على المكالمات على مدار الساعة، ويتعامل مع الأسئلة الشائعة المعتمدة، ويأخذ الرسائل، ويحجز المواعيد على تقويم Google وCalendly وCal.com وSquare. ويتوفر عرض توضيحي مجاني في المتصفح وتجربة لمدة 7 أيام."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-21",
+  "addedAt": "2026-12-21",
+  "featured": false,
+  "trusted": false
+}

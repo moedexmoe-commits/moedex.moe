@@ -1,0 +1,25 @@
+{
+  "slug": "streamerbrawlgame",
+  "name": "Streamer Brawl Play Guide",
+  "url": "https://streamerbrawlgame.com/",
+  "category": "guides",
+  "rank": 8,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This English fan guide covers Streamer Brawl, a free browser platform fighter by @hitbox. It explains three control layouts, how to recover after falling off the stage, and what each of the 34 fighters does. No account is needed.",
+  "blurbI18n": {
+    "fr": "Ce guide de fan en anglais couvre Streamer Brawl, un jeu de combat de plateforme gratuit sur navigateur de @hitbox. Il explique trois dispositions de commandes, comment se rattraper après une chute et le rôle de chacun des 34 combattants. Aucun compte n'est requis.",
+    "ar": "يغطي هذا الدليل الموجه لجماهير اللغة الإنجليزية لعبة Streamer Brawl، وهي لعبة قتال منصات مجانية على المتصفح من @hitbox. ويشرح ثلاثة تخطيطات للتحكم، وكيفية التعافي بعد السقوط خارج المنصة، ودور كل مقاتل من المقاتلين الـ34. ولا يتطلب حسابًا."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-21",
+  "addedAt": "2026-12-21",
+  "featured": false,
+  "trusted": false
+}

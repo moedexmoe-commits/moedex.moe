@@ -1,0 +1,25 @@
+{
+  "slug": "stradapassoseragame",
+  "name": "Strada Passo Sera Play Guide",
+  "url": "https://stradapassoseragame.com/",
+  "category": "guides",
+  "rank": 4,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This independent English guide covers Strada Passo Sera, a free 3D driving game in your browser. It gives route notes for six starting points on the 24 km road, with landmarks, practice cues and controls for keyboard and touch.",
+  "blurbI18n": {
+    "fr": "Ce guide indépendant en anglais couvre Strada Passo Sera, un jeu de conduite 3D gratuit dans le navigateur. Il donne des notes d'itinéraire pour six points de départ sur la route de 24 km, avec points de repère, conseils d'entraînement et commandes pour clavier et tactile.",
+    "ar": "يغطي هذا الدليل المستقل بالإنجليزية لعبة Strada Passo Sera، وهي لعبة قيادة ثلاثية الأبعاد مجانية في المتصفح. ويوفر ملاحظات للمسار لست نقاط انطلاق على الطريق البالغ 24 كم، مع المعالم ونصائح التدريب وأزرار التحكم للوحة المفاتيح واللمس."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-21",
+  "addedAt": "2026-12-21",
+  "featured": false,
+  "trusted": false
+}

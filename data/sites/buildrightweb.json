@@ -1,0 +1,25 @@
+{
+  "slug": "buildrightweb",
+  "name": "Build Right Web WordPress and WooCommerce Guides",
+  "url": "https://buildrightweb.com/resources/",
+  "category": "learning",
+  "rank": 2,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Build Right Web offers a free public guide library about WordPress maintenance, WooCommerce setup and debugging, and website speed. The articles give practical steps for developers and shop owners, with no account or payment needed.",
+  "blurbI18n": {
+    "fr": "Build Right Web propose une bibliothèque gratuite de guides publics sur la maintenance de WordPress, la configuration et le débogage de WooCommerce, et la vitesse des sites web. Les articles donnent des étapes pratiques pour les développeurs et les propriétaires de boutiques, sans compte ni paiement.",
+    "ar": "توفر Build Right Web مكتبة مجانية من الأدلة العامة حول صيانة ووردبريس، وإعداد ووكومرس واستكشاف أخطائه، وسرعة المواقع. وتقدم المقالات خطوات عملية للمطورين وأصحاب المتاجر، دون حساب أو دفع."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-21",
+  "addedAt": "2026-12-21",
+  "featured": false,
+  "trusted": false
+}

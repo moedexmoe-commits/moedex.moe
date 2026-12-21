@@ -1,0 +1,25 @@
+{
+  "slug": "ragdollprison",
+  "name": "Ragdoll Prison Guide and Badge Checklist",
+  "url": "https://ragdollprison.com/",
+  "category": "guides",
+  "rank": 7,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This independent English guide covers Ragdoll Prison on Roblox. It includes beginner reference pages for jobs, escape routes and controls, plus a free badge checklist that runs locally in your browser without an account.",
+  "blurbI18n": {
+    "fr": "Ce guide indépendant en anglais couvre Ragdoll Prison sur Roblox. Il comprend des pages de référence pour débutants sur les métiers, les itinéraires d'évasion et les commandes, ainsi qu'une liste de contrôle gratuite des badges qui fonctionne dans votre navigateur sans compte.",
+    "ar": "يغطي هذا الدليل الإنجليزي المستقل لعبة Ragdoll Prison على منصة Roblox. ويتضمن صفحات مرجعية للمبتدئين حول الوظائف ومسارات الهروب وأزرار التحكم، إضافة إلى قائمة تحقق مجانية للشارات تعمل محليًا في متصفحك دون حساب."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-21",
+  "addedAt": "2026-12-21",
+  "featured": false,
+  "trusted": false
+}
