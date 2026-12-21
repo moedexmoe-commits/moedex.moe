@@ -11,6 +11,7 @@ Visit the directory: [moedex.moe](https://moedex.moe)
 - **Music and audio** — streaming, radio, discovery and artist platforms.
 - **Games** — game stores, libraries, wikis, trackers, gacha tools and visual novels.
 - **AI tools** — AI chat, image and model tools.
+- **Free games** — open-source browser and desktop games with license and source links.
 
 ## How sites are checked
 
@@ -27,6 +28,7 @@ Every entry is reviewed before it appears. We check the catalogue, update speed,
 - [Music](https://moedex.moe/en/category/music/)
 - [Games](https://moedex.moe/en/category/games/)
 - [AI tools](https://moedex.moe/en/category/ai/)
+- [Free open-source games](https://moedex.moe/games/)
 - [Tags](https://moedex.moe/en/tags/)
 - [Languages](https://moedex.moe/en/languages/)
 - [Rankings](https://moedex.moe/en/rankings/)

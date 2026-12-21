@@ -58,6 +58,37 @@ for (const f of files) {
   }
 }
 
+// Games section data (optional file): games.json
+for (const gamesPath of [path.join(DATA_DIR, 'games', 'games.json'), 'public/games/games.json']) {
+  let rawGames;
+  try { rawGames = await readFile(gamesPath, 'utf8'); } catch { continue; }
+  let gd;
+  try { gd = JSON.parse(rawGames); } catch (e) { fail(`${gamesPath}: invalid JSON (${e.message})`); continue; }
+  if (!gd || !Array.isArray(gd.categories) || !gd.categories.length) { fail(`${gamesPath}: categories must be a non-empty array`); continue; }
+  if (!Array.isArray(gd.games) || !gd.games.length) { fail(`${gamesPath}: games must be a non-empty array`); continue; }
+  const gCats = new Set(gd.categories.map((c) => c?.slug).filter(Boolean));
+  if (gCats.size !== gd.categories.length) fail(`${gamesPath}: duplicate or missing game category slug`);
+  const seenGameSlug = new Set();
+  for (const g of gd.games) {
+    const tag = `game ${g?.slug ?? '?'}`;
+    if (!slugRe.test(String(g?.slug ?? ''))) fail(`${tag}: bad slug`);
+    if (seenGameSlug.has(g.slug)) fail(`${tag}: duplicate slug`); seenGameSlug.add(g.slug);
+    if (typeof g.name !== 'string' || g.name.length < 1 || g.name.length > 80) fail(`${tag}: bad name`);
+    let uOk = false;
+    try { const u = new URL(g.url); uOk = u.protocol === 'https:' && !u.username && !u.password; } catch {}
+    if (!uOk) fail(`${tag}: url must be a public https URL`);
+    if (typeof g.repo !== 'string' || !/^https:\/\/github\.com\/[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+\/?$/.test(g.repo)) fail(`${tag}: repo must be a GitHub URL`);
+    if (typeof g.license !== 'string' || !g.license.length || g.license.length > 40) fail(`${tag}: bad license`);
+    if (!['browser', 'download'].includes(g.play)) fail(`${tag}: play must be browser or download`);
+    if (!Array.isArray(g.cats) || !g.cats.length || g.cats.some((c) => !gCats.has(c))) fail(`${tag}: bad categories`);
+    for (const k of ['en', 'fr', 'ar']) {
+      const v = g[k];
+      if (typeof v !== 'string' || v.length < 60 || v.length > 600) fail(`${tag}: ${k} needs 60-600 chars`);
+    }
+  }
+  console.log(`✓ validate-data: ${gd.games.length} games OK (${gamesPath})`);
+}
+
 // AI agents section data (optional file): agents.json
 for (const agentsPath of [path.join(DATA_DIR, 'ai-agents', 'agents.json'), 'public/ai-agents/agents.json']) {
   let rawAgents;
