@@ -1,0 +1,24 @@
+{
+  "slug": "swingverse-player-guide",
+  "name": "Swingverse Player Guide",
+  "url": "https://swingversegame.org/",
+  "category": "guides",
+  "rank": 10,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Practice your release timing, find the first Manhattan ring, and check Swingverse controls for keyboard, touch, or gamepad.",
+  "blurbI18n": {
+    "fr": "Entraînez-vous sur le timing de vos relâchements, trouvez le premier anneau de Manhattan et consultez les commandes de Swingverse pour clavier, tactile ou manette.",
+    "ar": "تدرّب على توقيت الإفلات، واعثر على حلقة مانهاتن الأولى، وتحقّق من أزرار التحكم في Swingverse سواء كانت عبر لوحة المفاتيح أو اللمس أو يد التحكم."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-22",
+  "addedAt": "2026-12-22",
+  "featured": false
+}
