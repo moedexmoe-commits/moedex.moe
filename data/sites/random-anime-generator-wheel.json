@@ -1,0 +1,27 @@
+{
+  "slug": "random-anime-generator-wheel",
+  "name": "Random Anime Generator Wheel",
+  "url": "https://randomanimegeneratorwheel.com/",
+  "category": "tools",
+  "rank": 6,
+  "tags": [
+    "free",
+    "anime"
+  ],
+  "blurb": "Random Anime Generator Wheel is a free browser spinner that picks an anime for you. Filter by mood, score, type or length, spin the wheel and get a pick with a poster, score, tags and a short synopsis. It also has a custom list, party mode and no repeats. No account is needed, and it does not host streams.",
+  "blurbI18n": {
+    "fr": "Random Anime Generator Wheel est une roue gratuite dans le navigateur pour choisir un anime. Filtrez par humeur, note, type ou durée, tournez la roue et obtenez une proposition avec affiche, note, tags et court résumé. Le site propose aussi une liste personnalisée, un mode fête et l'option sans répétition. Aucun compte n'est requis et aucun flux n'est hébergé.",
+    "ar": "Random Anime Generator Wheel هي عجلة مجانية في المتصفح لاختيار أنمي لك. صفِّ النتائج حسب المزاج أو التقييم أو النوع أو المدة، ثم أدِر العجلة واحصل على اقتراح مع صورة وتقييم ووسوم وملخص قصير. يوفّر الموقع أيضًا قائمة مخصصة ووضع الحفلة وخيار منع التكرار. لا يحتاج إلى حساب ولا يستضيف أي بث."
+  },
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-23",
+  "addedAt": "2026-12-23",
+  "featured": false,
+  "trusted": false
+}
