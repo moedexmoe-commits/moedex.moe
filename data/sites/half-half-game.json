@@ -1,0 +1,32 @@
+{
+  "slug": "half-half-game",
+  "name": "Half & Half Game",
+  "url": "https://halfandhalf.games/",
+  "category": "games",
+  "rank": 2,
+  "tags": [
+    "free",
+    "official"
+  ],
+  "blurb": "This free collaborative drawing game lets players draw half of the same subject without seeing their partner's half. After 30 seconds, the game combines the two drawings. You can play live, share a link valid for seven days, or try solo mode, all without creating an account.",
+  "blurbI18n": {
+    "fr": "Ce jeu de dessin collaboratif gratuit permet aux joueurs de dessiner la moitié du même sujet sans voir la moitié de leur partenaire. Après 30 secondes, le jeu combine les deux dessins. Vous pouvez jouer en direct, partager un lien valable pendant sept jours ou essayer le mode solo, le tout sans créer de compte.",
+    "ar": "يسمح لك هذا اللعبة التعاونية المجانية للرسم برسم نصف موضوع واحد دون رؤية نصف شريكك. بعد 30 ثانية، يجمع اللعبة الرسمتين معًا. يمكنك اللعب مباشرة، أو مشاركة رابط صالح لمدة سبعة أيام، أو تجربة الوضع الفردي، كل ذلك دون الحاجة إلى إنشاء حساب."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ja",
+    "ko",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-24",
+  "addedAt": "2026-12-24",
+  "featured": false
+}
