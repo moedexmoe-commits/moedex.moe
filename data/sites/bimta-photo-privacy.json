@@ -1,0 +1,24 @@
+{
+  "slug": "bimta-photo-privacy",
+  "name": "Bimta – Photo Privacy",
+  "url": "https://bimta.app/remove-metadata-from-photo/",
+  "category": "tools",
+  "rank": 9,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Bimta lets you inspect EXIF camera data, GPS location, and timestamps in your photos locally in your browser. Single-image use is free without signup. The paid Pro plan adds selective fields and batch options.",
+  "blurbI18n": {
+    "fr": "Bimta vous permet d’inspecter localement, dans votre navigateur, les données EXIF de l’appareil photo, la position GPS et les horodatages de vos photos. L’utilisation pour une image unique est gratuite et sans inscription. L’offre payante Pro ajoute la sélection de champs et des options de traitement par lots.",
+    "ar": "تتيح لك Bimta فحص بيانات الكاميرا EXIF وموقع GPS والعلامات الزمنية في صورك محليًا داخل متصفحك. استخدام الصور الفردية مجاني دون الحاجة إلى تسجيل. يضيف باشتراك Pro المدفوع خيارات الحقول الانتقائية ومعالجة الدُفعات."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-24",
+  "addedAt": "2026-12-24",
+  "featured": false
+}
