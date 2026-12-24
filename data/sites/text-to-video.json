@@ -1,0 +1,24 @@
+{
+  "slug": "text-to-video",
+  "name": "Text to Video",
+  "url": "https://texttovideo.com/",
+  "category": "ai",
+  "rank": 3,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Text to Video is a free online AI tool that turns text prompts into videos. It uses models like Seedance, Kling, Veo, Sora, Runway, Hailuo, and Pika. The service also supports creating AI avatar and lip-sync videos.",
+  "blurbI18n": {
+    "fr": "Text to Video est un outil en ligne gratuit basé sur l'intelligence artificielle qui transforme les prompts textuels en vidéos. Il utilise des modèles tels que Seedance, Kling, Veo, Sora, Runway, Hailuo et Pika. Le service prend également en charge la création de vidéos d'avatars IA et de synchronisation labiale.",
+    "ar": "تحويل النص إلى فيديو هو أداة ذكاء اصطناعي مجانية عبر الإنترنت تحوّل الأوامر النصية إلى مقاطع فيديو. تستخدم الأداة نماذج مثل Seedance وKling وVeo وSora وRunway وHailuo وPika. كما تدعم الخدمة إنشاء مقاطع فيديو للأفاتار بالذكاء الاصطناعي ومقاطع مزامنة الشفاه."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-24",
+  "addedAt": "2026-12-24",
+  "featured": false
+}
