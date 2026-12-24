@@ -1,0 +1,24 @@
+{
+  "slug": "politicsdna",
+  "name": "PoliticsDNA",
+  "url": "https://politicsdna.com/",
+  "category": "quiz",
+  "rank": 4,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "This browser-based political self-assessment provides four-axis scores using a public method. The guest questionnaire and core results are free, while an optional detailed report is paid. It is an illustrative reflection exercise, not a validated scientific test or voting advice.",
+  "blurbI18n": {
+    "fr": "Ce test d’auto-évaluation politique, accessible via navigateur, fournit des scores sur quatre axes à l’aide d’une méthode publique. Le questionnaire pour les visiteurs et les résultats de base sont gratuits, tandis qu’un rapport détaillé facultatif est payant. Il s’agit d’un exercice de réflexion illustratif, et non d’un test scientifique validé ou d’un conseil de vote.",
+    "ar": "توفر هذه التقييم الذاتي السياسي القائم على المتصفح درجات على أربعة محاور باستخدام منهجية علنية. استبيان الضيوف والنتائج الأساسية مجانية، بينما التقرير التفصيلي الاختياري مدفوع الأجر. وهو تمارين تأملية توضيحية، وليس اختبارًا علميًا موثوقًا به أو نصيحة للتصويت."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-24",
+  "addedAt": "2026-12-24",
+  "featured": false
+}
