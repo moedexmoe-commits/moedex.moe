@@ -1,0 +1,24 @@
+{
+  "slug": "costloft-paint-calculator",
+  "name": "CostLoft Paint Calculator",
+  "url": "https://costloft.com/paint-calculator/",
+  "category": "tools",
+  "rank": 8,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This free English-language browser tool helps with home DIY paint planning. Enter your room dimensions and number of coats to estimate paint coverage and quantity. No account is required. These estimates are planning aids, not professional quotes.",
+  "blurbI18n": {
+    "fr": "Cet outil gratuit de navigateur en anglais vous aide à planifier vos travaux de peinture à domicile. Saisissez les dimensions de votre pièce et le nombre de couches pour estimer la couverture et la quantité de peinture nécessaires. Aucun compte n'est requis. Ces estimations sont des aides à la planification et non des devis professionnels.",
+    "ar": "هذا الأداة المجانية باللغة الإنجليزية للمتصفح تساعد في تخطيط طلاء المنزل. أدخل أبعاد غرفتك وعدد الطبقات لتقدير تغطية الطلاء وكميته المطلوبة. لا يلزم إنشاء حساب. هذه التقديرات هي أدوات تخطيط وليست عروض أسعار احترافية."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "americas",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-24",
+  "addedAt": "2026-12-24",
+  "featured": false
+}
