@@ -1,0 +1,24 @@
+{
+  "slug": "plushquote-custom-plush-buyer-guide",
+  "name": "PlushQuote Custom Plush Buyer Guide",
+  "url": "https://plushquote.com/manufacturing-guide",
+  "category": "guides",
+  "rank": 11,
+  "tags": [
+    "free"
+  ],
+  "blurb": "PlushQuote is a buyer-side sourcing service, not a toy factory. It offers a free English guide for independent artists creating authorized or original-character plush. The guide explains how to write a production brief, check samples, and confirm details before shipping.",
+  "blurbI18n": {
+    "fr": "PlushQuote est un service de sourcing côté acheteur, et non une usine de jouets. Il propose un guide gratuit en anglais destiné aux artistes indépendants créant des peluches sous licence ou à personnages originaux. Le guide explique comment rédiger un cahier des charges de production, vérifier les échantillons et confirmer les détails avant l’expédition.",
+    "ar": "PlushQuote هي خدمة توريد من جانب المشتري، وليست مصنعاً للدمى. تقدم دليلاً مجانياً باللغة الإنجليزية للفنانين المستقلين الذين ينشئون دمى محشوة مرخصة أو بشخصيات أصلية. يشرح الدليل كيفية كتابة ملخص إنتاج، وفحص العينات، وتأكيد التفاصيل قبل الشحن."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "americas",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-24",
+  "addedAt": "2026-12-24",
+  "featured": false
+}
