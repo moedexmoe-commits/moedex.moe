@@ -1,0 +1,31 @@
+{
+  "slug": "block-puzzle-torture",
+  "name": "Block Puzzle Torture",
+  "url": "https://blockpuzzletorture.game/",
+  "category": "games",
+  "rank": 3,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Fit wooden blocks into a tray in this browser puzzle. A straight cut frees space, but cut pieces cannot be split again. Fill the tray to discard extras. Classic levels and the three-stage daily challenge are free without an account. Optional purchases include extra hints and a Plus pass.",
+  "blurbI18n": {
+    "fr": "Insérez des blocs de bois dans un plateau dans cette puzzle navigateur. Une coupe droite libère de l'espace, mais les pièces coupées ne peuvent pas être découpées à nouveau. Remplissez le plateau pour éliminer les excédents. Les niveaux classiques et le défi quotidien en trois étapes sont gratuits sans compte. Les achats optionnels incluent des indices supplémentaires et un passe Plus.",
+    "ar": "ضع المكعبات الخشبية في الصينية في هذا اللغز المتصفح. القطع المستقيمة تفرغ مساحة، لكن القطع المقطوعة لا يمكن تقسيمها مرة أخرى. املأ الصينية للتخلص من القطع الزائدة. المستويات الكلاسيكية والتحدّي اليومي المكوّن من ثلاث مراحل متاحة مجانًا دون الحاجة إلى حساب. تشمل المشتريات الاختيارية تلميحات إضافية وبطاقة بلس."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "tr",
+    "id",
+    "ar"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-24",
+  "addedAt": "2026-12-24",
+  "featured": false
+}
