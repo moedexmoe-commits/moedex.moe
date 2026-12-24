@@ -1,0 +1,24 @@
+{
+  "slug": "hintpuzzle-wordle-solver",
+  "name": "HintPuzzle Wordle Solver",
+  "url": "https://hintpuzzle.com/wordle-solver/",
+  "category": "tools",
+  "rank": 7,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This free browser-based tool helps solve five-letter word puzzles. Enter your guesses and the green, yellow, or gray clue tiles to find compatible candidate words and possible next guesses. It is independent of the New York Times.",
+  "blurbI18n": {
+    "fr": "Cet outil gratuit, accessible via navigateur, aide à résoudre des énigmes de mots de cinq lettres. Saisissez vos tentatives ainsi que les tuiles indice vertes, jaunes ou grises pour trouver des mots candidats compatibles et des suggestions de prochaines tentatives. Il est indépendant du New York Times.",
+    "ar": "يساعدك هذا الأداة المجانية المعتمدة على المتصفح في حل ألغاز الكلمات المكونة من خمسة أحرف. أدخل تخميناتك والقطع الدليلية الخضراء أو الصفراء أو الرمادية للعثور على كلمات مرشحة متوافقة وتخمينات محتملة للخطوة التالية. وهي مستقلة عن صحيفة نيويورك تايمز."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-24",
+  "addedAt": "2026-12-24",
+  "featured": false
+}
