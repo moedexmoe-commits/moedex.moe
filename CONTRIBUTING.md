@@ -4,6 +4,7 @@
 2. Keep `slug` equal to the file name, use `https://` URLs, and set `checkedAt` to today.
 3. Write your own `blurb` (80+ characters). Do not copy text from the site.
 4. Run `node scripts/validate-data.mjs` locally (or let `validate.yml` run).
+5. Set `linkType` to `"dofollow"` (normal link) or `"sponsored"` (paid link).
 
 Example entry:
 
@@ -17,6 +18,7 @@ Example entry:
   "tags": ["soft-sub"],
   "blurb": "At least 80 characters of unique description in your own words, not copied from the site.",
   "languages": ["en"],
+  "linkType": "dofollow",
   "checkedAt": "2026-12-15",
   "addedAt": "2026-12-15"
 }

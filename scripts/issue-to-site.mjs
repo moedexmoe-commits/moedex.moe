@@ -42,9 +42,9 @@ const tags = field('Tags')
 const languages = field('Languages')
   .split(',').map((l) => l.trim().toLowerCase()).filter((l) => /^[a-z]{2}(-[a-z]{2})?$/.test(l)).slice(0, 8);
 const region = field('Region').match(/^([a-z-]+)/i)?.[1]?.toLowerCase() ?? '';
-// Optional admin field: "Link type: sponsored" (default is dofollow).
-const linkType = field('Link type') || field('Link');
-const sponsored = /^sponsored$/i.test(linkType);
+// Optional admin field: "Link type: sponsored" or "dofollow" (default is dofollow).
+const linkTypeField = field('Link type') || field('Link');
+const linkType = /^sponsored$/i.test(linkTypeField) ? 'sponsored' : 'dofollow';
 const descEn = section('Description');
 const descFr = section('Description \\(fr\\)');
 const descAr = section('Description \\(ar\\)');
@@ -80,7 +80,7 @@ const draft = {
   checkedAt: today,
   addedAt: today,
   featured: false,
-  ...(sponsored ? { sponsored: true } : {}),
+  linkType,
 };
 await writeFile(path.join(DIR, `${slug}.json`), JSON.stringify(draft, null, 2) + '\n');
 console.log(`Draft written: ${slug}.json (rank ${rank} in ${category})`);
