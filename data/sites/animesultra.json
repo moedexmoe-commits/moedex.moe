@@ -1,0 +1,29 @@
+{
+  "slug": "animesultra",
+  "name": "AnimesUltra",
+  "url": "https://ww.animesultra.space/",
+  "category": "anime",
+  "rank": 21,
+  "tags": [
+    "free",
+    "streaming",
+    "anime",
+    "dub-friendly",
+    "modern-interface"
+  ],
+  "blurb": "AnimesUltra is a French anime streaming site with a large catalog of series and films in VF and VOSTFR. It offers HD playback, seasonal rankings, release tracking, and a community space, and basic viewing is free in the browser.",
+  "blurbI18n": {
+    "fr": "AnimesUltra est un site français de streaming d’anime qui propose un large catalogue de séries et de films en VF et VOSTFR. La lecture en HD, les classements saisonniers, le suivi des sorties et un espace communautaire sont disponibles, et le visionnage de base est gratuit dans le navigateur.",
+    "ar": "AnimesUltra هو موقع فرنسي لبث الأنمي يضم كتالوجًا كبيرًا من المسلسلات والأفلام المدبلجة بالفرنسية (VF) والمترجمة إلى الفرنسية (VOSTFR). يوفر المشاهدة بجودة HD، وتصنيفات موسمية، ومتابعة الإصدارات، ومساحة للمجتمع، والمشاهدة الأساسية مجانية عبر المتصفح."
+  },
+  "languages": [
+    "fr"
+  ],
+  "region": "europe",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-26",
+  "addedAt": "2026-12-26",
+  "featured": false,
+  "linkType": "dofollow"
+}
