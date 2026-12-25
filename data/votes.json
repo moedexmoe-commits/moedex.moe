@@ -2,5 +2,9 @@
   "animesultra": {
     "up": 0,
     "down": 0
+  },
+  "myanimelist": {
+    "up": 1,
+    "down": 0
   }
 }
