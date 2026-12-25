@@ -6,5 +6,9 @@
   "myanimelist": {
     "up": 1,
     "down": 0
+  },
+  "nyaa": {
+    "up": 1,
+    "down": 0
   }
 }
