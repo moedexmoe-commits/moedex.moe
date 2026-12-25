@@ -1,0 +1,24 @@
+{
+  "slug": "cpages",
+  "name": "CPages",
+  "url": "https://cpages.ai/",
+  "category": "ai",
+  "rank": 4,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "CPages is an AI tool that creates printable coloring pages and KDP-ready books from themes, stories, text, or photos. It ensures consistent characters and styles throughout your projects.",
+  "blurbI18n": {
+    "fr": "CPages est un outil d’IA qui crée des pages de coloriage imprimables et des livres prêts pour KDP à partir de thèmes, d’histoires, de textes ou de photos. Il garantit des personnages et des styles cohérents dans l’ensemble de vos projets.",
+    "ar": "CPages هي أداة ذكاء اصطناعي تنشئ صفحات تلوين قابلة للطباعة وكتبًا جاهزة للنشر على KDP من خلال استخدام الموضوعات أو القصص أو النصوص أو الصور. كما تضمن اتساق الشخصيات والأنماط عبر مشاريعك بالكامل."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-25",
+  "addedAt": "2026-12-25",
+  "featured": false
+}
