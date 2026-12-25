@@ -14,5 +14,9 @@
   "reanime": {
     "up": 1,
     "down": 0
+  },
+  "animekai": {
+    "up": 0,
+    "down": 1
   }
 }
