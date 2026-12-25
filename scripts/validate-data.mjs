@@ -53,6 +53,7 @@ for (const f of files) {
   if (!Array.isArray(s.tags) || !s.tags.length) fail(`${tag}: needs >= 1 tag`);
   if (!dateRe.test(String(s.checkedAt ?? ''))) fail(`${tag}: checkedAt must be YYYY-MM-DD`);
   if (s.addedAt && !dateRe.test(String(s.addedAt))) fail(`${tag}: addedAt must be YYYY-MM-DD`);
+  if (s.sponsored !== undefined && typeof s.sponsored !== 'boolean') fail(`${tag}: sponsored must be true or false`);
   for (const code of s.languages ?? []) {
     if (!/^[a-z]{2}(-[A-Za-z]{2})?$/.test(code)) fail(`${tag}: bad language code ${code}`);
   }
