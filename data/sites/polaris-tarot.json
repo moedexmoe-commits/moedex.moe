@@ -1,0 +1,24 @@
+{
+  "slug": "polaris-tarot",
+  "name": "Polaris Tarot",
+  "url": "https://polaristarot.com/",
+  "category": "ai",
+  "rank": 5,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Polaris Tarot is a web app for self-guided tarot readings. You choose a spread, enter a question, and draw cards from a rotating ring. The AI interprets each card based on its position, and you can revisit your readings in a journal.",
+  "blurbI18n": {
+    "fr": "Polaris Tarot est une application web pour des lectures de tarot autonomes. Vous choisissez une disposition, saisissez une question et tirez des cartes à partir d’un anneau rotatif. L’IA interprète chaque carte en fonction de sa position, et vous pouvez consulter à nouveau vos lectures dans un journal.",
+    "ar": "بولاريس تاروت هو تطبيق ويب لجلسات قراءة التاروت الذاتية. تختار نمط الانتشار، وتُدخل سؤالك، ثم تسحب البطاقات من حلقة دوّارة. يفسّر الذكاء الاصطناعي كل بطاقة بناءً على موقعها، ويمكنك العودة إلى قراءاتك السابقة في دفتر ملاحظات."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-25",
+  "addedAt": "2026-12-25",
+  "featured": false
+}
