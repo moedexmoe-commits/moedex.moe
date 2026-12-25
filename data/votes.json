@@ -18,5 +18,9 @@
   "animekai": {
     "up": 0,
     "down": 1
+  },
+  "anime-sama": {
+    "up": 0,
+    "down": 1
   }
 }
