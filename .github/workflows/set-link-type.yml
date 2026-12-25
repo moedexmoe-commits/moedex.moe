@@ -1,0 +1,51 @@
+name: Set site link type
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: 'Site slug (file name in data/sites, without .json)'
+        required: true
+        type: string
+      link_type:
+        description: 'Outbound link type (dofollow and sponsored are paid)'
+        required: true
+        type: choice
+        options:
+          - nofollow
+          - dofollow
+          - sponsored
+
+permissions:
+  contents: write
+
+jobs:
+  set-link-type:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Set link type
+        run: node scripts/set-link-type.mjs
+        env:
+          DATA_DIR: data
+          SLUG: ${{ inputs.slug }}
+          LINK_TYPE: ${{ inputs.link_type }}
+      - name: Validate data
+        run: node scripts/validate-data.mjs
+        env:
+          DATA_DIR: data
+      - name: Commit and push
+        run: |
+          git config user.name 'Moedex'
+          git config user.email 'moedexmoe-commits@users.noreply.github.com'
+          git add data/sites
+          if git diff --cached --quiet; then
+            echo 'No data changes.'
+            exit 0
+          fi
+          git commit -m "chore: set linkType ${{ inputs.link_type }} for ${{ inputs.slug }}"
+          git push

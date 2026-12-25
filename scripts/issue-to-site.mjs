@@ -42,9 +42,9 @@ const tags = field('Tags')
 const languages = field('Languages')
   .split(',').map((l) => l.trim().toLowerCase()).filter((l) => /^[a-z]{2}(-[a-z]{2})?$/.test(l)).slice(0, 8);
 const region = field('Region').match(/^([a-z-]+)/i)?.[1]?.toLowerCase() ?? '';
-// Optional admin field: "Link type: sponsored" or "dofollow" (default is dofollow).
-const linkTypeField = field('Link type') || field('Link');
-const linkType = /^sponsored$/i.test(linkTypeField) ? 'sponsored' : 'dofollow';
+// Optional admin field: "Link type: dofollow" or "sponsored" (both are paid). Default is nofollow.
+const linkTypeField = (field('Link type') || field('Link')).toLowerCase();
+const linkType = linkTypeField === 'sponsored' ? 'sponsored' : linkTypeField === 'dofollow' ? 'dofollow' : 'nofollow';
 const descEn = section('Description');
 const descFr = section('Description \\(fr\\)');
 const descAr = section('Description \\(ar\\)');
