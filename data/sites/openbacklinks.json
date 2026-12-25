@@ -1,0 +1,26 @@
+{
+  "slug": "openbacklinks",
+  "name": "OpenBacklinks",
+  "url": "https://openbacklinks.org/",
+  "category": "tools",
+  "rank": 10,
+  "tags": [
+    "freemium",
+    "account-required"
+  ],
+  "blurb": "OpenBacklinks is an open SEO marketplace for backlinks. Site owners sell sponsored posts, guest posts and link placements directly to buyers, with no middleman. Buyers filter real sites by niche, country, domain rating, traffic and price, and payment stays in escrow until the link is live. Sellers keep 100% of the price, free link swaps are available, and a large SEO wiki explains link building in plain words.",
+  "blurbI18n": {
+    "fr": "OpenBacklinks est une place de marché SEO ouverte pour les backlinks. Les propriétaires de sites vendent des articles sponsorisés, des articles invités et des liens directement aux acheteurs, sans intermédiaire. Les acheteurs filtrent de vrais sites par niche, pays, note de domaine, trafic et prix, et le paiement reste sous séquestre jusqu'à la mise en ligne du lien. Les vendeurs gardent 100 % du prix, les échanges de liens sont gratuits et un grand wiki SEO explique le référencement simplement.",
+    "ar": "OpenBacklinks هي سوق SEO مفتوحة للباك لينكات (الروابط الخارجية). يبيع أصحاب المواقع المقالات المدفوعة والمقالات الضيفية والروابط مباشرة إلى المشترين دون وسيط. يصفّي المشترون المواقع الحقيقية حسب المجال والبلد وتقييم النطاق والزيارات والسعر، ويبقى الدفع محفوظًا حتى يصبح الرابط منشورًا. يحتفظ البائعون بكامل السعر، وتبادل الروابط مجاني، ويوجد ويكي SEO كبير يشرح بناء الروابط بكلمات بسيطة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-23",
+  "addedAt": "2026-12-23",
+  "featured": false,
+  "trusted": false
+}
