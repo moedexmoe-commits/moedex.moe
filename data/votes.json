@@ -22,5 +22,9 @@
   "anime-sama": {
     "up": 0,
     "down": 1
+  },
+  "anikoto": {
+    "up": 1,
+    "down": 0
   }
 }
