@@ -1,0 +1,26 @@
+{
+  "slug": "fandomgen",
+  "name": "FandomGen",
+  "url": "https://fandomgen.com/",
+  "category": "ai",
+  "rank": 6,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "FandomGen is a browser tool that helps fans create original characters and story ideas. Each text prompt returns three suggestions, and the free plan allows 30 pulls per hour without an account. Optional character portraits cost extra, and all content is kept safe for work.",
+  "blurbI18n": {
+    "fr": "FandomGen est un outil dans le navigateur qui aide les fans à créer des personnages originaux et des idées d’histoires. Chaque prompt renvoie trois suggestions, et l’offre gratuite permet 30 tirages par heure sans compte. Les portraits de personnages en option sont payants, et tout le contenu reste adapté à tous les publics.",
+    "ar": "FandomGen أداة تعمل في المتصفح تساعد المعجبين على ابتكار شخصيات أصلية وأفكار للقصص. يعيد كل أمر نصي ثلاثة اقتراحات، وتسمح الخطة المجانية بـ30 محاولة في الساعة دون حساب. رسوم إضافية اختيارية للصور الرمزية للشخصيات، وكل المحتوى مناسب لجميع الأعمار."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-27",
+  "addedAt": "2026-12-27",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

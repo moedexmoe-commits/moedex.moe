@@ -1,0 +1,26 @@
+{
+  "slug": "beatmytry",
+  "name": "BeatMyTry",
+  "url": "https://beatmytry.com/",
+  "category": "games",
+  "rank": 4,
+  "tags": [
+    "free"
+  ],
+  "blurb": "BeatMyTry is a free 3D snow sled racing game that runs in desktop and mobile browsers with no sign-up, download or ads. Each downhill run lasts about 20 seconds, and you can pull mid-air 360-degree spins. Share a challenge link, code or QR poster so friends race against your saved ghost replay in duels or relays of up to five players.",
+  "blurbI18n": {
+    "fr": "BeatMyTry est un jeu gratuit de luge sur neige en 3D qui fonctionne dans les navigateurs d’ordinateur et de mobile, sans inscription, téléchargement ni publicité. Chaque descente dure environ 20 secondes, et vous pouvez faire des rotations de 360 degrés en plein vol. Partagez un lien de défi, un code ou une affiche QR pour affronter votre fantôme enregistré en duel ou en relais jusqu’à cinq joueurs.",
+    "ar": "BeatMyTry لعبة مجانية لسباق الزلاجات على الثلج ثلاثية الأبعاد تعمل في متصفحات الحاسوب والهاتف دون تسجيل أو تنزيل أو إعلانات. تستغرق كل جولة انحدار نحو 20 ثانية، ويمكنك تنفيذ دورات كاملة بزاوية 360 درجة في الهواء. شارك رابط تحدٍ أو رمزًا أو ملصق QR ليتسابق الأصدقاء مع إعادة الشبح المحفوظة في مبارزات أو سباقات تتابعية حتى خمسة لاعبين."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-27",
+  "addedAt": "2026-12-27",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "magi-2-ai",
+  "name": "MAGI-2 AI",
+  "url": "https://magi-2-ai.org/",
+  "category": "ai",
+  "rank": 11,
+  "tags": [
+    "paid",
+    "account-required"
+  ],
+  "blurb": "MAGI-2 AI is a browser video generator that makes 4 to 30 second 1080p clips with dialogue, lip sync, ambient sound, effects and music in one take. It supports text-to-video, image-to-video with a first and optional last frame, and image references. Six aspect ratios are offered, and credit packs start at $9.99 for 90 credits.",
+  "blurbI18n": {
+    "fr": "MAGI-2 AI est un générateur vidéo dans le navigateur qui crée des clips 1080p de 4 à 30 secondes avec dialogues, synchronisation labiale, sons d’ambiance, effets et musique en une seule prise. Il prend en charge le texte-vers-vidéo, l’image-vers-vidéo avec une première et une dernière image facultative, et des images de référence. Six formats sont proposés, et les packs de crédits commencent à 9,99 $ pour 90 crédits.",
+    "ar": "MAGI-2 AI مولّد فيديو في المتصفح يصنع مقاطع بدقة 1080p مدتها من 4 إلى 30 ثانية مع حوار ومزامنة شفاه وأصوات محيطة ومؤثرات وموسيقى في لقطة واحدة. يدعم التحويل من النص إلى الفيديو ومن الصورة إلى الفيديو مع إطار أول وأخير اختياري وصور مرجعية. يوفر ست نسب أبعاد، وتبدأ حزم الرصيد من 9.99 دولارًا مقابل 90 رصيدًا."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-27",
+  "addedAt": "2026-12-27",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

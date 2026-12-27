@@ -1,0 +1,26 @@
+{
+  "slug": "text-match-cut",
+  "name": "Text Match Cut",
+  "url": "https://text-match-cut.org/",
+  "category": "tools",
+  "rank": 12,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Text Match Cut is a browser tool that makes newspaper, article or magazine text match cut videos in about 30 seconds. The free plan exports 1080p 30fps MP4 files with no watermark and no sign-up, with built-in sound effects and local rendering. Pro plans add 4K 60fps, transparent WebM and multi-word scripts.",
+  "blurbI18n": {
+    "fr": "Text Match Cut est un outil dans le navigateur qui crée en 30 secondes environ des vidéos de match cut avec des textes de journal, d’article ou de magazine. L’offre gratuite exporte des fichiers MP4 1080p à 30 images par seconde sans filigrane et sans inscription, avec des effets sonores intégrés et un rendu local. Les offres Pro ajoutent la 4K 60fps, le WebM transparent et les scripts à plusieurs mots.",
+    "ar": "Text Match Cut أداة في المتصفح تصنع مقاطع فيديو بنمط قصّ النص من الصحف والمجلات في نحو 30 ثانية. تصدّر الخطة المجانية ملفات MP4 بدقة 1080p و30 إطارًا في الثانية بلا علامة مائية وبلا تسجيل، مع مؤثرات صوتية مدمجة ومعالجة محلية. تضيف الخطة المدفوعة دقة 4K بمعدل 60 إطارًا وWebM شفافًا ونصوصًا متعددة الكلمات."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-27",
+  "addedAt": "2026-12-27",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

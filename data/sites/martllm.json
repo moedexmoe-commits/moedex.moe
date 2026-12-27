@@ -1,0 +1,26 @@
+{
+  "slug": "martllm",
+  "name": "MartLLM",
+  "url": "https://martllm.com/",
+  "category": "ai",
+  "rank": 9,
+  "tags": [
+    "paid"
+  ],
+  "blurb": "MartLLM gives one API key and one prepaid balance for image, video, chat, music and speech models. The endpoint works with OpenAI- and Anthropic-style requests. Each model page shows the live seller price, and a request can set a max cost cap. Failed jobs are not billed, and credit does not expire.",
+  "blurbI18n": {
+    "fr": "MartLLM fournit une seule clé API et un solde prépayé pour des modèles d’image, de vidéo, de chat, de musique et de parole. Le point d’accès accepte les requêtes de style OpenAI et Anthropic. Chaque page de modèle affiche le prix en direct du vendeur, et une requête peut fixer un plafond de coût. Les tâches échouées ne sont pas facturées et le crédit n’expire pas.",
+    "ar": "يمنح MartLLM مفتاح API واحدًا ورصيدًا مسبق الدفع لنماذج الصور والفيديو والدردشة والموسيقى والكلام. تعمل نقطة النهاية مع طلبات بأسلوب OpenAI وAnthropic. تعرض كل صفحة نموذج سعر البائع المباشر، ويمكن للطلب تحديد سقف للتكلفة. لا تُحتسب رسوم على المهام الفاشلة، ولا تنتهي صلاحية الرصيد."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-27",
+  "addedAt": "2026-12-27",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

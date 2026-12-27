@@ -1,0 +1,26 @@
+{
+  "slug": "nano-banana-3",
+  "name": "Nano Banana 3",
+  "url": "https://nanobanana3-ai.org/",
+  "category": "ai",
+  "rank": 8,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Nano Banana 3 is a browser-based AI image generator and photo editor. It makes artwork or marketing visuals from text prompts in Auto or 14 aspect ratios, up to four images at once. It edits uploaded JPEG, PNG or WebP photos with plain-text instructions and exports transparent PNGs and split layers.",
+  "blurbI18n": {
+    "fr": "Nano Banana 3 est un générateur d’images IA et un éditeur photo dans le navigateur. Il crée des illustrations ou des visuels marketing à partir de prompts textuels, en mode Auto ou dans 14 formats, jusqu’à quatre images à la fois. Il modifie les photos JPEG, PNG ou WebP importées par instructions en texte simple et exporte des PNG transparents et des calques séparés.",
+    "ar": "Nano Banana 3 مولّد صور بالذكاء الاصطناعي ومحرر صور يعمل في المتصفح. ينشئ أعمالًا فنية أو مواد تسويقية من أوامر نصية في الوضع التلقائي أو 14 نسبة أبعاد، بما يصل إلى أربع صور في وقت واحد. يحرر صور JPEG وPNG وWebP المرفوعة بتعليمات نصية بسيطة ويصدّر ملفات PNG شفافة وطبقات منفصلة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-27",
+  "addedAt": "2026-12-27",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

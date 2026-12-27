@@ -1,0 +1,27 @@
+{
+  "slug": "scientific-figure",
+  "name": "Scientific Figure",
+  "url": "https://scientificfigure.com/",
+  "category": "ai",
+  "rank": 10,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Scientific Figure turns a text prompt, hand sketch, abstract or PDF into a publication-ready scientific illustration, graphical abstract, pathway diagram or poster. It says this takes under a minute, keeps labels and arrows editable, and exports PNG, JPG, layered SVG and editable PPTX up to 8K. New users start with 100 free credits.",
+  "blurbI18n": {
+    "fr": "Scientific Figure transforme un prompt, un croquis, un résumé ou un PDF en illustration scientifique, résumé graphique, schéma de voie ou poster prêt à publier. Le site indique que cela prend moins d’une minute, que les libellés et les flèches restent modifiables et que l’export se fait en PNG, JPG, SVG à calques et PPTX modifiable jusqu’à 8K. Les nouveaux utilisateurs commencent avec 100 crédits gratuits.",
+    "ar": "يحوّل Scientific Figure الأمر النصي أو الرسم اليدوي أو الملخص أو ملف PDF إلى رسم توضيحي علمي أو ملخص رسومي أو مخطط مسار أو ملصق جاهز للنشر. يذكر الموقع أن ذلك يستغرق أقل من دقيقة، مع بقاء العناوين والأسهم قابلة للتعديل، ويصدّر PNG وJPG وSVG بطبقات وPPTX قابل للتعديل حتى دقة 8K. يبدأ المستخدمون الجدد بـ100 رصيد مجاني."
+  },
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-27",
+  "addedAt": "2026-12-27",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

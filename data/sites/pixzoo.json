@@ -1,0 +1,28 @@
+{
+  "slug": "pixzoo",
+  "name": "PixZoo",
+  "url": "https://pixzoo.ai/en/",
+  "category": "ai",
+  "rank": 12,
+  "tags": [
+    "freemium",
+    "account-required"
+  ],
+  "blurb": "PixZoo is an AI workspace for images and videos. You can create visuals from text prompts or reference photos, edit reference images, use ready templates and arrange results on a canvas. The site shows the credit cost before each task starts, and it offers English and Chinese.",
+  "blurbI18n": {
+    "fr": "PixZoo est un espace de travail IA pour les images et les vidéos. Vous pouvez créer des visuels à partir de prompts ou de photos de référence, modifier des images de référence, utiliser des modèles prêts et organiser les résultats sur un canevas. Le site affiche le coût en crédits avant le début de chaque tâche, et il propose l’anglais et le chinois.",
+    "ar": "PixZoo مساحة عمل بالذكاء الاصطناعي للصور والفيديو. يمكنك إنشاء أعمال بصرية من الأوامر النصية أو الصور المرجعية، وتحرير الصور المرجعية، واستخدام قوالب جاهزة، وتنظيم النتائج على لوحة رسم. يعرض الموقع تكلفة الرصيد قبل بدء كل مهمة، وهو متاح بالإنجليزية والصينية."
+  },
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-27",
+  "addedAt": "2026-12-27",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "airpchat",
+  "name": "AIRPChat",
+  "url": "https://airpchat.app/",
+  "category": "ai",
+  "rank": 7,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "AIRPChat is an English AI roleplay chat site for adults aged 18 and over. Guests can send up to 24 messages without an account, and signed-in users get 60 messages a day. The site offers 20 original characters, custom characters, SillyTavern card import and an optional paid plan.",
+  "blurbI18n": {
+    "fr": "AIRPChat est un site anglophone de chat de jeu de rôle par IA réservé aux adultes de 18 ans et plus. Les invités peuvent envoyer jusqu’à 24 messages sans compte, et les utilisateurs connectés ont droit à 60 messages par jour. Le site propose 20 personnages originaux, des personnages personnalisés, l’importation de cartes SillyTavern et une offre payante facultative.",
+    "ar": "AIRPChat موقع إنجليزي للدردشة وتمثيل الأدوار بالذكاء الاصطناعي للبالغين من عمر 18 عامًا فما فوق. يمكن للضيوف إرسال حتى 24 رسالة دون حساب، وللمستخدمين المسجلين 60 رسالة يوميًا. يقدم الموقع 20 شخصية أصلية وشخصيات مخصصة واستيراد بطاقات SillyTavern وخطة مدفوعة اختيارية."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": true,
+  "status": "up",
+  "checkedAt": "2026-12-27",
+  "addedAt": "2026-12-27",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

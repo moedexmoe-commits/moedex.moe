@@ -1,0 +1,26 @@
+{
+  "slug": "vale-free-drive-guide",
+  "name": "Vale Free Drive Guide",
+  "url": "https://valefreedrivegame.org/",
+  "category": "guides",
+  "rank": 13,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Vale Free Drive Guide is an independent English fan guide to Morax_hub’s browser driving game. It explains how to start a car, shows keyboard and touchscreen layouts, lists all three cars and four routes, and helps test WebGL 2 support and compare frame rates. It works without signing in.",
+  "blurbI18n": {
+    "fr": "Vale Free Drive Guide est un guide de fan indépendant en anglais consacré au jeu de conduite dans le navigateur de Morax_hub. Il explique comment démarrer une voiture, montre les commandes au clavier et à l’écran tactile, liste les trois voitures et les quatre itinéraires, et aide à tester la prise en charge de WebGL 2 et à comparer les images par seconde. Il fonctionne sans inscription.",
+    "ar": "Vale Free Drive Guide دليل معجبين إنجليزي مستقل مخصص للعبة القيادة في المتصفح من Morax_hub. يشرح كيفية تشغيل السيارة، ويعرض ترتيبات لوحة المفاتيح وشاشة اللمس، ويذكر السيارات الثلاث والمسارات الأربعة، ويساعد على اختبار دعم WebGL 2 ومقارنة معدل الإطارات. يعمل دون تسجيل الدخول."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-27",
+  "addedAt": "2026-12-27",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

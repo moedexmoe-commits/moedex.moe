@@ -1,0 +1,26 @@
+{
+  "slug": "brokenlinkchecker",
+  "name": "BrokenLinkChecker.app",
+  "url": "https://brokenlinkchecker.app/",
+  "category": "tools",
+  "rank": 13,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "BrokenLinkChecker.app is a free browser tool that finds broken internal links, outbound links, broken images and redirect chains. It separates real 404 errors from 403 or 429 bot-protection blocks. Paste a public URL or XML sitemap, get results without sign-up and export them to CSV. A free WordPress plugin scans up to 1,500 links locally.",
+  "blurbI18n": {
+    "fr": "BrokenLinkChecker.app est un outil gratuit dans le navigateur qui repère les liens internes cassés, les liens sortants, les images cassées et les chaînes de redirection. Il distingue les vraies erreurs 404 des blocages anti-robots 403 ou 429. Collez une URL publique ou un sitemap XML, obtenez les résultats sans inscription et exportez-les en CSV. Un plugin WordPress gratuit analyse jusqu’à 1 500 liens en local.",
+    "ar": "BrokenLinkChecker.app أداة مجانية في المتصفح تكشف الروابط الداخلية المعطلة والروابط الخارجية والصور المعطلة وسلاسل إعادة التوجيه. تميّز أخطاء 404 الحقيقية عن حجب الحماية من الروبوتات 403 أو 429. الصق رابطًا عامًا أو خريطة موقع XML واحصل على النتائج دون تسجيل وصدّرها بصيغة CSV. وتفحص إضافة WordPress المجانية ما يصل إلى 1500 رابط محليًا."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-27",
+  "addedAt": "2026-12-27",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

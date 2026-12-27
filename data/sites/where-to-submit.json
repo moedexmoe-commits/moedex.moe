@@ -1,0 +1,26 @@
+{
+  "slug": "where-to-submit",
+  "name": "Where To Submit",
+  "url": "https://wheretosubmit.org/",
+  "category": "tools",
+  "rank": 11,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Where To Submit is a hand-checked directory of more than 2,000 launch platforms, backlink sites and blog comment pages. Each entry shows domain rating, monthly traffic, pricing and form type. Dead sites are removed by hand. An MCP server and open-source skills help agents fill in submission forms in your own browser.",
+  "blurbI18n": {
+    "fr": "Where To Submit est un annuaire vérifié à la main de plus de 2 000 plateformes de lancement, sites de backlinks et pages de commentaires de blogs. Chaque fiche indique la note de domaine, le trafic mensuel, le prix et le type de formulaire. Les sites morts sont retirés manuellement. Un serveur MCP et des compétences open source aident des agents à remplir les formulaires dans votre navigateur.",
+    "ar": "Where To Submit دليل مُراجع يدويًا يضم أكثر من 2000 منصة إطلاق وموقع روابط خارجية وصفحات تعليقات مدونات. تعرض كل قائمة تقييم النطاق والزيارات الشهرية والسعر ونوع النموذج. تُحذف المواقع الميتة يدويًا. ويساعد خادم MCP ومهارات مفتوحة المصدر الوكلاء على ملء نماذج الإرسال في متصفحك الخاص."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-27",
+  "addedAt": "2026-12-27",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}
