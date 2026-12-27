@@ -6,6 +6,14 @@
 4. Run `node scripts/validate-data.mjs` locally (or let `validate.yml` run).
 5. Set `linkType` to `"nofollow"` (normal link, default), `"dofollow"` (paid link) or `"sponsored"` (paid link).
 
+Moderators set the link type of an issue with labels:
+
+- Add the label `dofollow` or `sponsored` for a paid link.
+- Add the label `nofollow` for a normal link (default).
+- No label means `nofollow`.
+- Add the link type label before `approved`.
+- To change a published site, use the "Set site link type" workflow.
+
 Example entry:
 
 ```json

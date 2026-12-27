@@ -11,7 +11,12 @@ permissions:
 
 jobs:
   draft:
-    if: github.event.label.name == 'approved' && contains(github.event.issue.labels.*.name, 'add')
+    if: >-
+      contains(github.event.issue.labels.*.name, 'add') && (
+        github.event.label.name == 'approved' ||
+        (contains(github.event.issue.labels.*.name, 'approved') &&
+         contains(fromJSON('["nofollow","dofollow","sponsored"]'), github.event.label.name))
+      )
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -23,6 +28,7 @@ jobs:
           DATA_DIR: data
           ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_LABELS: ${{ join(github.event.issue.labels.*.name, ',') }}
       - name: Validate data
         run: node scripts/validate-data.mjs
         env:
@@ -36,15 +42,16 @@ jobs:
             echo 'No data changes.'
             exit 0
           fi
-          git commit -m "feat: add site from issue #${{ github.event.issue.number }}"
+          git commit -m "feat: site from issue #${{ github.event.issue.number }}"
           git push
       - name: Close issue
+        if: github.event.label.name == 'approved'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: gh issue close "$ISSUE_NUMBER" --comment "Published after validation."
       - name: Fetch site icons
-        if: success()
+        if: github.event.label.name == 'approved' && success()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run fetch-icons.yml --ref main

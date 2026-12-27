@@ -42,9 +42,17 @@ const tags = field('Tags')
 const languages = field('Languages')
   .split(',').map((l) => l.trim().toLowerCase()).filter((l) => /^[a-z]{2}(-[a-z]{2})?$/.test(l)).slice(0, 8);
 const region = field('Region').match(/^([a-z-]+)/i)?.[1]?.toLowerCase() ?? '';
-// Optional admin field: "Link type: dofollow" or "sponsored" (both are paid). Default is nofollow.
+// Link type: an issue label wins (sponsored > dofollow > nofollow).
+// The body field "Link type: ..." is the fallback. Default is nofollow.
+// dofollow and sponsored are paid link types.
+const labels = (process.env.ISSUE_LABELS ?? '').split(',').map((l) => l.trim().toLowerCase());
 const linkTypeField = (field('Link type') || field('Link')).toLowerCase();
-const linkType = linkTypeField === 'sponsored' ? 'sponsored' : linkTypeField === 'dofollow' ? 'dofollow' : 'nofollow';
+const linkType = labels.includes('sponsored') ? 'sponsored'
+  : labels.includes('dofollow') ? 'dofollow'
+  : labels.includes('nofollow') ? 'nofollow'
+  : linkTypeField === 'sponsored' ? 'sponsored'
+  : linkTypeField === 'dofollow' ? 'dofollow'
+  : 'nofollow';
 const descEn = section('Description');
 const descFr = section('Description \\(fr\\)');
 const descAr = section('Description \\(ar\\)');
@@ -56,7 +64,16 @@ if (!cats.some((c) => c.slug === category)) throw new Error(`Unknown category: $
 await mkdir(DIR, { recursive: true });
 const files = (await readdir(DIR)).filter((f) => f.endsWith('.json'));
 if (files.includes(`${slug}.json`)) {
-  console.log(`Site ${slug} already exists — nothing to do.`);
+  // Site already exists: only update its link type when the issue changed it.
+  const file = path.join(DIR, `${slug}.json`);
+  const site = JSON.parse(await readFile(file, 'utf8'));
+  if (site.linkType === linkType) {
+    console.log(`Site ${slug} already exists — nothing to do.`);
+    process.exit(0);
+  }
+  site.linkType = linkType;
+  await writeFile(file, JSON.stringify(site, null, 2) + '\n');
+  console.log(`Site ${slug} already exists — linkType set to ${linkType}`);
   process.exit(0);
 }
 
