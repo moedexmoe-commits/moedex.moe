@@ -1,0 +1,33 @@
+{
+  "slug": "watched",
+  "name": "Watched",
+  "url": "https://watchedearth.org/",
+  "category": "tools",
+  "rank": 18,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Watched is a free interactive globe for exploring recent satellite passes. Search for a city or place a pin to see estimated orbits over the last seven days. Where public imagery is available, compare the paths with optical or radar images of that area.",
+  "blurbI18n": {
+    "fr": "Watched est un globe interactif gratuit permettant d’explorer les passages récents de satellites. Recherchez une ville ou placez un repère pour visualiser les orbites estimées au cours des sept derniers jours. Lorsque des images publiques sont disponibles, comparez les trajectoires avec des images optiques ou radar de la zone concernée.",
+    "ar": "واشيد هو كرة أرضية تفاعلية مجانية لاستكشاف مرور الأقمار الصناعية الأخيرة. ابحث عن مدينة أو ضع دبوسًا لرؤية المدارات التقديرية خلال الأيام السبعة الماضية. حيث تتوفر الصور العامة، قارن المسارات بالصور البصرية أو الرادارية لتلك المنطقة."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "tr",
+    "id",
+    "ar"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "wordcraft-online",
+  "name": "WordCraft Online",
+  "url": "https://wordcraftai.ai/",
+  "category": "tools",
+  "rank": 19,
+  "tags": [
+    "free"
+  ],
+  "blurb": "WordCraft Online is a free browser-based editor for Word documents. You can start with a blank page or open a DOCX file from your device. The tool allows you to apply heading styles, insert tables, and check page breaks. Finally, you can save the file or export it as a PDF.",
+  "blurbI18n": {
+    "fr": "WordCraft Online est un éditeur gratuit basé sur le navigateur pour les documents Word. Vous pouvez commencer par une page vierge ou ouvrir un fichier DOCX depuis votre appareil. L'outil vous permet d'appliquer des styles d'en-tête, d'insérer des tableaux et de vérifier les sauts de page. Enfin, vous pouvez enregistrer le fichier ou l'exporter au format PDF.",
+    "ar": "ووردكرافت أونلاين هو محرر مجاني يعمل عبر المتصفح لملفات وورد. يمكنك البدء بصفحة فارغة أو فتح ملف DOCX من جهازك. يتيح لك هذا الأداة تطبيق أنماط العناوين، وإدراج الجداول، والتحقق من فواصل الصفحات. أخيرًا، يمكنك حفظ الملف أو تصديره بصيغة PDF."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

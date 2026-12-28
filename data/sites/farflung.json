@@ -1,0 +1,33 @@
+{
+  "slug": "farflung",
+  "name": "Farflung",
+  "url": "https://farflung.me/",
+  "category": "games",
+  "rank": 8,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Farflung is a daily geography game where you read five clues and pin one country per clue on a world map. A popular correct answer raises your balloon by 100 metres, while an unusual one can earn up to 400 metres.",
+  "blurbI18n": {
+    "fr": "Farflung est un jeu de géographie quotidien où vous lisez cinq indices et placez un drapeau sur un pays par indice sur une carte du monde. Une bonne réponse populaire fait monter votre ballon de 100 mètres, tandis qu’une réponse inhabituelle peut vous rapporter jusqu’à 400 mètres.",
+    "ar": "فارفلانغ هي لعبة جغرافية يومية، حيث تقرأ خمس تلميحات وتضع دبوساً على خريطة العالم لكل تلميح، لاختيار دولة واحدة. الإجابة الصحيحة الشائعة ترفع بالونك بمقدار 100 متر، بينما يمكن للإجابة غير الشائعة أن تمنحك حتى 400 متر."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "id",
+    "ar",
+    "ja",
+    "ko"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

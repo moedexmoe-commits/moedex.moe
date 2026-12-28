@@ -1,0 +1,26 @@
+{
+  "slug": "nanobananagen",
+  "name": "NanoBananaGen",
+  "url": "https://nanobananagen.com/",
+  "category": "ai",
+  "rank": 14,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "NanoBananaGen creates images from text prompts or reference photos. You can modify specific objects, remove backgrounds, or split images into transparent PNG layers for use in design apps.",
+  "blurbI18n": {
+    "fr": "NanoBananaGen génère des images à partir de prompts textuels ou de photos de référence. Vous pouvez modifier des objets spécifiques, supprimer les arrière-plans ou découper les images en calques PNG transparents pour une utilisation dans des applications de conception.",
+    "ar": "ينشئ NanoBananaGen الصور من الأوامر النصية أو الصور المرجعية. يمكنك تعديل عناصر محددة، أو إزالة الخلفيات، أو تقسيم الصور إلى طبقات PNG شفافة لاستخدامها في تطبيقات التصميم."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "eyebrow-salon-simulator",
+  "name": "Eyebrow Salon Simulator",
+  "url": "https://eyebrowsalon.org/",
+  "category": "games",
+  "rank": 6,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This 3D salon game lets you shape a client’s eyebrows and get scored on your work. You can zoom in to snip long hairs, brush the rest into place, or use a strip of wax. Finally, a mirror lets you compare the client’s new look with their original appearance.",
+  "blurbI18n": {
+    "fr": "Ce jeu de salon en 3D vous permet de façonner les sourcils d’une cliente et d’être noté sur votre travail. Vous pouvez zoomer pour couper les poils longs, brosser le reste pour les mettre en place, ou utiliser une bande de cire. Enfin, un miroir vous permet de comparer le nouveau look de la cliente à son apparence d’origine.",
+    "ar": "تتيح لك هذه اللعبة ثلاثية الأبعاد لصالونات التجميل تشكيل حاجبي عميلتك والحصول على تقييم لأدائك. يمكنك التكبير لقص الشعيرات الطويلة، أو تمشيط البقية لتثبيتها في مكانها، أو استخدام شريط من الشمع. وفي النهاية، يتيح لك المرآة مقارنة المظهر الجديد للعميلة بمظهرها الأصلي."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr",
+    "tr",
+    "ja",
+    "ko",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

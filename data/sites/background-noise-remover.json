@@ -1,0 +1,26 @@
+{
+  "slug": "background-noise-remover",
+  "name": "Background Noise Remover",
+  "url": "https://backgroundnoiseremover.net/",
+  "category": "tools",
+  "rank": 14,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Background Noise Remover cleans up noisy audio and video in your browser. It reduces fan, hum, hiss, wind, and traffic sounds behind spoken voice in MP3, WAV, FLAC, M4A, AAC, OGG, MP4, MOV, and WebM files. You can preview the first 30 seconds for free without signing up, compare Full and Gentle settings, and keep your video on your device while only the audio track uploads for cleaning.",
+  "blurbI18n": {
+    "fr": "Background Noise Remover nettoie les fichiers audio et vidéo bruités directement dans votre navigateur. Il atténue les bruits de ventilateur, les bourdonnements, les sifflements, le vent et les bruits de circulation qui se superposent à la voix parlée dans les fichiers MP3, WAV, FLAC, M4A, AAC, OGG, MP4, MOV et WebM. Vous pouvez prévisualiser gratuitement les 30 premières secondes sans créer de compte, comparer les réglages « Complet » et « Doux », et conserver votre vidéo sur votre appareil, seules les pistes audio étant téléversées pour le nettoyage.",
+    "ar": "يقوم أداة إزالة الضوضاء الخلفية بتنظيف الصوت والفيديو المليء بالضوضاء مباشرةً في متصفحك. فهو يقلل من أصوات المراوح، والطنين، والفرقعة، والرياح، والمركبات التي تختلط مع الصوت المنطوق في ملفات MP3 وWAV وFLAC وM4A وAAC وOGG وMP4 وMOV وWebM. يمكنك معاينة أول 30 ثانية مجانًا دون الحاجة إلى تسجيل الدخول، ومقارنة الإعدادات الكاملة واللطيفة، مع بقاء الفيديو على جهازك بينما يتم رفع المسار الصوتي فقط لتنظيفه."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

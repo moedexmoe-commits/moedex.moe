@@ -1,0 +1,33 @@
+{
+  "slug": "textonphoto-org",
+  "name": "TextOnPhoto.org",
+  "url": "https://textonphoto.org/",
+  "category": "tools",
+  "rank": 17,
+  "tags": [
+    "free"
+  ],
+  "blurb": "TextOnPhoto.org is a free browser editor for adding captions to images. You can paste a screenshot or open a photo, then choose from 24 text presets. Adjust the outline and alignment as needed. The tool exports files in PNG, JPG, or WebP format at the original pixel dimensions.",
+  "blurbI18n": {
+    "fr": "TextOnPhoto.org est un éditeur de navigateur gratuit permettant d’ajouter des légendes aux images. Vous pouvez coller une capture d’écran ou ouvrir une photo, puis choisir parmi 24 préréglages de texte. Ajustez le contour et l’alignement selon vos besoins. L’outil exporte les fichiers au format PNG, JPG ou WebP, en conservant les dimensions pixel d’origine.",
+    "ar": "TextOnPhoto.org هو محرر مجاني عبر المتصفح لإضافة نصوص إلى الصور. يمكنك لصق لقطة شاشة أو فتح صورة، ثم الاختيار من بين 24 إعدادًا نصيًا جاهزًا. اضبط الحدود والمحاذاة حسب الحاجة. يقوم الأداة بتصدير الملفات بصيغ PNG أو JPG أو WebP بأبعاد البكسل الأصلية."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ja",
+    "ko",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

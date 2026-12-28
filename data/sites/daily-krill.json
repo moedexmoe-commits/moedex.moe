@@ -1,0 +1,26 @@
+{
+  "slug": "daily-krill",
+  "name": "Daily Krill",
+  "url": "https://krillionanswers.app/",
+  "category": "guides",
+  "rank": 14,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Daily Krill is an independent guide for the daily Krillion quiz. Choose a prompt to view a first-letter clue, uncover a letter pattern, or reveal an answer. Past rounds are organized by date, and accepted answers are grouped by rarity.",
+  "blurbI18n": {
+    "fr": "Daily Krill est un guide indépendant pour le quiz quotidien Krillion. Choisissez une consigne pour afficher un indice de première lettre, découvrir un motif de lettres ou révéler une réponse. Les manches passées sont organisées par date, et les réponses acceptées sont regroupées par rareté.",
+    "ar": "كريل اليومي هو دليل مستقل لاختبار كريليون اليومي. اختر موقفاً لعرض تلميح بالحرف الأول، أو كشف نمط الحروف، أو إظهار الإجابة. تُنظَّم الجولات السابقة حسب التاريخ، وتُجمَّع الإجابات المقبولة حسب الندرة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

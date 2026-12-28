@@ -1,0 +1,33 @@
+{
+  "slug": "puffer-party",
+  "name": "Puffer Party",
+  "url": "https://pufferparty.app/",
+  "category": "games",
+  "rank": 9,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Puffer Party is a browser word game. When a category appears, players have 30 seconds to name as many matching things as they can. Unusual answers score more, and players who give the same answer split its points.",
+  "blurbI18n": {
+    "fr": "Puffer Party est un jeu de mots en navigateur. Lorsqu'une catégorie apparaît, les joueurs disposent de 30 secondes pour citer le plus grand nombre d'éléments correspondant à cette catégorie. Les réponses inhabituelles rapportent plus de points, et les joueurs qui proposent la même réponse se partagent les points associés.",
+    "ar": "لعبة \"بافلر بارتي\" هي لعبة كلمات تُلعب عبر المتصفح. عند ظهور فئة معينة، يتعين على اللاعبين تسمية أكبر عدد ممكن من الأشياء المطابقة لها خلال 30 ثانية. تحصل الإجابات غير الشائعة على نقاط أكثر، بينما يتم تقسيم نقاط الإجابة بين اللاعبين الذين يقدمون نفس الإجابة."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "tr",
+    "id",
+    "ar"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

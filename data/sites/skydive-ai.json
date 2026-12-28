@@ -1,0 +1,33 @@
+{
+  "slug": "skydive-ai",
+  "name": "Skydive AI",
+  "url": "https://skydiveai.app/",
+  "category": "ai",
+  "rank": 13,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Skydive AI offers a web workspace for chat, images, and video, plus an optional desktop assistant. A free practice canvas lets you edit a poster by typing a command. The desktop app for macOS, Windows, and Linux guides you through tasks in a window you select.",
+  "blurbI18n": {
+    "fr": "Skydive AI propose un espace de travail web pour le chat, les images et la vidéo, ainsi qu’un assistant de bureau facultatif. Un canevas de pratique gratuit permet de modifier une affiche en saisissant une commande. L’application de bureau pour macOS, Windows et Linux vous guide dans la réalisation de tâches dans une fenêtre que vous sélectionnez.",
+    "ar": "تقدم Skydive AI مساحة عمل ويب للمحادثة والصور والفيديو، بالإضافة إلى مساعد سطح مكتب اختياري. يتيح لك لوحة تجريبية مجانية تعديل ملصق عن طريق كتابة أمر. يوجهك تطبيق سطح المكتب، المتاح لأنظمة macOS وWindows وLinux، في إنجاز المهام داخل نافذة تختارها."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "tr",
+    "id",
+    "ar"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

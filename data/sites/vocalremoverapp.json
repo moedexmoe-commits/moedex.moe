@@ -1,0 +1,28 @@
+{
+  "slug": "vocalremoverapp",
+  "name": "VocalRemoverApp",
+  "url": "https://vocalremoverapp.com/",
+  "category": "music",
+  "rank": 5,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "This free, browser-based tool removes vocals from songs, creating separate acapella and instrumental MP3 files. It processes audio locally, so there is no upload, no account required, and no daily limit.",
+  "blurbI18n": {
+    "fr": "Cet outil gratuit, basé sur le navigateur, supprime les voix des chansons et crée des fichiers MP3 séparés en version a cappella et instrumentale. Le traitement audio est effectué localement, sans téléversement, sans compte requis et sans limite quotidienne.",
+    "ar": "هذا الأداة المجانية المعتمدة على المتصفح تُزيل الأصوات من الأغاني، مما يُنشئ ملفات MP3 منفصلة للأصوات (أكابيلا) والموسيقى فقط. تتم معالجة الصوت محليًا، لذا لا حاجة إلى رفع الملفات، ولا حساب، ولا يوجد حد يومي للاستخدام."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

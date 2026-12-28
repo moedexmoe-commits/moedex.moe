@@ -1,0 +1,33 @@
+{
+  "slug": "mood-church",
+  "name": "Mood Church",
+  "url": "https://moodchurch.com/",
+  "category": "tools",
+  "rank": 15,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Mood Church is a free browser tool for Christian prayer and reflection. You can choose a Catholic, Eastern Orthodox, Protestant, or Anglican setting. Each option offers different activities, such as lighting a virtual candle, reading a Bible passage, or following a prayer.",
+  "blurbI18n": {
+    "fr": "Mood Church est un outil de navigateur gratuit pour la prière et la réflexion chrétiennes. Vous pouvez choisir un contexte catholique, orthodoxe oriental, protestant ou anglican. Chaque option propose différentes activités, telles que l’allumage d’une bougie virtuelle, la lecture d’un passage biblique ou le suivi d’une prière.",
+    "ar": "كنيسة المزاج هي أداة متصفح مجانية للصلاة المسيحية والتأمل. يمكنك اختيار إعداد كاثوليكي أو أرثوذكسي شرقي أو بروتستانتي أو أنجليكاني. توفر كل خيار أنشطة مختلفة، مثل إشعال شمعة افتراضية، أو قراءة مقطع من الكتاب المقدس، أو اتباع صلاة."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ja",
+    "ko",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "dinkcircle",
+  "name": "DinkCircle",
+  "url": "https://dinkcircle.io/",
+  "category": "tools",
+  "rank": 20,
+  "tags": [
+    "free"
+  ],
+  "blurb": "DinkCircle plans pickleball doubles rotations for 4 to 24 players. Select courts and rounds to view partners, opponents, and rest breaks. Players can find their next court by name, while organizers can check how many games each person plays.",
+  "blurbI18n": {
+    "fr": "DinkCircle planifie les rotations de double en pickleball pour 4 à 24 joueurs. Sélectionnez les terrains et les manches pour visualiser les partenaires, les adversaires et les temps de repos. Les joueurs peuvent trouver leur prochain terrain par nom, tandis que les organisateurs peuvent vérifier le nombre de matchs joués par chaque personne.",
+    "ar": "تخطط DinkCircle لدورات تنس البكل بول الزوجي لعدد يتراوح بين 4 و24 لاعباً. اختر الملاعب والجولات لعرض الشركاء والخصوم وفترات الراحة. يمكن للاعبين تحديد ملعبهم التالي من خلال الاسم، بينما يمكن للمنظمين التحقق من عدد المباريات التي يلعبها كل شخص."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "id",
+    "ja",
+    "ko"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

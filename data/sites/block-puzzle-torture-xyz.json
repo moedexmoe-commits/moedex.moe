@@ -1,0 +1,34 @@
+{
+  "slug": "block-puzzle-torture-xyz",
+  "name": "Block Puzzle Torture (.xyz)",
+  "url": "https://puzzleblocktorture.xyz/",
+  "category": "games",
+  "rank": 7,
+  "tags": [
+    "free",
+    "official"
+  ],
+  "blurb": "Fit fixed shapes into a wooden tray. Utopia mode challenges you to save every block, while cutting mode adds scissors, cartoon blood, and sudden sounds. This independent browser game is inspired by Hyeomgyu’s Block Puzzle. It features four daily boards and illustrated solutions for the first 30 levels.",
+  "blurbI18n": {
+    "fr": "Insérez des formes fixes dans un plateau en bois. Le mode Utopia vous met au défi de sauver chaque bloc, tandis que le mode découpe ajoute des ciseaux, du sang de dessin animé et des sons soudains. Ce jeu de navigateur indépendant s’inspire de Block Puzzle de Hyeomgyu. Il propose quatre plateaux quotidiens et des solutions illustrées pour les 30 premiers niveaux.",
+    "ar": "ضع الأشكال الثابتة في صينية خشبية. يتحدىك وضع اليوتوبيا على حفظ كل قطعة، بينما يضيف وضع القص مقصات ودماء كرتونية وأصواتًا مفاجئة. هذه اللعبة المستقلة على المتصفح مستوحاة من لعبة Hyeomgyu Block Puzzle. تتميز بأربعة ألواح يومية وحلول مصوّرة لأول 30 مستوى."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "id",
+    "ar",
+    "ja"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

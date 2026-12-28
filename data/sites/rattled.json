@@ -1,0 +1,28 @@
+{
+  "slug": "rattled",
+  "name": "Rattled",
+  "url": "https://rattled.io/",
+  "category": "games",
+  "rank": 5,
+  "tags": [
+    "free",
+    "official"
+  ],
+  "blurb": "Rattled gives you 30 seconds to fill a category with words. Less obvious answers earn higher scores. When playing with friends in a room, players who type the same answer share its points.",
+  "blurbI18n": {
+    "fr": "Rattled vous donne 30 secondes pour remplir une catégorie avec des mots. Les réponses les moins évidentes rapportent un score plus élevé. Lors d'une partie en groupe, les joueurs qui saisissent la même réponse se partagent les points associés.",
+    "ar": "يمنحك Rattled 30 ثانية لملء فئة بكلمات. تحصل الإجابات الأقل وضوحاً على نقاط أعلى. عند اللعب مع الأصدقاء في غرفة واحدة، يتشارك اللاعبون الذين يكتبون نفس الإجابة نقاطها."
+  },
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

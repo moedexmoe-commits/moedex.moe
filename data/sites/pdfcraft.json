@@ -1,0 +1,31 @@
+{
+  "slug": "pdfcraft",
+  "name": "PdfCraft",
+  "url": "https://pdfcraftai.ai/",
+  "category": "tools",
+  "rank": 16,
+  "tags": [
+    "free"
+  ],
+  "blurb": "PdfCraft is a free PDF workspace for modern browsers. It lets you rearrange pages, combine multiple PDFs into one document, or extract specific pages into a separate file. You can edit and download files locally without creating an account.",
+  "blurbI18n": {
+    "fr": "PdfCraft est un espace de travail PDF gratuit pour les navigateurs modernes. Il vous permet de réorganiser les pages, de fusionner plusieurs PDF en un seul document ou d’extraire des pages spécifiques dans un fichier séparé. Vous pouvez modifier et télécharger les fichiers localement sans créer de compte.",
+    "ar": "PdfCraft هو مساحة عمل مجانية لملفات PDF مخصصة للمتصفحات الحديثة. يتيح لك إعادة ترتيب الصفحات، أو دمج عدة ملفات PDF في مستند واحد، أو استخراج صفحات محددة إلى ملف منفصل. يمكنك تحرير الملفات وتنزيلها محليًا دون الحاجة إلى إنشاء حساب."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2026-12-28",
+  "addedAt": "2026-12-28",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}
