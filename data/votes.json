@@ -30,5 +30,9 @@
   "aniverse": {
     "up": 1,
     "down": 0
+  },
+  "novelarchive": {
+    "up": 1,
+    "down": 0
   }
 }
