@@ -1,0 +1,26 @@
+{
+  "slug": "videoany",
+  "name": "VideoAny",
+  "url": "https://videoany.io/",
+  "category": "ai",
+  "rank": 28,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "VideoAny is an English-language AI video editor and generator. It accepts text, images, and video as inputs. The platform includes face swapping, lip sync, and optional 18+ NSFW features.",
+  "blurbI18n": {
+    "fr": "VideoAny est un éditeur et générateur de vidéos par IA en anglais. Il accepte du texte, des images et des vidéos en tant qu'entrées. La plateforme inclut le changement de visage, la synchronisation labiale et des fonctionnalités NSFW 18+ optionnelles.",
+    "ar": "فيديو أني هو محرر ومولّد فيديو بالذكاء الاصطناعي باللغة الإنجليزية. يقبل النصوص والصور ومقاطع الفيديو كمدخلات. يتضمن المنصة ميزات استبدال الوجوه ومزامنة الشفاه، بالإضافة إلى ميزات اختيارية غير لائقة (18+) غير مناسبة لجميع الأعمار."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": true,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

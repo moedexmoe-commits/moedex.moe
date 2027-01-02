@@ -1,0 +1,26 @@
+{
+  "slug": "muse-video-2",
+  "name": "Muse Video 2",
+  "url": "https://musevideo-2.net/",
+  "category": "ai",
+  "rank": 24,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "This English-language web tool creates short videos with audio from text or photos. Users can control the camera, dialogue, and sound timing. It offers six aspect ratios and allows saving clips of 4 to 30 seconds as MP4 files.",
+  "blurbI18n": {
+    "fr": "Cet outil web en anglais crée de courtes vidéos avec audio à partir de texte ou de photos. Les utilisateurs peuvent contrôler la caméra, le dialogue et la synchronisation sonore. Il propose six formats d’image et permet d’enregistrer des clips de 4 à 30 secondes au format MP4.",
+    "ar": "أداة ويب باللغة الإنجليزية لإنشاء مقاطع فيديو قصيرة مع صوت من النصوص أو الصور. يمكن للمستخدمين التحكم في الكاميرا والحوار وتوقيت الصوت. توفر الأداة ستة نسب أبعاد، وتتيح حفظ مقاطع مدتها من 4 إلى 30 ثانية بصيغة MP4."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

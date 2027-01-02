@@ -1,0 +1,27 @@
+{
+  "slug": "shuto-edenfall",
+  "name": "Shuto Edenfall",
+  "url": "https://shutoedenfall.net/",
+  "category": "guides",
+  "rank": 17,
+  "tags": [
+    "free",
+    "community"
+  ],
+  "blurb": "Play Token Gremlin’s browser driving game. This independent guide helps you practice your first drift, compare four race routes, and test WebGL 2 support.",
+  "blurbI18n": {
+    "fr": "Jouez au jeu de conduite Token Gremlin dans votre navigateur. Ce guide indépendant vous aide à pratiquer votre premier dérapage, à comparer quatre circuits de course et à tester la prise en charge de WebGL 2.",
+    "ar": "العب لعبة قيادة المتصفح \"توكن غرينملين\". يساعدك هذا الدليل المستقل على التدرب على أول انزلاق لك، ومقارنة مسارات سباقات أربعة، واختبار دعم WebGL 2."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "inkroom-prompts",
+  "name": "InkRoom Prompts",
+  "url": "https://inkroom.ai/en/tools/prompts",
+  "category": "ai",
+  "rank": 16,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This browser-based site offers a library of image prompt examples and reusable ideas for creators. You can browse and copy prompts for product photos, illustrations, and design concepts without needing an account. This prompt library is separate from InkRoom’s credit-based image generation service.",
+  "blurbI18n": {
+    "fr": "Ce site basé sur le navigateur propose une bibliothèque d’exemples de prompts d’images et d’idées réutilisables pour les créateurs. Vous pouvez parcourir et copier des prompts destinés aux photos de produits, aux illustrations et aux concepts de design, sans avoir besoin de créer un compte. Cette bibliothèque de prompts est distincte du service de génération d’images par crédits d’InkRoom.",
+    "ar": "توفر هذه القائمة المبنية على المتصفح مكتبة من أمثلة أوامر الصور وأفكار قابلة لإعادة الاستخدام للمبدعين. يمكنك تصفح أوامر الصور الخاصة بالصور الترويجية للمنتجات، والرسوم التوضيحية، ومفاهيم التصميم ونسخها دون الحاجة إلى حساب. هذه مكتبة الأوامر منفصلة عن خدمة توليد الصور القائمة على الرصيد الخاصة بـ InkRoom."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

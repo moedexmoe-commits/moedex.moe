@@ -1,0 +1,33 @@
+{
+  "slug": "ai-hairstyle-changer",
+  "name": "AI Hairstyle Changer",
+  "url": "https://aihairstylechanger.ai/",
+  "category": "ai",
+  "rank": 15,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "AI Hairstyle Changer lets you preview haircuts or colors on a portrait. Choose a style from the catalog or upload a reference photo, then compare the simulated result with your original image.",
+  "blurbI18n": {
+    "fr": "Le changeur de coiffure par IA vous permet de visualiser des coupes de cheveux ou des couleurs sur un portrait. Choisissez un style dans le catalogue ou téléchargez une photo de référence, puis comparez le résultat simulé à votre image d'origine.",
+    "ar": "يسمح لك مُغيّر تسريحات الشعر بالذكاء الاصطناعي بمعاينة قصّات الشعر أو ألوانه على صورة بورتريه. اختر تسريحة من الكتالوج أو ارفع صورة مرجعية، ثم قارن النتيجة المحاكاة بصورتك الأصلية."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ar",
+    "ja",
+    "ko"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

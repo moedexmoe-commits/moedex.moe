@@ -1,0 +1,26 @@
+{
+  "slug": "cardpiko",
+  "name": "CardPiko Gift Card Rate Calculator",
+  "url": "https://cardpiko.com/calculator",
+  "category": "tools",
+  "rank": 33,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This free online tool estimates the value of gift cards in Nigerian naira. Select the brand, issuing country, face value, and format (physical or e-code). You can save up to five condition sets in your browser without an account, redemption code, or PIN. Note that these are estimates, not guaranteed payouts, and trading services are currently in preparation.",
+  "blurbI18n": {
+    "fr": "Cet outil en ligne gratuit estime la valeur des cartes cadeaux en naira nigériane. Sélectionnez la marque, le pays d’émission, la valeur nominale et le format (physique ou code électronique). Vous pouvez enregistrer jusqu’à cinq ensembles de conditions dans votre navigateur, sans compte, code de retrait ni code PIN. Veuillez noter qu’il s’agit d’estimations et non de montants garantis, et que les services d’échange sont actuellement en cours de préparation.",
+    "ar": "تقدّر هذه الأداة المجانية عبر الإنترنت قيمة بطاقات الهدايا بالنايجيري النيجيري. اختر العلامة التجارية، ودولة الإصدار، والقيمة الاسمية، والشكل (فيزيائي أو رمز إلكتروني). يمكنك حفظ ما يصل إلى خمسة مجموعات شروط في متصفحك دون الحاجة إلى حساب أو رمز استرداد أو رقم شخصي. يُرجى ملاحظة أن هذه تقديرات وليست مبالغ دفع مضمونة، وأن خدمات التداول قيد الإعداد حاليًا."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "africa",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

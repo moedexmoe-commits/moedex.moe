@@ -1,0 +1,26 @@
+{
+  "slug": "biqugenovel",
+  "name": "笔趣阁小说",
+  "url": "https://biqugenovel.com/",
+  "category": "novel",
+  "rank": 5,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Biquge Novel offers free online reading with no pop-ups and a smooth experience. The site covers genres including xuanhuan, urban, wuxia, history, sci-fi, suspense, romance, and gaming, with daily updates.",
+  "blurbI18n": {
+    "fr": "Biquge Novel propose une lecture en ligne gratuite, sans publicités intempestives et avec une expérience fluide. Le site couvre des genres tels que le xuanhuan, l'urbain, le wuxia, l'histoire, la science-fiction, le suspense, la romance et le jeu vidéo, avec des mises à jour quotidiennes.",
+    "ar": "توفر منصة بيقو للروايات قراءة مجانية عبر الإنترنت دون نوافذ منبثقة وتجربة سلسة. تغطي المنصة أنواعًا أدبية تشمل الخوانهوان، والحضرية، وووشيا، والتاريخ، والخيال العلمي، والإثارة، والرومانسية، والألعاب، مع تحديثات يومية."
+  },
+  "languages": [
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

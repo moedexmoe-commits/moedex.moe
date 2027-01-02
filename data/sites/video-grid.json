@@ -1,0 +1,33 @@
+{
+  "slug": "video-grid",
+  "name": "Video Grid",
+  "url": "https://videogrid.io/",
+  "category": "tools",
+  "rank": 23,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Video Grid offers browser tools to arrange stills in a grid, extract frames, and compress video into WebM. It also includes a separate workspace for planning scenes and generating video clips using paid credits.",
+  "blurbI18n": {
+    "fr": "Video Grid propose des outils de navigateur pour organiser des images fixes en grille, extraire des images et compresser des vidéos au format WebM. Il inclut également un espace de travail distinct pour planifier des scènes et générer des clips vidéo à l'aide de crédits payants.",
+    "ar": "توفر شبكة الفيديو أدوات متصفح لترتيب الصور الثابتة في شبكة، واستخراج الإطارات، وضغط الفيديو إلى صيغة WebM. كما تتضمن مساحة عمل منفصلة لتخطيط المشاهد وتوليد مقاطع الفيديو باستخدام الرصيد المدفوع."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ar",
+    "ja",
+    "ko"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

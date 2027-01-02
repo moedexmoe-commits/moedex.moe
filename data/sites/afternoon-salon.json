@@ -1,0 +1,26 @@
+{
+  "slug": "afternoon-salon",
+  "name": "Afternoon Salon",
+  "url": "https://afternoonsalon.com/",
+  "category": "games",
+  "rank": 21,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Free eyebrow salon simulator. Pluck, wax, shave, trim, brush, and draw one guest's brows by lamplight. No timer, no sign-up.",
+  "blurbI18n": {
+    "fr": "Simulateur gratuit de salon de sourcils. Épilez, épilez à la cire, rasez, taillez, brossez et dessinez les sourcils d'une invitée à la lueur d'une lampe. Pas de chronomètre, pas d'inscription.",
+    "ar": "محاكي مجاني لصالون حواجب. انزعي الشعر، واستخدمي الشمع، واحلقي، وقصّي، ورتّبي، وارسمي حواجب ضيفة واحدة تحت ضوء المصباح. بدون مؤقت، وبدون تسجيل."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

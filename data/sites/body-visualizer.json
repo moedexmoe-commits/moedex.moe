@@ -1,0 +1,26 @@
+{
+  "slug": "body-visualizer",
+  "name": "Body Visualizer",
+  "url": "https://bodyvisualizer.org/",
+  "category": "tools",
+  "rank": 32,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Body Visualizer is an English-language AI fitness tool that displays a 3D body model using your height, weight, and measurements. You can view a basic preview without providing a photo, creating an account, or making a payment. Optional coaching services are available for a fee.",
+  "blurbI18n": {
+    "fr": "Body Visualizer est un outil de fitness par IA en anglais qui affiche un modèle corporel 3D à partir de votre taille, de votre poids et de vos mensurations. Vous pouvez consulter un aperçu de base sans fournir de photo, créer de compte ou effectuer de paiement. Des services de coaching optionnels sont disponibles moyennant un tarif.",
+    "ar": "Body Visualizer هو أداة لياقة بدنية بالذكاء الاصطناعي باللغة الإنجليزية تعرض نموذجًا ثلاثي الأبعاد للجسم باستخدام طولك ووزنك وأبعادك. يمكنك عرض معاينة أساسية دون تقديم صورة، أو إنشاء حساب، أو إجراء أي دفع. تتوفر خدمات تدريب اختيارية مقابل رسوم."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

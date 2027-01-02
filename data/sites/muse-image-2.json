@@ -1,0 +1,33 @@
+{
+  "slug": "muse-image-2",
+  "name": "Muse Image 2",
+  "url": "https://museimage2.io/",
+  "category": "reference",
+  "rank": 3,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Muse Image 2 combines an image studio with a free prompt reference. Its Photo Editing section explains how to adjust lighting while keeping portraits consistent. Templates specify the model and frame proportions. Using the editing features requires an account and credits.",
+  "blurbI18n": {
+    "fr": "Muse Image 2 combine un studio d’images avec une référence de prompts gratuite. Sa section « Retouche photo » explique comment ajuster l’éclairage tout en maintenant la cohérence des portraits. Les modèles précisent le modèle et les proportions du cadre. L’utilisation des fonctionnalités de retouche nécessite un compte et des crédits.",
+    "ar": "يجمع Muse Image 2 بين استوديو الصور ومرجع موجهات مجاني. يشرح قسم تحرير الصور كيفية ضبط الإضاءة مع الحفاظ على اتساق الصور الشخصية. تحدد القوالب النموذج ونسب أبعاد الإطار. يتطلب استخدام ميزات التحرير حسابًا ورموزًا."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "tr",
+    "id",
+    "ar"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

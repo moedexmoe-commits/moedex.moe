@@ -1,0 +1,26 @@
+{
+  "slug": "flux-3",
+  "name": "Flux 3",
+  "url": "https://flux3-ai.com/",
+  "category": "ai",
+  "rank": 23,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Flux 3 runs in your browser to create AI images and short clips. Start with a text prompt or existing photo, edit specific parts, and animate the result with sound. New users receive free credits before selecting a paid plan.",
+  "blurbI18n": {
+    "fr": "Flux 3 s’exécute dans votre navigateur pour générer des images et de courtes vidéos par IA. Commencez par une invite textuelle ou une photo existante, modifiez des éléments spécifiques et animez le résultat avec du son. Les nouveaux utilisateurs reçoivent des crédits gratuits avant de choisir un forfait payant.",
+    "ar": "يعمل Flux 3 في متصفحك لإنشاء صور ومقاطع فيديو قصيرة بالذكاء الاصطناعي. ابدأ بإدخال نص أو صورة موجودة، وعدّل أجزاء محددة، ثم أضف الحركة للنتيجة مع الصوت. يحصل المستخدمون الجدد على أرصدة مجانية قبل اختيار خطة مدفوعة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

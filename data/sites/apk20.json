@@ -1,0 +1,28 @@
+{
+  "slug": "apk20",
+  "name": "APK下载站",
+  "url": "https://apk20.cc/",
+  "category": "download",
+  "rank": 5,
+  "tags": [
+    "free",
+    "download"
+  ],
+  "blurb": "APK20 (APK下载站) offers free downloads of the latest Android APK versions for games and apps. Each day brings updated releases, a full version history for every app, and fast direct download links for installation packages.",
+  "blurbI18n": {
+    "fr": "Le site de téléchargement d'APK propose les dernières versions d'APK pour Android, avec des mises à jour quotidiennes des jeux et des applications. L'historique complet des versions est consultable, et les liens directs vers les paquets d'installation permettent un téléchargement rapide. Le site de téléchargement d'APK offre les dernières versions d'APK pour Android, avec des mises à jour quotidiennes des jeux et des applications. L'historique complet des versions est disponible, et les liens directs vers les paquets d'installation, régulièrement mis à jour, assurent un téléchargement rapide.",
+    "ar": "يقدم موقع تنزيل APK أحدث إصدارات ملفات APK لأجهزة أندرويد، مع تحديث يومي لإصدارات الألعاب والتطبيقات، وإمكانية الاطلاع على جميع الإصدارات التاريخية، وتنزيل سريع عبر روابط مباشرة لحزم التثبيت. يقدم موقع تنزيل APK أحدث إصدارات ملفات APK لأجهزة أندرويد، مع تحديث يومي لإصدارات الألعاب والتطبيقات، وإمكانية الاطلاع على جميع الإصدارات التاريخية، وتحديث سريع لحزم التثبيت وتنزيل سريع عبر روابط مباشرة."
+  },
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

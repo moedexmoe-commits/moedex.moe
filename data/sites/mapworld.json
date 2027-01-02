@@ -1,0 +1,33 @@
+{
+  "slug": "mapworld",
+  "name": "MapWorld",
+  "url": "https://mapworld.io/",
+  "category": "games",
+  "rank": 10,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "MapWorld challenges you to mark every country that fits a clue on a world map within 35 seconds. You earn more points for less common correct answers, but wrong picks cost points. You can play five daily questions or join a live match.",
+  "blurbI18n": {
+    "fr": "MapWorld vous défie de repérer sur une carte du monde tous les pays correspondant à une indication, en 35 secondes. Vous obtenez plus de points pour les bonnes réponses moins courantes, mais les erreurs vous font perdre des points. Vous pouvez jouer aux cinq questions quotidiennes ou rejoindre une partie en direct.",
+    "ar": "تحدّيك MapWorld بوضع علامة على كل دولة تتطابق مع التلميح على خريطة العالم خلال 35 ثانية. تحصل على نقاط أكثر للإجابات الصحيحة الأقل شيوعاً، لكن الاختيارات الخاطئة تُنقص من نقاطك. يمكنك الإجابة على خمسة أسئلة يومية أو الانضمام إلى مباراة مباشرة."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "id",
+    "ar",
+    "ja",
+    "ko"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

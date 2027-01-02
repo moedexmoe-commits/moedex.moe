@@ -1,0 +1,26 @@
+{
+  "slug": "krillion",
+  "name": "Krillion",
+  "url": "https://krillion.net.ru/",
+  "category": "games",
+  "rank": 11,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Krillion is a trivia game with seven daily questions, each having multiple correct answers. You have 60 seconds per question. The first valid answer counts, and selecting an answer that few other players chose takes you deeper underwater.",
+  "blurbI18n": {
+    "fr": "Krillion est un jeu de culture générale comportant sept questions quotidiennes, chacune ayant plusieurs réponses correctes. Vous disposez de 60 secondes par question. La première réponse valide est retenue, et le choix d'une réponse peu sélectionnée par les autres joueurs vous fait plonger plus profondément sous l'eau.",
+    "ar": "كريليون هي لعبة معلومات عامة تتضمن سبع أسئلة يومية، لكل منها إجابات صحيحة متعددة. لديك 60 ثانية لكل سؤال. تُحتسب الإجابة الصحيحة الأولى، واختيار إجابة لم يخترها سوى عدد قليل من اللاعبين الآخرين يأخذك إلى أعماق أعمق تحت الماء."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

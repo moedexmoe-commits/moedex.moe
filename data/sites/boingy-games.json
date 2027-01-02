@@ -1,0 +1,26 @@
+{
+  "slug": "boingy-games",
+  "name": "Boingy Games",
+  "url": "https://boingygames.com/",
+  "category": "games",
+  "rank": 16,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Boingy Games is a browser-based arcade featuring quick games like Eyebrow Salon Simulator, Boingy RTS, and Semarang Quest. You can choose a game, get help with the controls, and save your favorites.",
+  "blurbI18n": {
+    "fr": "Boingy Games est un jeu d’arcade basé sur le navigateur, proposant des jeux rapides tels que Eyebrow Salon Simulator, Boingy RTS et Semarang Quest. Vous pouvez choisir un jeu, obtenir de l’aide pour les commandes et enregistrer vos favoris.",
+    "ar": "بوينجي غيمز هي لعبة أركيد تعمل عبر المتصفح وتتميز بألعاب سريعة مثل محاكي صالون الحواجب، وبوينجي آر تي إس، وسيرامانغ كويست. يمكنك اختيار لعبة، والحصول على مساعدة في التحكم، وحفظ ألعابك المفضلة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

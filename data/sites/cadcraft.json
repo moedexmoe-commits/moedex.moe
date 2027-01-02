@@ -1,0 +1,33 @@
+{
+  "slug": "cadcraft",
+  "name": "CADCraft",
+  "url": "https://cadcraft.io/",
+  "category": "tools",
+  "rank": 22,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "CADCraft is a browser-based drafting tool. Open DWG or DXF files, draw on separate layers, and add dimensions. You can also work with 3D parts and export models in STEP or STL format.",
+  "blurbI18n": {
+    "fr": "CADCraft est un outil de dessin technique basé sur le navigateur. Ouvrez des fichiers DWG ou DXF, dessinez sur des calques distincts et ajoutez des cotes. Vous pouvez également travailler avec des pièces 3D et exporter des modèles au format STEP ou STL.",
+    "ar": "CADCraft هو أداة رسم قائمة على المتصفح. يمكنك فتح ملفات DWG أو DXF، والرسم على طبقات منفصلة، وإضافة الأبعاد. كما يمكنك العمل مع الأجزاء ثلاثية الأبعاد وتصدير النماذج بتنسيق STEP أو STL."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "tr",
+    "id",
+    "ar"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

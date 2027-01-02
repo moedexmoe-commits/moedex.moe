@@ -1,0 +1,26 @@
+{
+  "slug": "image-to-image",
+  "name": "Image to Image",
+  "url": "https://imagetoimage.tools/",
+  "category": "ai",
+  "rank": 26,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Image to Image is an online AI photo editor: upload a photo, describe the change you want, and get a new image that keeps your subject, pose and layout. Supports one-click style templates, product photos, and Fast/Pro/Pro HD (2048 px) modes.",
+  "blurbI18n": {
+    "fr": "Image to Image est un éditeur de photos IA en ligne : téléchargez une photo, décrivez la modification souhaitée et obtenez une nouvelle image qui conserve votre sujet, sa pose et sa mise en page. Prend en charge les modèles de style en un clic, les photos de produits et les modes Fast/Pro/Pro HD (2048 px).",
+    "ar": "Image to Image هو محرر صور بالذكاء الاصطناعي عبر الإنترنت: ارفع صورة، ووصف التغيير الذي تريده، واحصل على صورة جديدة تحافظ على موضوعك ووضعيتك وتخطيطك. يدعم قوالب الأسلوب بنقرة واحدة، وصور المنتجات، وأوضاع Fast/Pro/Pro HD (2048 بكسل)."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

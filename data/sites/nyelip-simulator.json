@@ -1,0 +1,27 @@
+{
+  "slug": "nyelip-simulator",
+  "name": "Nyelip Simulator",
+  "url": "https://nyelipsimulator.org/",
+  "category": "games",
+  "rank": 15,
+  "tags": [
+    "free",
+    "community"
+  ],
+  "blurb": "This Indonesian fan guide features the original NYELIP! TB Simatupang driving game. You can practice passing other vehicles, compare different routes, or switch to a 2D view.",
+  "blurbI18n": {
+    "fr": "Ce guide de fans indonésien présente le jeu de conduite original NYELIP! TB Simatupang. Vous pouvez vous entraîner à dépasser d'autres véhicules, comparer différents itinéraires ou passer en vue 2D.",
+    "ar": "يتميز هذا الدليل المخصص لعشاق الإندونيسيين بلعبة القيادة الأصلية لـ NYELIP! TB Simatupang. يمكنك التدرب على تجاوز المركبات الأخرى، أو مقارنة المسارات المختلفة، أو التبديل إلى عرض ثنائي الأبعاد."
+  },
+  "languages": [
+    "id"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

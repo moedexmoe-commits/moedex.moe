@@ -1,0 +1,26 @@
+{
+  "slug": "nano-banana-3-me",
+  "name": "Nano Banana 3",
+  "url": "https://nanobanana-3.me/",
+  "category": "ai",
+  "rank": 17,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Nano Banana 3 is a free, browser-based AI tool for creating and editing images. You can generate pictures from text prompts or upload a photo to request specific changes. Customize your output by selecting the aspect ratio, resolution, and number of images. The History feature lets you easily revisit and manage your previous results.",
+  "blurbI18n": {
+    "fr": "Nano Banana 3 est un outil d’IA gratuit, accessible via le navigateur, permettant de créer et de modifier des images. Vous pouvez générer des images à partir de descriptions textuelles ou télécharger une photo pour demander des modifications spécifiques. Personnalisez vos résultats en choisissant le ratio d’aspect, la résolution et le nombre d’images. La fonction Historique vous permet de consulter et de gérer facilement vos résultats précédents.",
+    "ar": "نانو بانانا 3 هي أداة ذكاء اصطناعي مجانية تعمل عبر المتصفح لإنشاء الصور وتحريرها. يمكنك توليد صور من أوامر نصية، أو رفع صورة لطلب تغييرات محددة. خصّص مخرجاتك من خلال اختيار نسبة الأبعاد، والدقة، وعدد الصور. تتيح لك ميزة \"السجل\" العودة بسهولة إلى نتائجك السابقة وإدارتها."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "highvale-free-drive-guide",
+  "name": "Vale Free Drive – Player & Route Guide",
+  "url": "https://highvalefreedrive.com/",
+  "category": "guides",
+  "rank": 18,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This independent English guide for the Morax_hub driving game explains how to read the valley map and move between four stations. It also shows how to change touch button positions on your phone and test graphics performance. You can open the developer version in your browser directly from the page without needing an account or download.",
+  "blurbI18n": {
+    "fr": "Ce guide indépendant en anglais pour le jeu de conduite Morax_hub explique comment lire la carte de la vallée et se déplacer entre quatre stations. Il montre également comment modifier l’emplacement des boutons tactiles sur votre téléphone et tester les performances graphiques. Vous pouvez ouvrir la version développeur directement dans votre navigateur depuis la page, sans avoir besoin de compte ni de téléchargement.",
+    "ar": "يشرح هذا الدليل الإنجليزي المستقل للعبة القيادة Morax_hub كيفية قراءة خريطة الوادي والتنقل بين أربع محطات. كما يُظهر كيفية تغيير مواضع أزرار اللمس على هاتفك واختبار أداء الرسوميات. يمكنك فتح النسخة المطوِّرة مباشرةً في متصفحك من الصفحة دون الحاجة إلى حساب أو تحميل."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

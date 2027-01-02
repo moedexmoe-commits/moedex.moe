@@ -1,0 +1,26 @@
+{
+  "slug": "aggiii-ai-video-generator",
+  "name": "AI Video Generator",
+  "url": "https://aggiii.com/ai-video-generator",
+  "category": "ai",
+  "rank": 19,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Turn written scenes into short video clips or animate existing photos and illustrations. Choose a model, then set the clip length, aspect ratio, and resolution. Preview your creation before downloading it. New accounts receive 50 free credits once.",
+  "blurbI18n": {
+    "fr": "Transformez des scènes écrites en courts clips vidéo ou animez des photos et illustrations existantes. Choisissez un modèle, puis réglez la durée du clip, le format d’aspect et la résolution. Prévisualisez votre création avant de la télécharger. Les nouveaux comptes reçoivent 50 crédits gratuits une seule fois.",
+    "ar": "حوّل المشاهد المكتوبة إلى مقاطع فيديو قصيرة أو أضف الحركة إلى الصور والرسوم التوضيحية الموجودة مسبقًا. اختر نموذجًا، ثم حدد مدة المقطع ونسبة الأبعاد ودقة العرض. استعرض عملك قبل تنزيله. تحصل الحسابات الجديدة على 50 رصيدًا مجانيًا مرة واحدة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

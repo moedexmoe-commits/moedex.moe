@@ -1,0 +1,26 @@
+{
+  "slug": "nsfwland",
+  "name": "NSFWLand (18+)",
+  "url": "https://nsfw.land/",
+  "category": "reference",
+  "rank": 4,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This free English-language directory is for adults 18 and older. It lists adult websites and AI services. Each category page includes official links, editorial summaries, and safety notes.",
+  "blurbI18n": {
+    "fr": "Ce répertoire gratuit en anglais est destiné aux adultes âgés de 18 ans et plus. Il recense des sites pour adultes et des services d'intelligence artificielle. Chaque page de catégorie comprend des liens officiels, des résumés éditoriaux et des notes de sécurité.",
+    "ar": "هذا الدليل المجاني باللغة الإنجليزية مخصص للبالغين من عمر 18 عامًا فما فوق. يتضمن قائمة بالمواقع الإلكترونية للبالغين وخدمات الذكاء الاصطناعي. تحتوي كل صفحة تصنيف على روابط رسمية، وملخصات تحريرية، وملاحظات تتعلق بالسلامة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": true,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

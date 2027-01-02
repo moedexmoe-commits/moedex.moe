@@ -1,0 +1,30 @@
+{
+  "slug": "bopgamer",
+  "name": "BopGamer",
+  "url": "https://bopgamer.io/",
+  "category": "games",
+  "rank": 19,
+  "tags": [
+    "free"
+  ],
+  "blurb": "BopGamer offers free browser games organized by genre, including arcade races, word puzzles, geography challenges, and 3D simulations, with no separate apps required. Users can sign in to access social features like friends, direct messages, and leaderboards to connect with other players across different games.",
+  "blurbI18n": {
+    "fr": "BopGamer propose des jeux de navigateur gratuits organisés par genre, incluant des courses d'arcade, des puzzles de mots, des défis de géographie et des simulations 3D, sans nécessiter d'applications séparées. Les utilisateurs peuvent se connecter pour accéder à des fonctionnalités sociales telles que les amis, les messages directs et les classements, afin de se connecter avec d'autres joueurs à travers différents jeux.",
+    "ar": "توفر BopGamer ألعابًا متصفحًا مجانية منظمة حسب النوع، بما في ذلك سباقات الأركيد، وألغاز الكلمات، وتحديات الجغرافيا، والمحاكيات ثلاثية الأبعاد، دون الحاجة إلى تطبيقات منفصلة. يمكن للمستخدمين تسجيل الدخول للوصول إلى الميزات الاجتماعية مثل الأصدقاء والرسائل المباشرة ولوحات الصدارة، للتواصل مع لاعبين آخرين عبر ألعاب مختلفة."
+  },
+  "languages": [
+    "en",
+    "tr",
+    "ja",
+    "ko",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

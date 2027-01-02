@@ -1,0 +1,26 @@
+{
+  "slug": "gpt-image-2",
+  "name": "GPT Image 2",
+  "url": "https://gpt-image2.net/",
+  "category": "ai",
+  "rank": 22,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "GPT Image 2 lets you create, edit, and enhance images. Generate text-to-image visuals up to 4K with accurate text rendering and cinematic quality. You can also edit uploaded photos using natural-language instructions and export transparent PNGs.",
+  "blurbI18n": {
+    "fr": "GPT Image 2 vous permet de créer, de modifier et d’améliorer des images. Générez des visuels texte-vers-image jusqu’en 4K avec un rendu textuel précis et une qualité cinématographique. Vous pouvez également modifier des photos téléversées à l’aide d’instructions en langage naturel et exporter des PNG transparents.",
+    "ar": "يتيح لك GPT Image 2 إنشاء الصور وتحريرها وتحسينها. يمكنك توليد صور من النص بدقة تصل إلى 4K مع عرض دقيق للنصوص وجودة سينمائية. كما يمكنك تحرير الصور المرفوعة باستخدام تعليمات بلغة طبيعية وتصدير ملفات PNG شفافة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

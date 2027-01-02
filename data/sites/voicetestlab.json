@@ -1,0 +1,27 @@
+{
+  "slug": "voicetestlab",
+  "name": "VoiceTestLab",
+  "url": "https://voicetestlab.com/",
+  "category": "tools",
+  "rank": 28,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "VoiceTestLab is a free online vocal range test. Sing from your lowest to highest note for about a minute to see both notes in Hz, your octave span, closest voice type, and famous singers with similar ranges. It runs in your browser with no sign-up, and your audio is never uploaded.",
+  "blurbI18n": {
+    "fr": "VoiceTestLab est un test gratuit de tessiture vocale en ligne. Chantez de votre note la plus grave à la plus aiguë pendant environ une minute pour découvrir ces deux notes en Hz, votre étendue en octaves, le type de voix le plus proche et des chanteurs célèbres aux tessitures similaires. L’application fonctionne dans votre navigateur sans inscription, et votre audio n’est jamais téléversé.",
+    "ar": "فويس تيست لاب (VoiceTestLab) هو اختبار مجاني لنطاق الصوت عبر الإنترنت. غنِّ من أدنى نوتة لديك إلى أعلى نوتة لمدة دقيقة تقريبًا لمعرفة كلا النوتتين بالهرتز، ومدى نطاق الأوتاف، وأقرب نوع صوت لك، بالإضافة إلى المغنين المشهورين الذين لديهم نطاقات صوتية مشابهة. يعمل التطبيق في متصفحك دون الحاجة إلى تسجيل، ولا يتم رفع تسجيلاتك الصوتية أبدًا."
+  },
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

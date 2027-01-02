@@ -1,0 +1,29 @@
+{
+  "slug": "duanjuwu",
+  "name": "短剧屋",
+  "url": "https://duanjuwu.tv/",
+  "category": "drama",
+  "rank": 4,
+  "tags": [
+    "free",
+    "streaming"
+  ],
+  "blurb": "短剧屋 specializes in vertical short dramas and micro-dramas. It offers free online viewing of complete collections, featuring genres like sweet romance and comebacks. The platform supports immersive mobile playback and updates its content daily.",
+  "blurbI18n": {
+    "fr": "短剧屋 se spécialise dans les drames courts verticaux et les micro-drames. Il propose la visionnage gratuit en ligne de collections complètes, avec des genres tels que la romance douce et les revanches. La plateforme prend en charge la lecture mobile immersive et met à jour son contenu quotidiennement.",
+    "ar": "تتخصص \"قصر المسلسلات القصيرة\" في المسلسلات القصيرة العمودية والمسلسلات الدقيقة. تقدم مشاهدة مجانية عبر الإنترنت لمجموعات كاملة، وتتميز بأجناس مثل الرومانسية الحلاوة والانتقام. يدعم المنصة تشغيلًا غامرًا على الهواتف المحمولة، وتحديث محتواها يوميًا."
+  },
+  "languages": [
+    "en",
+    "ja",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

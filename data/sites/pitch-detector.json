@@ -1,0 +1,26 @@
+{
+  "slug": "pitch-detector",
+  "name": "Pitch Detector",
+  "url": "https://pitchdetector.org/",
+  "category": "music",
+  "rank": 6,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Find the note and frequency of a sound in your browser. Use your microphone for live feedback or upload an audio file to check a recording.",
+  "blurbI18n": {
+    "fr": "Retrouvez la note et la fréquence d'un son directement dans votre navigateur. Utilisez votre microphone pour un retour en temps réel ou téléchargez un fichier audio pour analyser un enregistrement.",
+    "ar": "اكتشف نغمة الصوت وتكراره في متصفحك. استخدم الميكروفون للحصول على ملاحظات فورية، أو ارفع ملفًا صوتيًا لفحص التسجيل."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

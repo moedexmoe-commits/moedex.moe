@@ -1,0 +1,31 @@
+{
+  "slug": "draw-a-lie-fan-site",
+  "name": "Draw a Lie Fan Site",
+  "url": "https://drawalie.com/",
+  "category": "guides",
+  "rank": 21,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Draw a Lie Fan Site is a free, independent, and unofficial guide to the drawing and bluffing party game. It provides separate rules for Bluff and Impostor modes, along with tips on painting convincing cards and challenging other players. The site also features a news section and FAQ covering game platforms and updates.",
+  "blurbI18n": {
+    "fr": "Draw a Lie Fan Site est un guide gratuit, indépendant et non officiel dédié au jeu de société de dessin et de bluff. Il propose des règles distinctes pour les modes Bluff et Imposteur, ainsi que des conseils pour peindre des cartes convaincantes et défier les autres joueurs. Le site comprend également une section d'actualités et une foire aux questions couvrant les plateformes de jeu et les mises à jour.",
+    "ar": "موقع Draw a Lie هو دليل مجاني ومستقل وغير رسمي للعبة الرسم والخداع الجماعية. يقدم الموقع قواعد منفصلة لكل من وضع \"الخداع\" (Bluff) ووضع \"المتمرد\" (Impostor)، بالإضافة إلى نصائح حول كيفية رسم بطاقات مقنعة وكيفية تحدي اللاعبين الآخرين. كما يتضمن الموقع قسمًا للأخبار وأسئلة شائعة تغطي منصات اللعبة والتحديثات."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

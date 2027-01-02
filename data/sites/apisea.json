@@ -1,0 +1,33 @@
+{
+  "slug": "apisea",
+  "name": "APISea",
+  "url": "https://apisea.ai/",
+  "category": "reference",
+  "rank": 1,
+  "tags": [
+    "paid"
+  ],
+  "blurb": "APISea is a searchable directory of AI models. You can filter by developer or media type, compare per-request rates, and view model parameters and code samples for free. To use the API, you need a prepaid account.",
+  "blurbI18n": {
+    "fr": "APISea est un annuaire consultable de modèles d’IA. Vous pouvez filtrer par développeur ou par type de média, comparer les tarifs par requête et consulter gratuitement les paramètres des modèles ainsi que des exemples de code. Pour utiliser l’API, un compte prépayé est requis.",
+    "ar": "APISea هو دليل قابل للبحث لنماذج الذكاء الاصطناعي. يمكنك التصفية حسب المطوّر أو نوع الوسائط، ومقارنة أسعار الطلبات، وعرض معاملات النموذج وعينات الأكواد مجاناً. لاستخدام واجهة برمجة التطبيقات (API)، تحتاج إلى حساب مدفوع مسبقاً."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "tr",
+    "id",
+    "ar"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

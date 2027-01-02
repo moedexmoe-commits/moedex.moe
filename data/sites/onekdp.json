@@ -1,0 +1,32 @@
+{
+  "slug": "onekdp",
+  "name": "OneKDP",
+  "url": "https://onekdp.com/",
+  "category": "tools",
+  "rank": 24,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "OneKDP helps authors lay out books and design covers in one browser workspace. Its spine calculator estimates the width between front and back covers using page count, paper type, and binding.",
+  "blurbI18n": {
+    "fr": "OneKDP aide les auteurs à mettre en page leurs livres et à concevoir leurs couvertures dans un espace de travail unique dans le navigateur. Son calculateur de dos estime la largeur entre les couvertures avant et arrière en fonction du nombre de pages, du type de papier et de la reliure.",
+    "ar": "يساعد OneKDP المؤلفين في تخطيط الكتب وتصميم أغلفتها في مساحة عمل واحدة عبر المتصفح. ويقدر حاسبة الحزام عرض المسافة بين الغلاف الأمامي والخلفي باستخدام عدد الصفحات ونوع الورق وطريقة التغليف."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ja",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

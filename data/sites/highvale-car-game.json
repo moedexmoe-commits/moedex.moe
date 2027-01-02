@@ -1,0 +1,26 @@
+{
+  "slug": "highvale-car-game",
+  "name": "Highvale Car Game",
+  "url": "https://highvalecargame.net/",
+  "category": "guides",
+  "rank": 19,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Explore Raven Valley in Morax Hub’s Highvale. This independent browser guide features the playable game, a map of 11 stops, and a speed comparison of 24 cars.",
+  "blurbI18n": {
+    "fr": "Explorez la vallée de Raven dans le quartier de Highvale du hub Morax. Ce guide indépendant pour navigateur propose le jeu jouable, une carte des 11 étapes et une comparaison des vitesses de 24 voitures.",
+    "ar": "استكشف وادي الغراب في منطقة هايفال التابعة لمركز موراكس. يقدّم هذا الدليل المستقل المتصفح اللعبة القابلة للعب، وخريطة تضم 11 محطة، ومقارنة سرعة لـ 24 سيارة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

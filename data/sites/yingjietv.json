@@ -1,0 +1,26 @@
+{
+  "slug": "yingjietv",
+  "name": "映界",
+  "url": "https://yingjietv.com/",
+  "category": "movies-tv",
+  "rank": 7,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Yingjie (映界影视) is a Chinese streaming site for movies, TV series, variety shows, anime and short dramas in HD. It offers multiple playback lines, a free viewing experience with no pop-up ads, and new titles every day.",
+  "blurbI18n": {
+    "fr": "Yingjie (Yingjie Video) propose un visionnage en ligne en haute définition de films, séries télévisées, émissions de divertissement, anime et courts métrages. Diffusion via plusieurs sources, sans publicités intempestives, gratuit et mis à jour quotidiennement.",
+    "ar": "توفر \"ينغ جيه\" (ينغ جيه للأفلام والمسلسلات) مشاهدة مباشرة عالية الدقة للأفلام والمسلسلات التلفزيونية والبرامج الترفيهية والأنمي والمسلسلات القصيرة، مع خيارات بث متعددة، وبدون إعلانات منبثقة، مجاناً مع تحديثات يومية."
+  },
+  "languages": [
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "slice-that-fish",
+  "name": "Slice That Fish",
+  "url": "https://slicethatfish.io/",
+  "category": "games",
+  "rank": 20,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This independent, unofficial browser game lets you play either side of a kitchen arcade challenge. As the chef, time each cut to complete orders. As the fish, watch the knife and try to survive with three hearts. Both modes work on phones and computers.",
+  "blurbI18n": {
+    "fr": "Ce jeu de navigateur indépendant et non officiel vous permet de jouer des deux côtés d’un défi d’arcade culinaire. En tant que chef, mesurez le temps de chaque coupe pour réaliser les commandes. En tant que poisson, surveillez le couteau et essayez de survivre avec trois cœurs. Les deux modes fonctionnent sur téléphones et ordinateurs.",
+    "ar": "تتيح لك هذه اللعبة المستقلة وغير الرسمية، المصممة للمتصفح، اللعب من أي جانب من تحدي الأركيد في المطبخ. بصفتك الطباخ، قم بتوقيت كل شق لإتمام الطلبات. وبصفتك السمكة، راقب السكين وحاول البقاء على قيد الحياة بثلاث قلوب. تعمل كلا الوضعين على الهواتف والأجهزة الحاسوبية."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ja",
+    "ko",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

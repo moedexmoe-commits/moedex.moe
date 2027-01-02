@@ -1,0 +1,26 @@
+{
+  "slug": "altworthy",
+  "name": "Altworthy",
+  "url": "https://altworthy.com/",
+  "category": "tools",
+  "rank": 34,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Altworthy helps you move away from Big Tech by showing alternatives to services like Gmail and Google Drive. You can compare up to four products and follow the sources for ownership, pricing, and licensing information.",
+  "blurbI18n": {
+    "fr": "Altworthy vous aide à vous affranchir des géants de la technologie en présentant des alternatives à des services tels que Gmail et Google Drive. Vous pouvez comparer jusqu’à quatre produits et consulter les sources pour obtenir des informations sur la propriété, la tarification et les licences.",
+    "ar": "يساعدك Altworthy على الابتعاد عن عمالقة التكنولوجيا من خلال عرض بدائل لخدمات مثل Gmail وGoogle Drive. يمكنك مقارنة ما يصل إلى أربعة منتجات ومتابعة المصادر للحصول على معلومات حول الملكية والتسعير والتراخيص."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

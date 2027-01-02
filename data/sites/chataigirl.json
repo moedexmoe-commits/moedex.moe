@@ -1,0 +1,26 @@
+{
+  "slug": "chataigirl",
+  "name": "ChataiGirl (18+)",
+  "url": "https://chataigirl.com/",
+  "category": "ai",
+  "rank": 27,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "ChataiGirl is a browser-based AI companion service for adults (18+). Choose a fictional character or create your own to explore interactive stories and NSFW roleplay. Limited free chat is available, with optional subscriptions and credit packs.",
+  "blurbI18n": {
+    "fr": "ChataiGirl est un service de compagnon IA basé sur le navigateur, destiné aux adultes (18+). Choisissez un personnage fictif ou créez le vôtre pour explorer des histoires interactives et du jeu de rôle NSFW. Des conversations gratuites limitées sont disponibles, ainsi que des abonnements et des packs de crédits en option.",
+    "ar": "تشاتاي جيرل هي خدمة مرافقة ذكاء اصطناعي تعمل عبر المتصفح موجهة للبالغين (18+). اختر شخصية خيالية أو أنشئ شخصيتك الخاصة لاستكشاف القصص التفاعلية ولعب الأدوار غير اللائق (NSFW). تتوفر محادثة مجانية محدودة، مع اشتراكات اختيارية وحزم رصيد."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": true,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

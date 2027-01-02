@@ -1,0 +1,26 @@
+{
+  "slug": "xowink",
+  "name": "XoWink",
+  "url": "https://xowink.com/",
+  "category": "games",
+  "rank": 18,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "XoWink is an English-language website for adults 18+ featuring interactive stories, browser games, and NSFW interactive films. It includes Silk Studio, a game that simulates fabric which players can stretch and repair.",
+  "blurbI18n": {
+    "fr": "XoWink est un site web en anglais destiné aux adultes de 18 ans et plus, proposant des histoires interactives, des jeux de navigateur et des films interactifs NSFW. Il inclut Silk Studio, un jeu qui simule le tissu, permettant aux joueurs de l'étirer et de le réparer.",
+    "ar": "XoWink هو موقع باللغة الإنجليزية مخصص للبالغين فوق سن 18 عامًا، ويضم قصصًا تفاعلية، وألعابًا متصفح، وأفلامًا تفاعلية غير مناسبة للقاصرين (NSFW). ويتضمن الموقع أيضًا Silk Studio، وهي لعبة تحاكي القماش حيث يمكن للاعبين شده وإصلاحه."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": true,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

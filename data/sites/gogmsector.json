@@ -1,0 +1,26 @@
+{
+  "slug": "gogmsector",
+  "name": "gogmsector.com",
+  "url": "https://gogmsector.com/",
+  "category": "gaming",
+  "rank": 2,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This page features ten free browser games embedded from CrazyGames. You can switch the menu language between English and Russian. The separate storefront is a demo.",
+  "blurbI18n": {
+    "fr": "Cette page présente dix jeux de navigateur gratuits intégrés depuis CrazyGames. Vous pouvez changer la langue du menu entre l'anglais et le russe. La boutique séparée est une démo.",
+    "ar": "تعرض هذه الصفحة عشرة ألعاب متصفح مجانية مدمجة من CrazyGames. يمكنك تبديل لغة القائمة بين الإنجليزية والروسية. المتجر المنفصل هو عرض توضيحي."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "happywan-model",
+  "name": "HappyWan Model",
+  "url": "https://happywanmodel.com/",
+  "category": "ai",
+  "rank": 25,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Make 2 to 45 second HappyWan AI videos with synchronized audio. Choose 480p, 720p, or 1080p resolution. Use text, first and last frames, or up to 6 reference images to create videos directly in your browser.",
+  "blurbI18n": {
+    "fr": "Créez des vidéos HappyWan AI de 2 à 45 secondes avec un audio synchronisé. Choisissez une résolution de 480p, 720p ou 1080p. Utilisez du texte, des images de première et dernière image, ou jusqu'à 6 images de référence pour générer des vidéos directement dans votre navigateur.",
+    "ar": "أنشئ مقاطع فيديو HappyWan AI مدتها من ثانيتين إلى 45 ثانية مع صوت متزامن. اختر دقة 480p أو 720p أو 1080p. استخدم النص، أو الإطارين الأول والأخير، أو حتى 6 صور مرجعية لإنشاء مقاطع الفيديو مباشرةً في متصفحك."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "fanjudao",
+  "name": "番剧岛",
+  "url": "https://fanjudao.com/",
+  "category": "anime",
+  "rank": 22,
+  "tags": [
+    "free",
+    "streaming",
+    "anime"
+  ],
+  "blurb": "番剧岛 provides free, high-definition streaming of Chinese, Japanese, and Korean anime. The site offers complete series and daily updates for online viewing.",
+  "blurbI18n": {
+    "fr": "Banzhu Dao propose un streaming gratuit en haute définition d'animes chinois, japonais et coréens. Le site offre des séries complètes et des mises à jour quotidiennes pour une consultation en ligne.",
+    "ar": "توفر منصة \"فانغ جو داو\" بثاً مجانياً عالي الدقة للأنمي الصيني والياباني والكوري. تقدم المنصة السلاسل الكاملة وتحديثات يومية للمشاهدة عبر الإنترنت."
+  },
+  "languages": [
+    "en",
+    "ja",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

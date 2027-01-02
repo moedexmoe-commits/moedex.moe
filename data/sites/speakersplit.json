@@ -1,0 +1,26 @@
+{
+  "slug": "speakersplit",
+  "name": "SpeakerSplit",
+  "url": "https://speakersplit.app/",
+  "category": "ai",
+  "rank": 29,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "This online tool splits mixed audio or video into individual, time-aligned 48 kHz WAV or MP3 tracks for 2 to 4 speakers, including overlapping speech. It supports MP3, WAV, M4A, FLAC, OGG, MP4, MOV, and WebM files up to 500 MB and 120 minutes long. Files are automatically deleted after 7 days.",
+  "blurbI18n": {
+    "fr": "Cet outil en ligne sépare les enregistrements audio ou vidéo mixtes en pistes individuelles WAV ou MP3 à 48 kHz, alignées sur le temps, pour 2 à 4 locuteurs, y compris en cas de chevauchement de la parole. Il prend en charge les fichiers MP3, WAV, M4A, FLAC, OGG, MP4, MOV et WebM d'une taille maximale de 500 Mo et d'une durée maximale de 120 minutes. Les fichiers sont automatiquement supprimés après 7 jours.",
+    "ar": "يقوم هذا الأداة عبر الإنترنت بتقسيم الصوت أو الفيديو المختلط إلى مسارات فردية منسقة زمنياً بصيغة WAV أو MP3 بمعدل عينة 48 كيلوهرتز، لعدد يتراوح بين متحدثين اثنين وأربعة، بما في ذلك الكلام المتداخل. تدعم الأداة ملفات MP3 وWAV وM4A وFLAC وOGG وMP4 وMOV وWebM بحجم يصل إلى 500 ميغابايت ومدة تصل إلى 120 دقيقة. يتم حذف الملفات تلقائياً بعد 7 أيام."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "robrun-companion",
+  "name": "ROB RUN Companion — Daily Challenge",
+  "url": "https://robrun.win/daily/",
+  "category": "games",
+  "rank": 14,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This independent, fan-made browser game offers a daily challenge about ROB RUN. Players guess items and answer game trivia questions. It is not affiliated with the original game.",
+  "blurbI18n": {
+    "fr": "Ce jeu de navigateur indépendant, créé par des fans, propose un défi quotidien sur ROB RUN. Les joueurs doivent deviner des objets et répondre à des questions de culture générale sur le jeu. Il n'est pas affilié au jeu original.",
+    "ar": "تقدم هذه اللعبة المستقلة، والمصنوعة بواسطة المعجبين، والمتاحة عبر المتصفح، تحدياً يومياً حول روب ران. يقوم اللاعبون بتخمين العناصر والإجابة على أسئلة حول معلومات اللعبة. وهي غير تابعة للعبة الأصلية."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

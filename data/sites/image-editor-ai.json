@@ -1,0 +1,26 @@
+{
+  "slug": "image-editor-ai",
+  "name": "Image Editor AI",
+  "url": "https://imageeditor-ai.com/",
+  "category": "ai",
+  "rank": 21,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "This free, browser-based photo editor uses written instructions to edit images. It accepts JPEG, PNG, and WebP files up to 30 MB. You can erase objects, change backgrounds, adjust lighting, or apply artistic styles. Paid plans are optional.",
+  "blurbI18n": {
+    "fr": "Cet éditeur de photos gratuit, basé sur le navigateur, utilise des instructions écrites pour modifier les images. Il accepte les fichiers JPEG, PNG et WebP d'une taille maximale de 30 Mo. Vous pouvez effacer des objets, changer les arrière-plans, ajuster l'éclairage ou appliquer des styles artistiques. Les formules payantes sont facultatives.",
+    "ar": "هذا المحرر المجاني للصور، الذي يعمل عبر المتصفح، يستخدم التعليمات النصية لتحرير الصور. يقبل ملفات JPEG وPNG وWebP بحجم يصل إلى 30 ميغابايت. يمكنك محو الكائنات، أو تغيير الخلفيات، أو ضبط الإضاءة، أو تطبيق أنماط فنية. الخطط المدفوعة اختيارية."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

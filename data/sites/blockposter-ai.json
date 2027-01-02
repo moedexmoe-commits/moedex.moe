@@ -1,0 +1,33 @@
+{
+  "slug": "blockposter-ai",
+  "name": "BlockPoster.ai",
+  "url": "https://blockposter.ai/",
+  "category": "tools",
+  "rank": 21,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "BlockPoster.ai splits images or PDFs onto standard paper sheets to create large posters. You can select the paper size, adjust the overlap for joining sheets, and preview the layout before printing.",
+  "blurbI18n": {
+    "fr": "BlockPoster.ai découpe des images ou des PDF en feuilles de papier standard pour créer de grands affiches. Vous pouvez sélectionner la taille du papier, ajuster le chevauchement pour l'assemblage des feuilles et prévisualiser la mise en page avant l'impression.",
+    "ar": "يقوم BlockPoster.ai بتقسيم الصور أو ملفات PDF إلى أوراق قياسية لإنشاء ملصقات كبيرة. يمكنك تحديد حجم الورق، وضبط التداخل لدمج الأوراق، ومعاينة التخطيط قبل الطباعة."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "tr",
+    "ja",
+    "zh"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

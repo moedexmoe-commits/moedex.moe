@@ -1,0 +1,26 @@
+{
+  "slug": "watermark-remover-app",
+  "name": "Watermark Remover",
+  "url": "https://watermark-remover.app/",
+  "category": "tools",
+  "rank": 30,
+  "tags": [
+    "free"
+  ],
+  "blurb": "This English-language browser-based photo editor lets you remove small marks from images you own or have permission to edit. You paint over the mark, preview the repair, and save the result as a PNG. The image stays on your device. It works best on plain backgrounds.",
+  "blurbI18n": {
+    "fr": "Cet éditeur de photos basé sur le navigateur, en anglais, vous permet de supprimer de petites marques sur des images que vous possédez ou pour lesquelles vous avez l'autorisation d'effectuer des modifications. Vous peignez par-dessus la marque, prévisualisez la réparation et enregistrez le résultat au format PNG. L'image reste sur votre appareil. Il fonctionne le mieux sur des fonds unis.",
+    "ar": "يُتيح لك هذا المحرر المصوّر القائم على المتصفح، والمصمّم باللغة الإنجليزية، إزالة العلامات الصغيرة من الصور التي تملكها أو لديك إذن بتحريرها. تقوم بدهان العلامة، ثم معاينة الإصلاح، وحفظ النتيجة بصيغة PNG. تبقى الصورة على جهازك. يعمل المحرر بشكل أفضل على الخلفيات الموحّدة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

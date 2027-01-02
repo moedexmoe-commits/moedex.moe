@@ -1,0 +1,26 @@
+{
+  "slug": "imagestovideoai",
+  "name": "Image to Video AI",
+  "url": "https://imagestovideoai.com/",
+  "category": "ai",
+  "rank": 20,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "This browser-based tool animates still images using Veo, Kling, or Seedance. Users add a brief description of the desired motion and download vertical or widescreen MP4 videos. The output is suitable for concept art and social storytelling.",
+  "blurbI18n": {
+    "fr": "Cet outil basé sur le navigateur anime des images fixes à l'aide de Veo, Kling ou Seedance. Les utilisateurs ajoutent une brève description du mouvement souhaité et téléchargent des vidéos MP4 en format vertical ou panoramique. La sortie est adaptée à l'art conceptuel et au storytelling sur les réseaux sociaux.",
+    "ar": "هذا الأداة المعتمدة على المتصفح تحوّل الصور الثابتة إلى مقاطع متحركة باستخدام Veo أو Kling أو Seedance. يضيف المستخدمون وصفاً موجزاً للحركة المطلوبة، ثم يحمّلون مقاطع فيديو MP4 عمودية أو عريضة. المخرجات مناسبة لفن المفاهيم والسرد القصصي على وسائل التواصل الاجتماعي."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

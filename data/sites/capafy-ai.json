@@ -1,0 +1,33 @@
+{
+  "slug": "capafy-ai",
+  "name": "Capafy AI",
+  "url": "https://capafyai.io/",
+  "category": "tools",
+  "rank": 26,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Capafy AI offers a free browser editor that turns still photos into videos. You can choose pan or zoom movements, preview the result, and export clips without watermarks. A separate AI studio uses paid credits for generating images and videos.",
+  "blurbI18n": {
+    "fr": "Capafy AI propose un éditeur de navigateur gratuit qui transforme les photos fixes en vidéos. Vous pouvez choisir des mouvements de panoramique ou de zoom, prévisualiser le résultat et exporter des clips sans filigrane. Un studio IA distinct utilise des crédits payants pour générer des images et des vidéos.",
+    "ar": "تقدم Capafy AI محررًا مجانيًا في المتصفح يحوّل الصور الثابتة إلى مقاطع فيديو. يمكنك اختيار حركات التحريك أو التكبير، ومعاينة النتيجة، وتصدير المقاطع دون علامات مائية. كما يتوفر استوديو ذكاء اصطناعي منفصل يستخدم الرصيد المدفوع لتوليد الصور والفيديوهات."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "tr",
+    "id",
+    "ar"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

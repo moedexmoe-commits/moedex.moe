@@ -1,0 +1,26 @@
+{
+  "slug": "remove-music-from-video",
+  "name": "Remove Music From Video",
+  "url": "https://removemusicfromvideo.com/",
+  "category": "tools",
+  "rank": 31,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "This online tool removes background music from MP4, MOV, and WebM videos while preserving voices. The entire video processing happens on your device, so your file never leaves it.",
+  "blurbI18n": {
+    "fr": "Cet outil en ligne supprime la musique de fond des vidéos MP4, MOV et WebM tout en conservant les voix. Tout le traitement vidéo est effectué sur votre appareil, de sorte que votre fichier ne quitte jamais celui-ci.",
+    "ar": "تزيل هذه الأداة عبر الإنترنت الموسيقى الخلفية من مقاطع الفيديو بصيغ MP4 وMOV وWebM مع الحفاظ على الأصوات. يتم تنفيذ معالجة الفيديو بالكامل على جهازك، لذا لا يغادر ملفك جهازك أبداً."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

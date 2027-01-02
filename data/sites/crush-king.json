@@ -1,0 +1,26 @@
+{
+  "slug": "crush-king",
+  "name": "Crush King — Can Crushing Arcade",
+  "url": "https://crush-king.com/",
+  "category": "games",
+  "rank": 17,
+  "tags": [
+    "free"
+  ],
+  "blurb": "Play this free one-button arcade game. Time a hydraulic press as a needle moves across a dial. Choose upgrades after cans five and ten. A round ends after fifteen cans. English instructions are on the play page.",
+  "blurbI18n": {
+    "fr": "Jouez à ce jeu d’arcade gratuit à un seul bouton. Synchronisez la presse hydraulique pendant que l’aiguille parcourt le cadran. Choisissez des améliorations après les boîtes 5 et 10. Une manche se termine après quinze boîtes. Les instructions en anglais sont disponibles sur la page de jeu.",
+    "ar": "العب هذا اللعبة الأركيد المجانية بزر واحد. توقيت آلة الضغط الهيدروليكي بينما يتحرك المؤشر عبر القرص. اختر الترقيات بعد العلب الخامسة والعاشرة. تنتهي الجولة بعد خمس عشرة علبة. تعليمات اللغة الإنجليزية متاحة على صفحة اللعب."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

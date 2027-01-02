@@ -1,0 +1,27 @@
+{
+  "slug": "nanobanana3online",
+  "name": "Nano Banana 3 Online",
+  "url": "https://nanobanana3online.com/",
+  "category": "tools",
+  "rank": 29,
+  "tags": [
+    "paid",
+    "account-required"
+  ],
+  "blurb": "Create AI images and edit photos using natural language. This online tool runs on Nano Banana 2.1 and Nano Banana 2. It supports up to 4 reference photos, offers 6 aspect ratios, and provides 1K or 2K exports without a visible watermark.",
+  "blurbI18n": {
+    "fr": "Créez des images par IA et retouchez des photos à l'aide du langage naturel. Cet outil en ligne fonctionne avec Nano Banana 2.1 et Nano Banana 2. Il prend en charge jusqu'à 4 photos de référence, propose 6 formats d'image et permet des exports en 1K ou 2K sans filigrane visible.",
+    "ar": "أنشئ صوراً بالذكاء الاصطناعي وعدّل الصور باستخدام اللغة الطبيعية. يعمل هذا الأداة عبر الإنترنت على Nano Banana 2.1 وNano Banana 2. يدعم حتى 4 صور مرجعية، ويوفر 6 نسب أبعاد، ويتيح تصديراً بدقة 1K أو 2K دون علامة مائية ظاهرة."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

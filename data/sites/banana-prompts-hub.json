@@ -1,0 +1,33 @@
+{
+  "slug": "banana-prompts-hub",
+  "name": "Nano Banana 3 – Banana Prompts Hub",
+  "url": "https://nananobanana3.com/",
+  "category": "reference",
+  "rank": 2,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Nano Banana 3 offers a public library of 18 prompt templates for tasks like product packaging, poster typography, and photo editing. Each example displays the prompt text, model, and aspect ratio. To generate an image or video in the studio, you need an account and credits.",
+  "blurbI18n": {
+    "fr": "Nano Banana 3 propose une bibliothèque publique de 18 modèles de prompts pour des tâches telles que le design d’emballages de produits, la typographie d’affiches et la retouche photo. Chaque exemple affiche le texte du prompt, le modèle utilisé et le ratio d’aspect. Pour générer une image ou une vidéo dans le studio, un compte et des crédits sont nécessaires.",
+    "ar": "توفر Nano Banana 3 مكتبة عامة تضم 18 قالبًا للنصوص التوجيهية لمهام مثل تغليف المنتجات، وخطوط البوسترات، وتحرير الصور. يعرض كل مثال نص النص التوجيهي، والنموذج، ونسبة الأبعاد. ولتوليد صورة أو فيديو في الاستوديو، تحتاج إلى حساب ورموز."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "tr",
+    "id",
+    "ar"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

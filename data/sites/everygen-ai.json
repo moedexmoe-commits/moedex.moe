@@ -1,0 +1,33 @@
+{
+  "slug": "everygen-ai",
+  "name": "EveryGen AI",
+  "url": "https://everygenai.tv/",
+  "category": "tools",
+  "rank": 25,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "EveryGen AI provides browser tools to capture video stills, extract WAV audio, trim sound, and calculate frame dimensions. Creators can plan shots on a canvas and use paid credits to generate images and clips.",
+  "blurbI18n": {
+    "fr": "EveryGen AI propose des outils pour navigateur permettant de capturer des images fixes de vidéos, d’extraire des fichiers audio WAV, de couper le son et de calculer les dimensions des images. Les créateurs peuvent planifier leurs plans sur une toile et utiliser des crédits payants pour générer des images et des clips.",
+    "ar": "توفر EveryGen AI أدوات متصفح لالتقاط لقطات ثابتة من الفيديو، واستخراج ملفات صوتية بصيغة WAV، وقص الصوت، وحساب أبعاد الإطارات. ويمكن للمبدئين تخطيط اللقطات على لوحة رسم، واستخدام الرصيد المدفوع لتوليد الصور والمقاطع."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ar",
+    "ja",
+    "ko"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "image-to-video-ai-net",
+  "name": "Image to Video AI",
+  "url": "https://image-to-video-ai.net/",
+  "category": "ai",
+  "rank": 18,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Image to Video AI converts still photos into short videos directly in your browser. Upload a product shot, portrait, or landscape, then describe the desired motion. You can also use the text-to-video feature to create a scene from scratch.",
+  "blurbI18n": {
+    "fr": "L’IA de conversion d’images en vidéos transforme les photos fixes en courtes vidéos directement dans votre navigateur. Téléchargez une photo de produit, un portrait ou un paysage, puis décrivez le mouvement souhaité. Vous pouvez également utiliser la fonctionnalité de génération de vidéo à partir de texte pour créer une scène à partir de zéro.",
+    "ar": "يحوّل الذكاء الاصطناعي من الصور إلى الفيديو الصور الثابتة إلى مقاطع فيديو قصيرة مباشرةً في متصفحك. ارفع صورة منتج أو بورتريه أو مشهد طبيعي، ثم صف الحركة المطلوبة. كما يمكنك استخدام ميزة إنشاء الفيديو من النص لإنشاء مشهد من الصفر."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

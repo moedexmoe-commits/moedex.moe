@@ -1,0 +1,29 @@
+{
+  "slug": "everydaycalc",
+  "name": "EverydayCalc",
+  "url": "https://everydaycalcai.com/",
+  "category": "tools",
+  "rank": 27,
+  "tags": [
+    "free"
+  ],
+  "blurb": "EverydayCalc lets you count full days between dates, include the end date, or add days to a starting point. It also offers free calculators for age, room measurements, and concrete volume. All calculations run directly in your browser.",
+  "blurbI18n": {
+    "fr": "EverydayCalc vous permet de compter les jours complets entre deux dates, d’inclure la date de fin ou d’ajouter des jours à un point de départ. Il propose également des calculateurs gratuits pour l’âge, les mesures de pièces et le volume de béton. Tous les calculs sont effectués directement dans votre navigateur.",
+    "ar": "يتيح لك EverydayCalc حساب الأيام الكاملة بين التاريخين، أو تضمين تاريخ الانتهاء، أو إضافة أيام إلى نقطة البداية. كما يوفر حاسبات مجانية لحساب العمر، وأبعاد الغرف، وحجم الخرسانة. تتم جميع العمليات الحسابية مباشرةً في متصفحك."
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr"
+  ],
+  "region": "world",
+  "nsfw": false,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "folkplay",
+  "name": "FolkPlay — TAOQUAN Ring Toss",
+  "url": "https://folkplay.org/",
+  "category": "games",
+  "rank": 13,
+  "tags": [
+    "freemium"
+  ],
+  "blurb": "Play this free, browser-based ring-toss game inspired by Chinese night markets. Aim and throw rings at illustrated prizes to earn virtual coins. Explore four game modes. Basic guest play is free, with optional accounts and paid extras available. Note that coins and prizes have no cash value.",
+  "blurbI18n": {
+    "fr": "Jouez à ce jeu gratuit de lancer d'anneaux, inspiré des marchés nocturnes chinois et jouable directement dans votre navigateur. Visez et lancez des anneaux sur des prix illustrés pour gagner des pièces virtuelles. Explorez quatre modes de jeu. Le jeu en tant qu'invité est gratuit, avec des comptes optionnels et des extras payants disponibles. Veuillez noter que les pièces et les prix n'ont aucune valeur monétaire.",
+    "ar": "العب هذا اللعبة المجانية التي تعمل عبر المتصفح، وهي لعبة رمي الحلقات المستوحاة من أسواق الليل الصينية. صوّب وارمِ الحلقات نحو الجوائز المرسومة لكسب العملات الافتراضية. استكشف أربعة أوضاع للعبة. اللعب كضيف متاح مجانًا، مع توفر حسابات اختيارية وإضافات مدفوعة. يُرجى ملاحظة أن العملات والجوائز لا تملك أي قيمة نقدية."
+  },
+  "languages": [
+    "en"
+  ],
+  "region": "world",
+  "nsfw": true,
+  "status": "up",
+  "checkedAt": "2027-01-02",
+  "addedAt": "2027-01-02",
+  "featured": false,
+  "trusted": false,
+  "linkType": "nofollow"
+}
